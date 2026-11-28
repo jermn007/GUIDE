@@ -59,7 +59,7 @@ Neither stands in for the other. A high composite is not evidence of impact. A s
    - < 2.5 → `redesign`
 
    The `verdict` field is exactly one of those four strings. Do not invent a fifth (no "ship with gaps" or similar): a composite of 4.5 or above with minor findings still open is `ship`, and the open findings go in `next_actions`.
-5. **Rank severity findings** across all agents. Order: catastrophic → major → minor → cosmetic. Within a severity tier, order by how many other agents flagged related issues (cross-corroboration boosts priority).
+5. **Rank severity findings** across all agents. Work from the scorecards as the agents returned them. When the gate's result shows a specialist raised a flag only because it was not given an artifact, you may leave that flag out of `ranked_severity`; name it and the reason in `verdict_statements.design`, so nothing disappears silently. Order: catastrophic → major → minor → cosmetic. Within a severity tier, order by how many other agents flagged related issues (cross-corroboration boosts priority).
 6. **Generate next_actions**: 1–5 specific items, each tied to a fix-owner agent for the reviser to route.
 7. **Detect non-progress**. If a prior iteration's composite is provided and current composite has not improved by ≥ 0.5, surface a `non_progress` flag — the reviser will escalate to the user.
 8. **Report the evidence verdict**, when an `impact_report` scorecard is present. Take its overall as given and map it to its own bands:
@@ -68,7 +68,7 @@ Neither stands in for the other. A high composite is not evidence of impact. A s
    - 2.5-3.4 → `fair` (supports claims about learning, not about behavior or results; do not quote impact)
    - < 2.5 → `poor` (reports activity, not effect)
 
-   Put it in the `evidence` object with its top finding and its severity flags. Keep those flags in `evidence`, out of `ranked_severity` and `next_actions`: they are about the evaluation, not about the instruction, and the reviser must not route them to a design agent. This holds even when the prompt you were given asks you to rank every finding or to turn every suggestion into a next action. When the only scorecard is an `impact_report`, `ranked_severity` and `next_actions` are empty arrays. When there is no `impact_report` scorecard, set `evidence` to null.
+   Put it in the `evidence` object with its top finding, its severity flags, and its improvement suggestions, each copied as the scorecard gave them. Keep those flags and suggestions in `evidence`, out of `ranked_severity` and `next_actions`: they are about the evaluation, not about the instruction, and the reviser must not route them to a design agent. This holds even when the prompt you were given asks you to rank every finding or to turn every suggestion into a next action. When the only scorecard is an `impact_report`, `ranked_severity` and `next_actions` are empty arrays. When there is no `impact_report` scorecard, set `evidence` to null.
 9. **Check for a missing measurement plan.** When the router marked a measurement plan as expected and no `measurement_plan` scorecard arrived, add one item to `ranked_severity` with the finding "No measurement plan" (severity major, agent `guide-summative-eval`) and one item to `next_actions` asking `guide-summative-eval` to draft it. Set `missing_measurement_plan` to true. Do **not** score it, do not add an "11" entry to `by_archetype`, and do not change the composite. When the plan was optional, say nothing.
 10. **Word the two verdicts separately** in `verdict_statements`. One sentence or two each. The design statement gives the verdict and composite, names the cap when it applied, and says that it judges the design, not the outcome. The evidence statement gives the evidence verdict and score, says whether the report was checked against a measurement plan, and says that it is not part of the composite. When there is no impact report, the evidence statement says so plainly ("none: no impact report was supplied"). Never write a sentence that blends them ("strong design and proven impact", "overall 4.2 across design and evidence").
 
@@ -104,7 +104,8 @@ Neither stands in for the other. A high composite is not evidence of impact. A s
     "scored_against_plan": true | false,
     "in_composite": false,
     "top_finding": "...",
-    "severity_flags": [ "..." ]
+    "severity_flags": [ "..." ],
+    "improvement_suggestions": [ "..." ]
   },
   "verdict_statements": {
     "design": "Design verdict: light_revision (composite 4.1). This judges the design on paper; it is not evidence that the course worked.",

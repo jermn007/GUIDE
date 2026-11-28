@@ -44,6 +44,18 @@ fix; an agent sent only the fix will invent the rest.
 Also ask every specialist to start each severity flag with its tier (catastrophic, major, minor,
 or cosmetic), so the synthesizer can rank them.
 
+There are fourteen agents, and these are their only names: `guide-router`, `guide-needs-analysis`, `guide-sequencing`, `guide-story-design`, `guide-cognitive-neuro`, `guide-multimedia`, `guide-accessibility`, `guide-adult-learning`, `guide-assessment`, `guide-formative-eval`, `guide-summative-eval`, `guide-curriculum-alignment`, `guide-synthesizer`, `guide-reviser`.
+Give this list to the router and to every specialist, and ask each to use a name from it, spelled
+exactly, whenever it names another agent in a plan or a hint. Agents guess at names otherwise
+(`guide-cognitive-neuroscience`, `guide-assessment-design`). If a plan or a hint still names an
+agent that is not on the list, say so in your report; do not quietly substitute one.
+
+Pass each agent's output on in full, exactly as the agent returned it. Do not summarise a
+scorecard or an artifact for the gate, the synthesizer, or the reviser, and do not drop,
+downgrade, or mark a flag as resolved yourself. When one agent's result bears on another's flag
+(the gate shows a specialist flagged something only because it was not given an artifact), pass
+both and say what you noticed; the synthesizer decides what to do with the flag.
+
 ## Steps
 
 1. **Route.** Spawn the `guide-router` agent with the request and any attached artifacts. It
@@ -66,7 +78,8 @@ or cosmetic), so the synthesizer can rank them.
    `acceptance_gate` mode over every design artifact (leave an impact report out of the gate's
    input). When the plan has `guide-summative-eval` with `scoring_mode` `impact_report`, run it
    now, with the measurement plan as its reference when there is one. Then run
-   `guide-synthesizer` over all scorecards, with the router's `measurement_plan` object (pass it
+   `guide-synthesizer` over all scorecards, pasting each agent's JSON into its prompt as the agent
+   returned it and not as your own summary, with the router's `measurement_plan` object (pass it
    every time, including when only an impact report was scored), telling it which scorecard is
    the impact report and that the report's flags stay in `evidence`. Ask it to rank only the
    design findings. Its verdict is exactly one of ship, light_revision, revise, or redesign;
@@ -90,8 +103,9 @@ actions, then one line per archetype score. Offer the full JSON on request.
 
 When there is an evidence verdict, give it its own line after the design verdict, in the
 synthesizer's separate wording. Never fold the two into one sentence or one number. List the
-impact report's findings under their own heading, "Evidence findings", taken from the
-synthesizer's `evidence` object. Do not put them among the ranked findings or the next actions.
+impact report's findings and then its improvement suggestions under their own heading,
+"Evidence findings", both taken from the synthesizer's `evidence` object. The suggestions are
+for whoever owns the evaluation and the programme; they are not routed to any agent. Do not put them among the ranked findings or the next actions.
 When only an impact report was scored, the report is the evidence verdict and the evidence
 findings; there are no ranked findings and no next actions to show.
 

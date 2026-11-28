@@ -200,7 +200,7 @@ The synthesizer's final output, in outline (`agents/guide-synthesizer.md` holds 
   "by_archetype": { "01": {...}, "02": {...}, ..., "10": {...}, "11": {...} },
   "alignment_cap_triggered": true | false,
   "missing_measurement_plan": true | false,
-  "evidence": { "evidence_verdict": "excellent" | "good" | "fair" | "poor", "evidence_overall": 1-5, "scored_against_plan": true | false, "in_composite": false },
+  "evidence": { "evidence_verdict": "excellent" | "good" | "fair" | "poor", "evidence_overall": 1-5, "scored_against_plan": true | false, "in_composite": false, "top_finding": "...", "severity_flags": [ "..." ], "improvement_suggestions": [ "..." ] },
   "verdict_statements": { "design": "...", "evidence": "..." },
   "ranked_severity": [ {"archetype": 10, "flag": "...", "severity": "major"}, ... ],
   "next_actions": [ "..." ]
