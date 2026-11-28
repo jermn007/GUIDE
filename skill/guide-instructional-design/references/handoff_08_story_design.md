@@ -80,7 +80,7 @@ The structure need not follow a framework rigidly, but it should be identifiable
 | **4** | Characters are relatable with minor stereotyping or one-dimensionality. Scenarios are recognizable from the learners' own work and mostly realistic, or are set elsewhere with an explicit bridge to it (a framing note, a parallel drawn in the text, or reflection questions that map it across). Decisions mostly feel authentic with occasional moments of contrivance. |
 | **3** | Characters are adequate but somewhat generic, or are well drawn but placed in a setting outside the learners' own work with nothing to bridge it. Scenarios are idealized versions of learner reality. Some decisions feel a bit contrived or lack stakes. Recognizable but not deeply authentic. |
 | **2** | Characters feel generic or only partially relatable. Scenarios are somewhat unrealistic or clichéd, or the setting is remote from the learners' work and the story is also thinly drawn. Decisions lack authenticity; feel forced or overly simplified. |
-| **1** | Characters are unrelatable or stereotyped. Scenarios are unrealistic or divorced from learner context. Decisions are obvious or lack stakes. |
+| **1** | Characters are unrelatable or stereotyped. Scenarios are unrealistic. Decisions are obvious or lack stakes. A setting outside the learners' own work does not by itself put a story here; see the audience-fit note below. |
 
 **Audience fit caps this score.** Score against the stated target audience. A story set outside the learners' own work, with nothing in the text to connect it to that work, scores no higher than 3, however strong its characters and dilemmas.
 

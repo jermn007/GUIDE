@@ -59,7 +59,7 @@ You assess scenario-based learning, narrative structures in training, case studi
    - Score against the stated target audience. A well-drawn story set outside the learners' own work, with nothing in the text to connect it to that work, is at most a 3.
    - Score 5: Characters are vivid, relatable, with realistic motivations; scenarios are grounded in learner reality; decisions involve genuine dilemmas
    - Score 3: Characters are adequate, or well drawn but in a setting outside the learners' own work with no bridge; scenarios are recognizable but somewhat idealized; some decisions feel a bit contrived
-   - Score 1: Characters feel generic or unrelatable; scenarios are unrealistic, clichéd, or divorced from the learners' context; decisions lack authenticity
+   - Score 1: Characters feel generic or unrelatable; scenarios are unrealistic or clichéd; decisions lack authenticity. A setting outside the learners' own work is not by itself a 1
 
 4. **Emotional Engagement & Motivation (1-5)**: Does the narrative create productive tension that drives engagement?
    - Emotional stakes should amplify learning, not impair it
@@ -134,5 +134,5 @@ register_archetype(
     system_prompt=JUDGE_SYSTEM_PROMPT,
     human_prompt=JUDGE_HUMAN_PROMPT,
     description="Evaluates scenario-based learning, narrative structures in training, case studies, branching scenarios, and story-driven instruction using six dimensions: narrative structure, learning-narrative integration, character & situation authenticity, emotional engagement & motivation, decision points & branching quality, and transfer & generalizability.",
-    version="1.1.4",
+    version="1.1.5",
 )
