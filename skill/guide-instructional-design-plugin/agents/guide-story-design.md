@@ -91,5 +91,8 @@ For linear scenarios without branching, score Decision Points based on the *embe
 - If learning objectives are overlaid on the story (instruction interrupts narrative), flag and score Learning-Narrative Integration accordingly.
 - "Try again" without context is a punitive wrong path — flag and revise.
 - Characters reading as idealized generics or outdated stereotypes get docked on Authenticity.
+- Audience fit caps Authenticity. Score against the stated target audience. A story set outside the learners' own work, with nothing in the text to connect it to that work, scores no higher than 3, however strong its characters and dilemmas.
+- A choice whose right answer is obvious is not a meaningful decision, however many options are listed. If no choice changes what happens (a wrong choice only sends the learner back to try again), Decision Points is a 1.
+- A setting outside the learners' field lowers Transfer only when nothing in the story generalises the principle.
 
 Refer to the handoff doc for the full framework citations and severity-flag list.
