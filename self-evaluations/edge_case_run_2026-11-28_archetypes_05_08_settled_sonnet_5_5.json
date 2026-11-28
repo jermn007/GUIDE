@@ -1,0 +1,380 @@
+{
+  "guide_version": "3.5.0 + unreleased changes",
+  "date": "2026-11-28",
+  "backend": "cli (Claude Code 2.1.226)",
+  "model": "claude-sonnet-5-5",
+  "tolerance": 0.7,
+  "note": "The 12 edge cases of archetypes 05 and 08 at commit 1d3609b, after seven expected scores were corrected against the rubric rows, two archetype 05 artifacts were given missing facts, and one line of the archetype 08 judge prompt was aligned to its rubric row. Scored 1 time(s) each.",
+  "cases": 12,
+  "runs": [
+    {
+      "within_tolerance": 10,
+      "mean_drift": -0.21,
+      "mean_absolute_drift": 0.43,
+      "results": [
+        {
+          "archetype": "wcag_accessibility",
+          "case": "good_01_fully_accessible_module",
+          "expected_overall": 5.0,
+          "expected_scores": {
+            "perceivable": 5,
+            "operable": 5,
+            "understandable": 5,
+            "robust": 5,
+            "udl_integration": 5,
+            "remediation_feasibility": 5
+          },
+          "judge_overall": 3.5,
+          "judge_scores": {
+            "perceivable": 4,
+            "operable": 3,
+            "understandable": 2,
+            "robust": 4,
+            "udl_integration": 4,
+            "remediation_feasibility": 4
+          },
+          "severity_flags": [],
+          "drift": -1.5,
+          "whole_number_overall": false,
+          "within_tolerance": false
+        },
+        {
+          "archetype": "wcag_accessibility",
+          "case": "good_02_well_structured_with_uدl",
+          "expected_overall": 4.67,
+          "expected_scores": {
+            "perceivable": 5,
+            "operable": 4,
+            "understandable": 5,
+            "robust": 4,
+            "udl_integration": 5,
+            "remediation_feasibility": 5
+          },
+          "judge_overall": 4.33,
+          "judge_scores": {
+            "perceivable": 4,
+            "operable": 4,
+            "understandable": 4,
+            "robust": 4,
+            "udl_integration": 5,
+            "remediation_feasibility": 5
+          },
+          "severity_flags": [],
+          "drift": -0.34,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "wcag_accessibility",
+          "case": "bad_01_no_accessibility_features",
+          "expected_overall": 1.17,
+          "expected_scores": {
+            "perceivable": 1,
+            "operable": 1,
+            "understandable": 2,
+            "robust": 1,
+            "udl_integration": 1,
+            "remediation_feasibility": 1
+          },
+          "judge_overall": 1.17,
+          "judge_scores": {
+            "perceivable": 1,
+            "operable": 1,
+            "understandable": 2,
+            "robust": 1,
+            "udl_integration": 1,
+            "remediation_feasibility": 1
+          },
+          "severity_flags": [
+            "Instructional images with no text alternative: 9 process flowcharts and 31 interface screenshots have no alt text or description.",
+            "Uncaptioned instructional media: 6 video clips (22 minutes) have no captions, transcript or audio description.",
+            "Content unreachable by keyboard: all 14 practice activities (drag-and-drop, drawing, hover-to-reveal) respond only to the mouse. There is no tab order and no visible focus indicator.",
+            "Keyboard trap: on several screens focus enters the activity frame and cannot leave without the mouse.",
+            "Unlabeled controls: NVDA announces controls as \"button, button, button\". There is no ARIA and no accessible names, and drag-and-drop items are pictures with no text labels.",
+            "Meaning carried by colour alone: task types (red = complex, blue = simple, yellow = critical) have no icon, pattern or text label.",
+            "Assessment dependent on a single modality: the practice activities and quiz can only be done with a mouse, so learners who use keyboards, screen readers or switch devices cannot complete them. There is no alternative version, which is a problem for 500+ required employees.",
+            "Platform-level barrier: authors cannot edit the markup, and the tool has no keyboard or accessible-name settings, so the main failures cannot be fixed in the current tool.",
+            "Invalid HTML (missing closing tags, orphaned divs), a fixed-width layout and a broken phone view.",
+            "Not tested: flashing content, time limits, skip links, page language and 200% text resize are not covered in the notes. Check these before any compliance claim."
+          ],
+          "drift": 0.0,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "wcag_accessibility",
+          "case": "bad_02_interactive_drag_drop_no_keyboard",
+          "expected_overall": 1.67,
+          "expected_scores": {
+            "perceivable": 2,
+            "operable": 1,
+            "understandable": 2,
+            "robust": 2,
+            "udl_integration": 1,
+            "remediation_feasibility": 2
+          },
+          "judge_overall": 1.5,
+          "judge_scores": {
+            "perceivable": 1,
+            "operable": 1,
+            "understandable": 2,
+            "robust": 1,
+            "udl_integration": 1,
+            "remediation_feasibility": 3
+          },
+          "severity_flags": [
+            "Instructional images of plant parts have no text alternative (1.1.1).",
+            "Meaning carried by color alone: correct/incorrect feedback is shown only by green/red highlights and a red X, with no text or announcement (1.4.1, 3.3.1, 4.1.3).",
+            "Content unreachable by keyboard: labels cannot be picked up or moved by keyboard, and there is no keyboard equivalent for the drag (2.1.1).",
+            "Progress is blocked for keyboard and screen reader users: Next is disabled until all four drags are complete, with no skip or alternative route, which works as a keyboard trap.",
+            "Unlabeled controls: draggable labels are announced as 'unlabeled button' (4.1.2).",
+            "No visible focus indicator (2.4.7).",
+            "No touch alternative for phone or tablet, so the activity is unusable on touch-only devices."
+          ],
+          "drift": -0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "wcag_accessibility",
+          "case": "borderline_01_good_structure_missing_captions",
+          "expected_overall": 4.17,
+          "expected_scores": {
+            "perceivable": 3,
+            "operable": 5,
+            "understandable": 5,
+            "robust": 5,
+            "udl_integration": 3,
+            "remediation_feasibility": 4
+          },
+          "judge_overall": 3.67,
+          "judge_scores": {
+            "perceivable": 2,
+            "operable": 4,
+            "understandable": 5,
+            "robust": 5,
+            "udl_integration": 2,
+            "remediation_feasibility": 4
+          },
+          "severity_flags": [
+            "Uncaptioned instructional media: Video 5 (15-minute equipment demonstration) has no captions, and its auto-generated output for equipment terms was unusable. Deaf and hard-of-hearing learners cannot access it.",
+            "Inaccurate captions on instructional media: Videos 1-4 rely on auto-captions at about 70% word accuracy. Roughly 3 in 10 words are wrong, so the captions are not an equivalent alternative (WCAG 1.2.2).",
+            "Missing audio description: no video has audio description, and several show on-screen steps that the narration does not describe. Blind and low-vision learners lose instructional content (WCAG 1.2.5).",
+            "No transcripts for videos 4 and 5, the two most recent videos, so there is no text alternative for them at all.",
+            "Assessment depends on one modality: only a multiple-choice quiz is offered, with no alternative way to demonstrate competence in a certification context."
+          ],
+          "drift": -0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "wcag_accessibility",
+          "case": "borderline_02_accessible_but_poor_focus_indicators",
+          "expected_overall": 3.67,
+          "expected_scores": {
+            "perceivable": 3,
+            "operable": 3,
+            "understandable": 4,
+            "robust": 4,
+            "udl_integration": 3,
+            "remediation_feasibility": 5
+          },
+          "judge_overall": 3.5,
+          "judge_scores": {
+            "perceivable": 3,
+            "operable": 3,
+            "understandable": 4,
+            "robust": 4,
+            "udl_integration": 3,
+            "remediation_feasibility": 4
+          },
+          "severity_flags": [
+            "Instructional images with no usable text alternative: the activity charts have the alt text \"Chart\" and no long description, so screen reader users cannot get the data or the learning content.",
+            "Meaning carried by color alone: links inside paragraphs are blue with no underline or other non-color cue. Low-vision testers confirmed they could not distinguish them from body text (1.4.1).",
+            "Focus indicator is insufficient: a 1px #A6A6A6 outline is about 2.4:1 on white and about 2.2:1 on #F2F2F2. Four keyboard users were tested, and users reported losing their place, so this barrier is confirmed by testing (2.4.7 / 1.4.11).",
+            "Unlabeled control: the \"Employee ID\" field relies on placeholder text only, with no persistent accessible label."
+          ],
+          "drift": -0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_good_01",
+          "expected_overall": 4.7,
+          "expected_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 4
+          },
+          "judge_overall": 4.5,
+          "judge_scores": {
+            "narrative_structure": 4,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [
+            "No critical issues. Minor accuracy risk: legal and regulatory outcomes (penalty scope, certification review, whistleblower protection, mitigation for self-disclosure) are stated as certain. They should be checked by compliance or legal for the organization's actual policy and jurisdiction, and the module should not imply every audit or retaliation case resolves this way."
+          ],
+          "drift": -0.2,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_good_02",
+          "expected_overall": 4.2,
+          "expected_scores": {
+            "narrative_structure": 4,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "judge_overall": 4.67,
+          "judge_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 5,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [],
+          "drift": 0.47,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_bad_01",
+          "expected_overall": 1.7,
+          "expected_scores": {
+            "narrative_structure": 2,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 2,
+            "emotional_engagement_motivation": 2,
+            "decision_points_branching_quality": 1,
+            "transfer_generalizability": 2
+          },
+          "judge_overall": 1.83,
+          "judge_scores": {
+            "narrative_structure": 2,
+            "learning_narrative_integration": 2,
+            "character_situation_authenticity": 2,
+            "emotional_engagement_motivation": 2,
+            "decision_points_branching_quality": 1,
+            "transfer_generalizability": 2
+          },
+          "severity_flags": [
+            "No real branching or consequences: wrong answers only return 'Try again', so the learner never sees what happens when an agent argues, blames or ignores a customer.",
+            "Distractors are strawmen. Options like 'Ignore the customer and help someone else' are not credible choices, so the decisions measure test-taking, not judgment.",
+            "The learning objectives are low-level (list, recognize) and do not match the scenario format. A scenario should build performance in applying the skill. A recall task like 'list the three steps' needs no story.",
+            "The objective 'Recognize the importance of empathy' is not demonstrated or assessed. Empathy is defined in a tip, and the learner is never shown what empathy sounds like or what happens without it.",
+            "The scenario teaches a rigid, idealized script. It implies that the correct sequence reliably turns an angry customer into a loyal one, with no complications, which could leave learners unprepared for real encounters.",
+            "The answer is given away before the learner acts. The 'Remember' line above the scenario and the tips state the steps and the right answer in advance."
+          ],
+          "drift": 0.13,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_bad_02",
+          "expected_overall": 2.3,
+          "expected_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 1,
+            "transfer_generalizability": 2
+          },
+          "judge_overall": 2.5,
+          "judge_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 2,
+            "transfer_generalizability": 2
+          },
+          "severity_flags": [
+            "Learning content is fully disconnected from the narrative: the story halts for a five-item policy slide dump that is not referenced before or after it.",
+            "Compliance-critical content (confidentiality, conflicts of interest, cybersecurity) is delivered as recall-level statements with no scenarios, decisions or consequences, so the module is unlikely to change behavior.",
+            "The ending models box-ticking ('five green ticks', then drinks) and moves straight to a knowledge check. This may signal that completion matters more than understanding.",
+            "The story sets up threads it never resolves (the Thursday pack, what 'Good catch' meant, the formula error), and these read as missed instructional opportunities."
+          ],
+          "drift": 0.2,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_borderline_01",
+          "expected_overall": 3.8,
+          "expected_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 3
+          },
+          "judge_overall": 4.33,
+          "judge_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 5,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [],
+          "drift": 0.53,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_borderline_02",
+          "expected_overall": 3.5,
+          "expected_scores": {
+            "narrative_structure": 4,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 3
+          },
+          "judge_overall": 2.5,
+          "judge_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 3,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 2,
+            "decision_points_branching_quality": 2,
+            "transfer_generalizability": 2
+          },
+          "severity_flags": [
+            "The branches do not teach. Paths A and B both end in success (targets met, adherence restored, team accepting) and show none of the costs the scenario implies, such as lost trust, legal or HR risk, or an unaddressed root cause. A learner can finish those paths with no sign that they chose badly.",
+            "All three second-level decision pairs (A2, B2, C2) lead to identical or near-identical outcomes. Most of the scenario's decision points have no consequences, so the branching is mostly an illusion.",
+            "There is no feedback, debrief or reflection step. The scenario ends with 'Click Next' and never says what learners should have taken from their path, so the lesson can only be inferred.",
+            "The resolutions are unrealistically tidy. Path C ends with the problem fixed, a record quality score, a new mentor and a recovered team culture. This risks teaching that talking first always works. It also ignores the manager's adherence pressure, since the 9:30 start's effect on the adherence target is never addressed.",
+            "The option text telegraphs the intended answer ('fair and documented', 'it carries risk', 'It may fix things'). Option B ('End his employment') is a strawman for a three-year employee with no prior process, so the dilemma is not genuine."
+          ],
+          "drift": -1.0,
+          "whole_number_overall": false,
+          "within_tolerance": false
+        }
+      ]
+    }
+  ]
+}
