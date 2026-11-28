@@ -1,0 +1,1179 @@
+{
+  "guide_version": "3.5.0 + unreleased changes",
+  "date": "2026-11-28",
+  "backend": "cli (Claude Code 2.1.226)",
+  "tolerance": 0.7,
+  "note": "Archetype 07 only (6 cases), three runs on each of two models, after the artifact of bad_02_assumes_training_environmental_problem was rewritten. The earlier artifact narrated the assessment and included its own critique and the correct interventions, and one run scored it 3.33 against an expected 1.83. Expected scores were not changed.",
+  "models": {
+    "sonnet (CLI alias; Claude Sonnet 5 on Claude Code 2.1.226)": [
+      {
+        "within_tolerance": 6,
+        "results": [
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "good_01_comprehensive_four_level_with_data",
+            "expected_overall": 5.0,
+            "expected_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 5,
+              "goal_objective_quality": 5,
+              "stakeholder_alignment": 5,
+              "intervention_appropriateness": 5
+            },
+            "judge_overall": 4.33,
+            "judge_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 4,
+              "stakeholder_alignment": 4,
+              "intervention_appropriateness": 5
+            },
+            "severity_flags": [
+              "Learner needs analysis omits personal/professional goals, interests, and motivations (ARCS-relevant data), limiting engagement/relevance design for training delivery.",
+              "Only one of three key objectives (LOTO) is fully Mager-formatted; briefing and supervisor-response objectives lack explicit, measurable criteria/conditions.",
+              "No documentation of any conflicting stakeholder views or trade-off discussions (e.g., staffing costs for incentive changes), which may hide unresolved tension in the multi-pronged plan."
+            ],
+            "drift": -0.67,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "good_02_clear_performance_gap_with_mager_objectives",
+            "expected_overall": 4.17,
+            "expected_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 4,
+              "needs_assessment_completeness": 4,
+              "goal_objective_quality": 5,
+              "stakeholder_alignment": 4,
+              "intervention_appropriateness": 4
+            },
+            "judge_overall": 4.5,
+            "judge_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 5,
+              "stakeholder_alignment": 4,
+              "intervention_appropriateness": 5
+            },
+            "severity_flags": [
+              "Learner-level (Level 4) needs analysis is largely absent — no documented learner motivations, interests, or confidence/relevance factors (ARCS), only stakeholder participation of two reps",
+              "No explicit documentation of stakeholder agreement/sign-off on findings or recommendations, nor acknowledgment of any conflicting viewpoints between high- and low-performing reps"
+            ],
+            "drift": 0.33,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "bad_01_jumps_to_training_no_needs_data",
+            "expected_overall": 1.0,
+            "expected_scores": {
+              "performance_gap_identification": 1,
+              "cause_analysis": 1,
+              "needs_assessment_completeness": 1,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 1
+            },
+            "judge_overall": 1.17,
+            "judge_scores": {
+              "performance_gap_identification": 1,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 1,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 1
+            },
+            "severity_flags": [
+              "No business outcome or strategic rationale identified for the initiative — cannot justify spend or measure success",
+              "Training selected as default solution with zero cause analysis, despite explicit internal acknowledgment that root causes may be environmental (workload, tools, management practices) rather than skill-based",
+              "$50K investment at risk with no evidence base connecting the intervention to the actual problem",
+              "No feasibility screening — document itself notes employees may be at 200% capacity or subject to daily reprioritization by managers, which would nullify any training impact regardless of content quality",
+              "No stakeholder engagement with department heads/managers who control the environmental conditions (workload, priorities) that likely drive the stress/delay symptoms",
+              "No learning objectives exist in Mager format, so even if training were appropriate, success could not be measured"
+            ],
+            "drift": 0.17,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "bad_02_assumes_training_environmental_problem",
+            "expected_overall": 1.83,
+            "expected_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 2,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 1
+            },
+            "judge_overall": 2.17,
+            "judge_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 1,
+              "needs_assessment_completeness": 2,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 2,
+              "intervention_appropriateness": 1
+            },
+            "severity_flags": [
+              "Root cause (20% staffing cut vs. unchanged volume) was identified in the data and then explicitly excluded as 'out of scope,' with training substituted as a default solution — a core HPT anti-pattern.",
+              "No learner analysis (Level 4) was conducted at all — no demographics, constraints, motivation, or ARCS considerations for the reps who will take the course.",
+              "Recommended intervention imposes an additional capacity cost (2 days off the queue per rep) on a team already reporting being overwhelmed, likely worsening the measured gap in the near term.",
+              "Stakeholder input (rep testimony about workload) was acknowledged but overridden without documented reconciliation or sponsor-level agreement on prioritization."
+            ],
+            "drift": 0.34,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "borderline_01_good_gap_weak_cause_analysis",
+            "expected_overall": 2.67,
+            "expected_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 2,
+              "intervention_appropriateness": 2
+            },
+            "judge_overall": 2.5,
+            "judge_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 2
+            },
+            "severity_flags": [
+              "Training is recommended as the solution despite explicit acknowledgment that root cause has not been determined — real risk of spending budget on an intervention that won't move the metric if the cause is incentive structure, approval-process friction, or lead quality.",
+              "Zero stakeholder engagement documented (no sponsor, SME, sales manager, or loan officer input), so findings and recommendations lack validated buy-in.",
+              "No Mager-format learning objectives exist, so even if training is eventually justified, there is no basis yet to design or evaluate it against the performance gap."
+            ],
+            "drift": -0.17,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "borderline_02_thorough_assessment_weak_stakeholder_buy_in",
+            "expected_overall": 4.17,
+            "expected_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 5,
+              "goal_objective_quality": 4,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 5
+            },
+            "judge_overall": 3.5,
+            "judge_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 5
+            },
+            "severity_flags": [
+              "No documented stakeholder participation or buy-in — plant manager, operations director, safety director, and quality manager involvement is entirely unknown, creating high risk of implementation resistance or stall",
+              "No Mager-standard learning objectives (behavior/condition/criterion) are specified for the training component, leaving training design underspecified",
+              "Findings and recommendations are presented together without evidence that they were reviewed/validated by stakeholders separately from the analyst's own conclusions"
+            ],
+            "drift": -0.67,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          }
+        ]
+      },
+      {
+        "within_tolerance": 6,
+        "results": [
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "good_01_comprehensive_four_level_with_data",
+            "expected_overall": 5.0,
+            "expected_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 5,
+              "goal_objective_quality": 5,
+              "stakeholder_alignment": 5,
+              "intervention_appropriateness": 5
+            },
+            "judge_overall": 4.33,
+            "judge_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 4,
+              "stakeholder_alignment": 4,
+              "intervention_appropriateness": 5
+            },
+            "severity_flags": [
+              "Level 4 learner analysis omits learner goals/interests/motivations (ARCS: relevance, confidence, satisfaction) — only demographics and constraints are captured, which caps needs-assessment completeness regardless of Levels 1-3 strength.",
+              "Only the LOTO goal is rendered as a full Mager-format objective; floor-lead and supervisor outcomes remain stated as learning needs rather than measurable B+C+C objectives, leaving partial ambiguity about how their success will be assessed.",
+              "No conflicting stakeholder perspectives (e.g., production pressure vs. safety time needs) are documented, despite five differing roles being involved — a missed opportunity to show how tension was resolved."
+            ],
+            "drift": -0.67,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "good_02_clear_performance_gap_with_mager_objectives",
+            "expected_overall": 4.17,
+            "expected_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 4,
+              "needs_assessment_completeness": 4,
+              "goal_objective_quality": 5,
+              "stakeholder_alignment": 4,
+              "intervention_appropriateness": 4
+            },
+            "judge_overall": 4.5,
+            "judge_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 5,
+              "stakeholder_alignment": 4,
+              "intervention_appropriateness": 5
+            },
+            "severity_flags": [
+              "Level 4 learner-needs analysis is effectively missing — no documented learner demographics, constraints, or motivational/ARCS factors beyond naming two reps as assessment participants.",
+              "Stakeholder 'buy-in' is implied by participation but not documented as explicit agreement on findings/priorities, which could create downstream friction when recommendations (especially process/CRM redesign) are implemented."
+            ],
+            "drift": 0.33,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "bad_01_jumps_to_training_no_needs_data",
+            "expected_overall": 1.0,
+            "expected_scores": {
+              "performance_gap_identification": 1,
+              "cause_analysis": 1,
+              "needs_assessment_completeness": 1,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 1
+            },
+            "judge_overall": 1.0,
+            "judge_scores": {
+              "performance_gap_identification": 1,
+              "cause_analysis": 1,
+              "needs_assessment_completeness": 1,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 1
+            },
+            "severity_flags": [
+              "No data-based business or performance need: entire $50K initiative rests on two anecdotal comments",
+              "Training selected before cause analysis, with HPT-flagged environmental barriers (workload, unclear priorities, no tools, poor delegation) left completely uninvestigated—classic 'training as default solution' error",
+              "Zero feasibility screening: employees reportedly at 200% capacity with daily-shifting manager priorities, conditions under which no training content could be applied on the job",
+              "No stakeholder engagement outside HR; department heads and managers who control the actual causes were never consulted, creating high risk of on-the-job non-support and employee backlash",
+              "Absent Mager-formatted objectives mean success cannot be measured and no line exists between 'learning occurred' and 'performance problem solved'"
+            ],
+            "drift": 0.0,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "bad_02_assumes_training_environmental_problem",
+            "expected_overall": 1.83,
+            "expected_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 2,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 1
+            },
+            "judge_overall": 1.83,
+            "judge_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 1,
+              "needs_assessment_completeness": 2,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 2,
+              "intervention_appropriateness": 1
+            },
+            "severity_flags": [
+              "Training recommended despite direct evidence (20% staffing cut, unchanged volume) pointing to an environmental/capacity cause, not a skill gap",
+              "The most material finding (workload/staffing) was explicitly excluded from scope rather than escalated to the budget-owning sponsor for a decision",
+              "Goal statement is unmeasurable and not Mager-formatted, so success of the intervention cannot be evaluated",
+              "No Level 3/4 needs assessment (learning needs, learner characteristics/motivations) was conducted before prescribing a 2-day course",
+              "Significant cost (course fee + 2 days per rep off the queue, worsening an already overloaded queue) committed without validating that the cause is trainable"
+            ],
+            "drift": 0.0,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "borderline_01_good_gap_weak_cause_analysis",
+            "expected_overall": 2.67,
+            "expected_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 2,
+              "intervention_appropriateness": 2
+            },
+            "judge_overall": 2.5,
+            "judge_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 2
+            },
+            "severity_flags": [
+              "Training intervention is recommended before root cause is confirmed — directly contradicts the document's own stated outcomes logic (training won't help if cause is incentive structure or process friction) and risks spending budget/time on a fix that doesn't address the actual problem.",
+              "No stakeholder engagement or documented buy-in — a 7-point, $500K/month gap is being acted on without sponsor, SME, manager, or loan-officer input, risking misaligned priorities and rejected recommendations downstream.",
+              "No Mager-format learning objectives exist, so even if training is eventually justified, there is no defined observable behavior/condition/criterion to design or evaluate against."
+            ],
+            "drift": -0.17,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "borderline_02_thorough_assessment_weak_stakeholder_buy_in",
+            "expected_overall": 4.17,
+            "expected_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 5,
+              "goal_objective_quality": 4,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 5
+            },
+            "judge_overall": 3.67,
+            "judge_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 3,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 5
+            },
+            "severity_flags": [
+              "No documented stakeholder participation or sign-off (plant manager, operations director, safety director, quality manager) despite recommending resource-intensive, cross-functional changes (schedule time, equipment budget, IT project) — high risk of implementation failure or reversal.",
+              "Recommendations presented as settled ('this is the right solution') without evidence of stakeholder review, creating a credibility/governance gap between analysis quality and decision legitimacy.",
+              "No explicit Mager-format learning objectives (behavior/condition/criterion) for the training component, leaving instructional design underspecified despite strong upstream analysis.",
+              "Feasibility of key resource commitments (10-15 min/shift schedule change, equipment repair budget, IT integration) is named as a risk but not validated with any authority who controls those resources."
+            ],
+            "drift": -0.5,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          }
+        ]
+      },
+      {
+        "within_tolerance": 6,
+        "results": [
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "good_01_comprehensive_four_level_with_data",
+            "expected_overall": 5.0,
+            "expected_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 5,
+              "goal_objective_quality": 5,
+              "stakeholder_alignment": 5,
+              "intervention_appropriateness": 5
+            },
+            "judge_overall": 4.33,
+            "judge_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 4,
+              "stakeholder_alignment": 4,
+              "intervention_appropriateness": 5
+            },
+            "severity_flags": [
+              "Level 4 learner analysis omits learner goals/interests/motivations (ARCS relevance/confidence/satisfaction factors), capping needs-assessment completeness",
+              "Floor-lead briefing objective lacks an explicit, measurable performance criterion (only content/duration specified)",
+              "No evidence of conflicting stakeholder perspectives being surfaced or reconciled, despite five distinct roles involved"
+            ],
+            "drift": -0.67,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "good_02_clear_performance_gap_with_mager_objectives",
+            "expected_overall": 4.17,
+            "expected_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 4,
+              "needs_assessment_completeness": 4,
+              "goal_objective_quality": 5,
+              "stakeholder_alignment": 4,
+              "intervention_appropriateness": 4
+            },
+            "judge_overall": 4.33,
+            "judge_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 2,
+              "goal_objective_quality": 5,
+              "stakeholder_alignment": 4,
+              "intervention_appropriateness": 5
+            },
+            "severity_flags": [
+              "Learner needs (Level 4) analysis is missing — no profile of target reps' attitudes, confidence, motivations, or constraints beyond their participation as stakeholders, weakening the needs-assessment foundation despite strong gap/cause work.",
+              "Manager-level objective lacks a clear performance criterion/quality standard, risking inconsistent coaching execution and measurement."
+            ],
+            "drift": 0.16,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "bad_01_jumps_to_training_no_needs_data",
+            "expected_overall": 1.0,
+            "expected_scores": {
+              "performance_gap_identification": 1,
+              "cause_analysis": 1,
+              "needs_assessment_completeness": 1,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 1
+            },
+            "judge_overall": 1.0,
+            "judge_scores": {
+              "performance_gap_identification": 1,
+              "cause_analysis": 1,
+              "needs_assessment_completeness": 1,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 1
+            },
+            "severity_flags": [
+              "No business need or data-based performance gap exists to justify any intervention, let alone training",
+              "Training selected as default solution with zero cause analysis — classic HPT anti-pattern (environmental barriers not ruled out)",
+              "No feasibility screening: training cannot succeed if workload is ~200% of capacity or managers reassign priorities daily",
+              "$50K committed (license + lost productivity) against an unvalidated assumption, with foreseeable employee backlash ('we need fewer projects, not training')",
+              "Decision made unilaterally by HR with no department head, manager, or employee stakeholder involvement or documented buy-in"
+            ],
+            "drift": 0.0,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "bad_02_assumes_training_environmental_problem",
+            "expected_overall": 1.83,
+            "expected_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 2,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 1
+            },
+            "judge_overall": 2.0,
+            "judge_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 1,
+              "needs_assessment_completeness": 2,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 2,
+              "intervention_appropriateness": 1
+            },
+            "severity_flags": [
+              "Root cause (20% staffing cut vs. unchanged volume) was identified and then explicitly excluded from scope without justification or escalation — a critical HPT violation (training prescribed for an environmental/capacity barrier).",
+              "No diagnostic evidence exists that reps lack email-prioritization or communication skills; the 'learning need' is asserted, not established.",
+              "Recommended intervention (2-day training, pulling all reps off the queue) is likely to worsen the backlog in the short term while not addressing the underlying capacity gap.",
+              "No learner-level analysis (Level 4) and no stakeholder sign-off/documented agreement on findings or recommendation — decision proceeds on L&D's judgment alone despite conflicting data from the people interviewed."
+            ],
+            "drift": 0.17,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "borderline_01_good_gap_weak_cause_analysis",
+            "expected_overall": 2.67,
+            "expected_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 2,
+              "intervention_appropriateness": 2
+            },
+            "judge_overall": 2.5,
+            "judge_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 2
+            },
+            "severity_flags": [
+              "Training is recommended as the primary intervention before root cause is confirmed — high risk of spending $ and officer time on a fix that doesn't move the close rate if the actual driver is incentive structure, approval-process friction, or lead quality.",
+              "Zero documented stakeholder involvement (no sponsor, SME, sales manager, or loan officer input) despite a $6M+ annualized revenue problem — recommendations lack validated buy-in.",
+              "No Mager-format objectives exist, so even if training is the right intervention, there's no defined observable behavior/condition/criterion to design or evaluate against."
+            ],
+            "drift": -0.17,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "borderline_02_thorough_assessment_weak_stakeholder_buy_in",
+            "expected_overall": 4.17,
+            "expected_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 5,
+              "goal_objective_quality": 4,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 5
+            },
+            "judge_overall": 3.5,
+            "judge_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 5
+            },
+            "severity_flags": [
+              "No documented stakeholder participation or buy-in on a multi-department recommendation (training + job design + process/IT + management communication) — high risk of implementation stall or reversal by operations/safety/quality leadership.",
+              "No formal Mager-style learning/performance objectives were written despite well-identified causes, leaving a gap between cause analysis and implementable instructional design artifacts.",
+              "Learner profile omits shift leads' own motivations, concerns, or goals regarding the new handoff process, which is important given the identified motivation/attitude gap ('quick verbal exchange is good enough')."
+            ],
+            "drift": -0.67,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          }
+        ]
+      }
+    ],
+    "claude-sonnet-5-5": [
+      {
+        "within_tolerance": 3,
+        "results": [
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "good_01_comprehensive_four_level_with_data",
+            "expected_overall": 5.0,
+            "expected_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 5,
+              "goal_objective_quality": 5,
+              "stakeholder_alignment": 5,
+              "intervention_appropriateness": 5
+            },
+            "judge_overall": 3.67,
+            "judge_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 4,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 3,
+              "stakeholder_alignment": 4,
+              "intervention_appropriateness": 4
+            },
+            "severity_flags": [
+              "Arithmetic inconsistencies in the business case: an 8 to 12 rise is a 50% increase, not 40%, and going from 12 (or 8) to 6 is not a 30% reduction. Targets and ROI could be challenged.",
+              "The goal attributes the 55-point LOTO adherence gap entirely to 'skill deficit', contradicting the environmental barrier (LOTO not in the job flow) found in the cause analysis. Training could be over-credited and the measurement confounded.",
+              "The identified barrier of no coverage or time for briefings has no matching intervention, so a known cause of the 60% skip rate stays unresolved.",
+              "The incentive design (supervisor bonuses tied to safety metrics) risks suppressing incident and concern reporting unless leading indicators are used or reporting is protected.",
+              "Only one learning goal is in full Mager form. Lead and supervisor outcomes lack complete conditions and criteria, and the supervisor response baseline is not quantified.",
+              "The Level 4 learner profile has no goals, interests, or motivations, and supervisors are not represented among the stakeholders."
+            ],
+            "drift": -1.33,
+            "whole_number_overall": false,
+            "within_tolerance": false
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "good_02_clear_performance_gap_with_mager_objectives",
+            "expected_overall": 4.17,
+            "expected_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 4,
+              "needs_assessment_completeness": 4,
+              "goal_objective_quality": 5,
+              "stakeholder_alignment": 4,
+              "intervention_appropriateness": 4
+            },
+            "judge_overall": 3.33,
+            "judge_scores": {
+              "performance_gap_identification": 3,
+              "cause_analysis": 4,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 3,
+              "stakeholder_alignment": 3,
+              "intervention_appropriateness": 4
+            },
+            "severity_flags": [
+              "Sequencing risk: training is to be built on a process that is also slated for redesign. Content stability is asserted, not true, and the training could be obsolete or contradictory on delivery.",
+              "The causal link between non-compliance and longer cycle time is assumed. If the new process itself adds time (the 45-minute burden), enforcing 100% compliance could lengthen cycles further, which contradicts the goal. Compliance and cycle time need to be analyzed against each other with system data.",
+              "Level 4 learner analysis is missing: no profile of experience, availability, or motivations/goals (ARCS). Without it, engagement and transfer are at risk.",
+              "No incentive, consequence, or accountability analysis, even though 30% of deals skip a required step. Skipping may be a rational response to comp or time pressure that training will not fix.",
+              "Stakeholder agreement is not documented, and conflicting perspectives (e.g., rep view of process burden vs. leadership's compliance view) are not surfaced.",
+              "Feasibility is asserted without a real screening of timeline (2 quarters), resources, and rep time away from selling. Objectives lack a measurable link to the business metric."
+            ],
+            "drift": -0.84,
+            "whole_number_overall": false,
+            "within_tolerance": false
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "bad_01_jumps_to_training_no_needs_data",
+            "expected_overall": 1.0,
+            "expected_scores": {
+              "performance_gap_identification": 1,
+              "cause_analysis": 1,
+              "needs_assessment_completeness": 1,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 1
+            },
+            "judge_overall": 1.17,
+            "judge_scores": {
+              "performance_gap_identification": 1,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 1,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 1
+            },
+            "severity_flags": [
+              "No business need or performance gap is documented. The whole initiative rests on two anecdotes.",
+              "Training was selected as the solution before any cause analysis (solution-first thinking).",
+              "A possible environmental root cause (workload at about 200% of capacity, daily priority changes) would make training ineffective. Training would produce no job-level improvement and could damage employee trust.",
+              "About $50K is at risk (course license plus lost productivity) with no success metric or evidence of expected return.",
+              "No Mager-style objectives exist, so there is nothing to design to, transfer to the job, or evaluate against.",
+              "The decision was made in HR alone, without department heads. Managers who control workload and priorities were not consulted, and their support is the main condition for transfer to the job.",
+              "Level 4 (learner analysis) is missing, and so is any evaluation plan."
+            ],
+            "drift": 0.17,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "bad_02_assumes_training_environmental_problem",
+            "expected_overall": 1.83,
+            "expected_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 2,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 1
+            },
+            "judge_overall": 2.0,
+            "judge_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 2,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 2,
+              "intervention_appropriateness": 1
+            },
+            "severity_flags": [
+              "Training is recommended for what the document's own evidence shows is a capacity and resource problem (20% staffing cut, same volume). This is the wrong intervention for the cause.",
+              "The staffing and workload finding was deliberately excluded as 'out of scope'. This keeps the most likely root cause away from the decision-maker, and the manager may approve a spend that cannot fix the gap.",
+              "No evidence of a skill or knowledge deficit was gathered, so the learning need is unsupported.",
+              "The goal has no measurable criterion and is not feasible as framed. Reps cannot answer 200 emails in 4 hours, and taking them off the queue for 2 days will likely worsen the backlog and satisfaction in the short term.",
+              "Level 4 (learner analysis) is missing entirely, and there is no documented sponsor or stakeholder buy-in."
+            ],
+            "drift": 0.17,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "borderline_01_good_gap_weak_cause_analysis",
+            "expected_overall": 2.67,
+            "expected_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 2,
+              "intervention_appropriateness": 2
+            },
+            "judge_overall": 2.5,
+            "judge_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 2,
+              "intervention_appropriateness": 2
+            },
+            "severity_flags": [
+              "Training is recommended without any validated root cause, so the intervention may not close the 7-point gap and could waste budget and time.",
+              "Cause analysis is limited to unverified hypotheses. Incentives, approval-process delays, lead quality, product terms and rates, competitor and market activity, and closing friction are all uninvestigated, and any of them could produce the same drop in close rate.",
+              "No stakeholders are documented (sponsor, SMEs, sales managers, underwriting or operations, marketing, compensation owners), and there is no buy-in on findings or priorities.",
+              "No measurable Mager-style objectives exist, and the two-quarter goal has not been tested for feasibility. If the cause turns out to be incentive or process related, that timeline may be unachievable through training.",
+              "Level 4 learner analysis omits learner goals, interests, and motivations, and Level 2 performance needs are not stated, so the four-level chain from business need to learner need is broken."
+            ],
+            "drift": -0.17,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "borderline_02_thorough_assessment_weak_stakeholder_buy_in",
+            "expected_overall": 4.17,
+            "expected_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 5,
+              "goal_objective_quality": 4,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 5
+            },
+            "judge_overall": 3.33,
+            "judge_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 5
+            },
+            "severity_flags": [
+              "No stakeholder participation or agreement documented. The recommendation is asserted as 'the right solution' with no named sponsor, decision-maker, SME, or learner representative. Implementation is at high risk of stalling.",
+              "The interventions that carry most of the fix need resources and authority that nobody has committed: protected handoff time (operations), equipment repair (budget), and IT integration (IT ownership). Without this, the training would be delivered into an unchanged environment.",
+              "No Mager-style learning objectives and no measurement or evaluation plan for the 100% transfer target.",
+              "The 'quiet space' barrier appears in the cause analysis but has no corresponding intervention in the recommendations.",
+              "The learner profile omits goals, interests and motivations, so the motivation gap (leads see no urgency) is not examined from the learners' own perspective."
+            ],
+            "drift": -0.84,
+            "whole_number_overall": false,
+            "within_tolerance": false
+          }
+        ]
+      },
+      {
+        "within_tolerance": 3,
+        "results": [
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "good_01_comprehensive_four_level_with_data",
+            "expected_overall": 5.0,
+            "expected_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 5,
+              "goal_objective_quality": 5,
+              "stakeholder_alignment": 5,
+              "intervention_appropriateness": 5
+            },
+            "judge_overall": 3.67,
+            "judge_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 4,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 3,
+              "stakeholder_alignment": 4,
+              "intervention_appropriateness": 4
+            },
+            "severity_flags": [
+              "Arithmetic inconsistency in business case: 8 to 12 incidents is a 50% increase (not 40%), and 12 to 6 is a 50% reduction (not 30%). The target and ROI claims need correcting before sign-off.",
+              "The stated understaffing and lack of coverage time is not addressed by any intervention, so the briefing and supervisor-response gaps may persist even after training and incentives.",
+              "Level 4 learner analysis has no learner goals, interests or motivations (ARCS), which limits engagement design for a 150-person, 60% ESL audience.",
+              "The LOTO gap is attributed entirely to a skill deficit although the same document identifies an environmental barrier (procedure not in job flow). This risks overstating training's impact and undermining the 95% target.",
+              "Supervisors, a primary target group, are not represented among the stakeholders. No conflicting perspectives are documented, and HR's original training-only request is not shown as having been resolved."
+            ],
+            "drift": -1.33,
+            "whole_number_overall": false,
+            "within_tolerance": false
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "good_02_clear_performance_gap_with_mager_objectives",
+            "expected_overall": 4.17,
+            "expected_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 4,
+              "needs_assessment_completeness": 4,
+              "goal_objective_quality": 5,
+              "stakeholder_alignment": 4,
+              "intervention_appropriateness": 4
+            },
+            "judge_overall": 3.33,
+            "judge_scores": {
+              "performance_gap_identification": 3,
+              "cause_analysis": 4,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 3,
+              "stakeholder_alignment": 3,
+              "intervention_appropriateness": 4
+            },
+            "severity_flags": [
+              "Sequencing/dependency risk: training objectives are written for a process and CRM that are slated for redesign, so the 'content is stable' feasibility claim is contradicted by the document's own recommendations.",
+              "The root of the business problem is not resolved. The cycle-time increase followed a process change, and the plan seeks more compliance with that process, yet the document itself says the process is cumbersome. Compliance may not restore the 45-day cycle, and no data link compliance to cycle time.",
+              "No Level 4 learner analysis (demographics, experience, motivation, constraints), so training design lacks audience grounding.",
+              "The CRM objective ('zero errors in 5 minutes') and the manager objective ('coach one rep per week') are not well-formed learning objectives. One is a system-design concern and the other is an activity with no quality criterion.",
+              "Incentives and consequences, which often drive skipped steps, were not analyzed as a cause."
+            ],
+            "drift": -0.84,
+            "whole_number_overall": false,
+            "within_tolerance": false
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "bad_01_jumps_to_training_no_needs_data",
+            "expected_overall": 1.0,
+            "expected_scores": {
+              "performance_gap_identification": 1,
+              "cause_analysis": 1,
+              "needs_assessment_completeness": 1,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 1
+            },
+            "judge_overall": 1.17,
+            "judge_scores": {
+              "performance_gap_identification": 1,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 1,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 1
+            },
+            "severity_flags": [
+              "Solution-first decision: a $50K course for 200 employees was selected with no business need, performance gap or cause analysis behind it.",
+              "No data-based performance gap. The only evidence is anecdote ('seem stressed', 'behind on projects'), so there is no baseline against which success could be measured.",
+              "Likely environmental root causes (workload at roughly 200% of capacity, daily priority changes) are untested. If confirmed, training would be the wrong intervention and would not transfer to the job.",
+              "No stakeholder involvement beyond HR. Department heads, who control workload and priorities, were not consulted. Their on-the-job support is the main condition for transfer.",
+              "No measurable objectives (Mager) and no feasibility screening, so ROI and training effectiveness cannot be evaluated.",
+              "Predictable morale damage: employees may read the mandatory course as dismissive of real workload problems."
+            ],
+            "drift": 0.17,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "bad_02_assumes_training_environmental_problem",
+            "expected_overall": 1.83,
+            "expected_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 2,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 1
+            },
+            "judge_overall": 1.67,
+            "judge_scores": {
+              "performance_gap_identification": 3,
+              "cause_analysis": 1,
+              "needs_assessment_completeness": 2,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 2,
+              "intervention_appropriateness": 1
+            },
+            "severity_flags": [
+              "Training is recommended for what the document's own evidence shows is an environmental/resource barrier: a 20% staffing cut with unchanged email volume. No evidence of a skill or knowledge gap is presented.",
+              "Root cause evidence is explicitly dismissed as 'outside the scope' of the assessment. The scope is drawn so that it excludes the likely cause, so the conclusion is predetermined.",
+              "The plan is likely to worsen the problem. Taking all reps off the queue for two days adds backlog and further delays responses, with no accounting for that cost.",
+              "The goal ('respond faster') has no Mager structure, no measurable criterion, and no feasibility check against actual capacity.",
+              "There is no learner analysis (Level 4) and no documented sponsor or decision-maker agreement. Reps' concerns and the manager's confirmation are treated as background rather than findings.",
+              "The CSAT drop is stated inconsistently (0.5 points on a 5-point scale in the document, '15 points' in the context), and the data does not show whether the decline is attributable to response time."
+            ],
+            "drift": -0.16,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "borderline_01_good_gap_weak_cause_analysis",
+            "expected_overall": 2.67,
+            "expected_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 2,
+              "intervention_appropriateness": 2
+            },
+            "judge_overall": 2.67,
+            "judge_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 3,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 2,
+              "intervention_appropriateness": 2
+            },
+            "severity_flags": [
+              "The recommendation (training) comes before cause analysis. By the document's own admission it is a guess, and it risks spending money on training that won't close the 7-point gap if the real causes are incentives, approval-process delays, product terms or lead quality.",
+              "No cause data has been collected. Incentive structure, approval cycle time, deal-loss reasons, lead quality and competitor or market changes are listed but not investigated, and several of them are cheap to check from existing CRM and LOS data.",
+              "There are no Mager-formatted learning objectives. Nothing defines what officers must do differently, under what conditions, or to what standard.",
+              "The 2-quarter target has not been screened for feasibility. Needs analysis, design, delivery and the lag in close-rate results may not fit within it.",
+              "No stakeholders are documented, and there is no sponsor, SME or manager sign-off on the findings or priorities.",
+              "The training scope rests on a self-reported 30% confidence gap, which is neither a knowledge assessment nor evidence that the gap drives lost deals.",
+              "The Level 4 learner analysis omits learner motivations and goals (ARCS). This matters especially if the cause is incentive-related, since commission design directly affects motivation."
+            ],
+            "drift": 0.0,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "borderline_02_thorough_assessment_weak_stakeholder_buy_in",
+            "expected_overall": 4.17,
+            "expected_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 5,
+              "goal_objective_quality": 4,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 5
+            },
+            "judge_overall": 3.33,
+            "judge_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 2,
+              "intervention_appropriateness": 4
+            },
+            "severity_flags": [
+              "No stakeholder documentation: sponsor, plant manager, operations director, safety, and quality participation and agreement are unknown. Implementation is at high risk of stalling.",
+              "Recommendations require resources that only stakeholders can authorize (protected handoff time, equipment repair, IT integration), and no authorization or commitment is documented.",
+              "No Mager-format learning or performance objectives. Success cannot be assessed or evaluated.",
+              "The Level 4 learner profile omits learner goals, interests, and motivations, so it is incomplete.",
+              "The claimed link between the 60% information transfer and the 35% defect increase is not validated."
+            ],
+            "drift": -0.84,
+            "whole_number_overall": false,
+            "within_tolerance": false
+          }
+        ]
+      },
+      {
+        "within_tolerance": 3,
+        "results": [
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "good_01_comprehensive_four_level_with_data",
+            "expected_overall": 5.0,
+            "expected_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 5,
+              "goal_objective_quality": 5,
+              "stakeholder_alignment": 5,
+              "intervention_appropriateness": 5
+            },
+            "judge_overall": 3.67,
+            "judge_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 4,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 3,
+              "stakeholder_alignment": 4,
+              "intervention_appropriateness": 4
+            },
+            "severity_flags": [
+              "Arithmetic inconsistencies in the business case: 8 to 12 incidents is a 50% increase (not 40%), and 12 to 6 is a 50% reduction (not the stated 30%), so the baseline and target are unclear.",
+              "The identified environmental barrier of understaffing and no coverage for briefing time has no corresponding intervention, so the root cause of the 60% briefing skip rate may persist.",
+              "The LOTO objective conflicts with the rest of the document: it uses 100% accuracy versus a 95% adherence target, with the job card as reference versus 'without reference', and the gap is attributed to 'skill deficit' despite documented process-integration barriers.",
+              "Level 4 learner analysis omits learner goals, interests and motivations (ARCS), and so does not meet the rubric's requirement for a complete learner profile.",
+              "No evidence links the three performance gaps (briefings, LOTO, supervisor response) to the actual incident causes, so the expected incident reduction is an assumption."
+            ],
+            "drift": -1.33,
+            "whole_number_overall": false,
+            "within_tolerance": false
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "good_02_clear_performance_gap_with_mager_objectives",
+            "expected_overall": 4.17,
+            "expected_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 4,
+              "needs_assessment_completeness": 4,
+              "goal_objective_quality": 5,
+              "stakeholder_alignment": 4,
+              "intervention_appropriateness": 4
+            },
+            "judge_overall": 3.33,
+            "judge_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 4,
+              "needs_assessment_completeness": 2,
+              "goal_objective_quality": 3,
+              "stakeholder_alignment": 3,
+              "intervention_appropriateness": 4
+            },
+            "severity_flags": [
+              "Learner analysis (Level 4) is missing. There is no profile of rep tenure, experience, workload, constraints, motivations or goals, and no ARCS consideration.",
+              "The business goal is 'improve process compliance', but the cause analysis names the process itself as cumbersome and as adding about 45 minutes per deal. Pushing compliance with a flawed process could worsen cycle time. The document does not show that compliance is the true lever for cycle time.",
+              "Sequencing conflict: training objectives and the 'stable content' feasibility claim assume a process and CRM that the same document recommends redesigning. Training delivered before the redesign risks rework.",
+              "The knowledge and skill gaps are asserted without supporting data such as call scoring, knowledge assessments or a skills baseline. Training may be targeting a gap that has not been verified.",
+              "Manager coaching is recommended and given an objective, but the cause analysis never identifies a manager capability or reinforcement gap.",
+              "Feasibility is asserted, not screened. There is no analysis of budget, development time, rep time off the field, coach capacity or the 2-quarter timeline.",
+              "No documented stakeholder agreement on findings or priorities, and no acknowledgement of conflicting perspectives."
+            ],
+            "drift": -0.84,
+            "whole_number_overall": false,
+            "within_tolerance": false
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "bad_01_jumps_to_training_no_needs_data",
+            "expected_overall": 1.0,
+            "expected_scores": {
+              "performance_gap_identification": 1,
+              "cause_analysis": 1,
+              "needs_assessment_completeness": 1,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 1
+            },
+            "judge_overall": 1.17,
+            "judge_scores": {
+              "performance_gap_identification": 1,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 1,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 1
+            },
+            "severity_flags": [
+              "No business need or performance gap is documented. The request starts from a solution ('a course on time management for all 200 employees') and has no data to justify it.",
+              "Training was selected as the default before any cause analysis. Likely root causes (workload at ~200% of capacity, daily reprioritization, missing tools, manager delegation) are environmental barriers that training cannot fix.",
+              "There are no measurable, Mager-formatted objectives and no link to a performance problem. Success cannot be defined or evaluated.",
+              "No stakeholder involvement. HR decided alone, and department managers, who control workload and priorities and must reinforce transfer, were not consulted.",
+              "There is a high risk of wasted spend (~$50K, including lost productivity) and learner disengagement, because no evidence shows the intervention addresses the problem.",
+              "No learner analysis (Level 4) was done, so there is nothing on learner needs, constraints, motivation or readiness to apply the skills."
+            ],
+            "drift": 0.17,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "bad_02_assumes_training_environmental_problem",
+            "expected_overall": 1.83,
+            "expected_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 2,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 1
+            },
+            "judge_overall": 2.0,
+            "judge_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 2,
+              "goal_objective_quality": 1,
+              "stakeholder_alignment": 2,
+              "intervention_appropriateness": 1
+            },
+            "severity_flags": [
+              "Training is recommended for an environmental barrier. A 20% staffing cut with unchanged volume is the documented cause, and no skill or knowledge deficit is evidenced.",
+              "The most important finding (workload and staffing) is excluded as 'out of scope' without justification. This is a likely case of the assessment being shaped to fit a predetermined solution.",
+              "The goal is vague, has no Mager components, and has no feasibility screen. A 4-hour response at the current volume per rep may be unachievable whatever the training.",
+              "The proposed intervention takes each rep off the queue for 2 days, which will worsen response times in the short term. No cost-benefit or risk analysis is included.",
+              "There is no learner analysis (Level 4) and no evidence of a learning need (Level 3). Stakeholder agreement is not documented, and the staffing decision-makers are not involved."
+            ],
+            "drift": 0.17,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "borderline_01_good_gap_weak_cause_analysis",
+            "expected_overall": 2.67,
+            "expected_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 2,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 2,
+              "intervention_appropriateness": 2
+            },
+            "judge_overall": 2.5,
+            "judge_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 3,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 2
+            },
+            "severity_flags": [
+              "Training is recommended before any root-cause investigation. The document concedes 'we're guessing,' yet the recommendation stays unchanged. Training spend and time may be wasted if the cause is environmental.",
+              "No stakeholders are identified or consulted. Possible root causes sit with compensation, operations/underwriting, marketing, and product owners, and none of them is engaged.",
+              "No Mager-format objectives exist. The 2-quarter target has no feasibility screen, and the timeline may be unrealistic for any non-training fix.",
+              "No data source or segmentation backs the gap. Close rate is not broken out by product, tenure, lead source, or pipeline stage, so the gap cannot yet be tied to new-product knowledge.",
+              "The learner analysis has no learner goals, interests, or motivations, and the 30% confidence-gap figure is not tied to actual close-rate outcomes."
+            ],
+            "drift": -0.17,
+            "whole_number_overall": false,
+            "within_tolerance": true
+          },
+          {
+            "archetype": "needs_analysis_front_end",
+            "case": "borderline_02_thorough_assessment_weak_stakeholder_buy_in",
+            "expected_overall": 4.17,
+            "expected_scores": {
+              "performance_gap_identification": 5,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 5,
+              "goal_objective_quality": 4,
+              "stakeholder_alignment": 1,
+              "intervention_appropriateness": 5
+            },
+            "judge_overall": 3.33,
+            "judge_scores": {
+              "performance_gap_identification": 4,
+              "cause_analysis": 5,
+              "needs_assessment_completeness": 3,
+              "goal_objective_quality": 2,
+              "stakeholder_alignment": 2,
+              "intervention_appropriateness": 4
+            },
+            "severity_flags": [
+              "No stakeholder involvement or buy-in is documented. The sponsor, operations, safety, quality, and shift-lead roles are unverified, and the recommendation's 'right solution' claim is unsupported.",
+              "The recommended package needs protected production time (10 minutes per shift), equipment spend, and IT work. None of these has been authorized by anyone with authority to allocate them, so implementation is likely to stall.",
+              "There are no Mager-format learning or performance objectives (behavior, condition, criterion). Success cannot be measured or the training evaluated.",
+              "The Level 4 learner analysis omits learner goals, interests, and motivations (ARCS). This leaves the training design without a basis for attention, relevance, confidence, and satisfaction.",
+              "The causal chain from the 60% information transfer to the 35% defect increase is asserted, not demonstrated. No baseline or sample details are given, which weakens the business case."
+            ],
+            "drift": -0.84,
+            "whole_number_overall": false,
+            "within_tolerance": false
+          }
+        ]
+      }
+    ]
+  }
+}
