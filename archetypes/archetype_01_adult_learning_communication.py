@@ -47,7 +47,9 @@ concepts in a clear, friendly, and precise manner that is effective for adult le
 
 ## EVALUATION DIMENSIONS
 
-Score each dimension 1-5 using the criteria below. Then provide an overall score (1-5)
+Score each dimension 1-5 using the criteria below. Give each dimension the score whose
+description fits best. Something only a 5 requires does not pull a score below 3 when the
+description of a 3 fits. Then provide an overall score (1-5)
 that reflects the holistic quality, weighting accuracy and adult learning alignment
 most heavily.
 
@@ -225,5 +227,5 @@ register_archetype(
     system_prompt=JUDGE_SYSTEM_PROMPT,
     human_prompt=JUDGE_HUMAN_PROMPT,
     description="Evaluates AI assistant responses to learning professionals for tone, clarity, accuracy, accessibility, and respect for adult learners.",
-    version="1.1.0",
+    version="1.1.1",
 )

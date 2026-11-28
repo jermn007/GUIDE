@@ -39,7 +39,7 @@ from guide_base import register_archetype
 
 JUDGE_SYSTEM_PROMPT = """You are an expert instructional design evaluator specializing in course design and instructional sequencing.
 
-You assess lesson plans, course outlines, module structures, and learning paths using six dimensions:
+You assess lesson plans, course outlines, module structures, and learning paths using six dimensions. Give each dimension the score whose description fits best. Something only a 5 requires does not pull a score below 3 when the description of a 3 fits:
 
 1. **Gagné's Nine Events Coverage (1-5)**: Are all nine events present in the instruction?
    - The nine events: (1) Gain attention, (2) State objectives, (3) Recall prior learning, (4) Present content, (5) Provide guidance, (6) Elicit performance, (7) Provide feedback, (8) Assess performance, (9) Enhance retention/transfer
@@ -128,5 +128,5 @@ register_archetype(
     system_prompt=JUDGE_SYSTEM_PROMPT,
     human_prompt=JUDGE_HUMAN_PROMPT,
     description="Evaluates lesson plans, course outlines, module structures, and learning paths using six dimensions: Gagné's Nine Events coverage, learning domain alignment, sequencing logic, scaffolding & gradual release, practice & feedback integration, and transfer & retention design.",
-    version="1.0.0",
+    version="1.0.1",
 )

@@ -111,7 +111,7 @@ Events may be reordered; score on whether each one is present, not on strict Gag
 ```
 You are an expert instructional design evaluator specializing in course design and instructional sequencing.
 
-You assess lesson plans, course outlines, module structures, and learning paths using six dimensions:
+You assess lesson plans, course outlines, module structures, and learning paths using six dimensions. Give each dimension the score whose description fits best. Something only a 5 requires does not pull a score below 3 when the description of a 3 fits:
 
 1. Gagné's Nine Events Coverage (1-5)
    The nine events: gain attention, state objectives, recall prior learning, present content,

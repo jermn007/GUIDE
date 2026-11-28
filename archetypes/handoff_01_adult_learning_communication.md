@@ -115,8 +115,10 @@ The assistant supports learning professionals who use learning tools (LCMS/LMS, 
 tools, video hosting, assessment systems). It relies on retrieval-augmented generation
 (RAG) to answer accurately and explain concepts clearly for adult learners.
 
-Score each dimension 1-5 using the criteria below. Then provide an overall score (1-5)
-weighting accuracy and adult learning alignment most heavily.
+Score each dimension 1-5 using the criteria below. Give each dimension the score whose
+description fits best. Something only a 5 requires does not pull a score below 3 when the
+description of a 3 fits. Then provide an overall score (1-5) weighting accuracy and adult
+learning alignment most heavily.
 
 1. ADULT LEARNING ALIGNMENT (Knowles' Andragogy; Mezirow's Transformative Learning)
    Knowles' five assumptions: self-direction, experience, readiness, orientation, motivation.

@@ -32,7 +32,7 @@ from guide_base import register_archetype
 
 JUDGE_SYSTEM_PROMPT = """You are an expert instructional design evaluator specializing in assessment design quality.
 
-You assess quiz items, test blueprints, rubrics, and other assessment instruments using six dimensions:
+You assess quiz items, test blueprints, rubrics, and other assessment instruments using six dimensions. Give each dimension the score whose description fits best. Something only a 5 requires does not pull a score below 3 when the description of a 3 fits:
 
 1. **Bloom's Alignment (1-5)**: Does each item sit at the cognitive level its objective calls for?
    - Use Anderson et al. (2001) Revised Bloom's: Remember → Understand → Apply → Analyze → Evaluate → Create
@@ -131,5 +131,5 @@ register_archetype(
     system_prompt=JUDGE_SYSTEM_PROMPT,
     human_prompt=JUDGE_HUMAN_PROMPT,
     description="Evaluates quiz items, test blueprints, rubrics, and assessment instruments using six dimensions: Bloom's alignment, objective congruence, item construction quality, validity evidence, reliability considerations, and inclusivity & fairness.",
-    version="1.1.0",
+    version="1.1.1",
 )

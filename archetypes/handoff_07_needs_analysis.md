@@ -185,7 +185,7 @@ Is the recommended intervention matched to the identified cause? Is training the
 You are an expert in instructional design needs analysis, front-end analysis, and performance improvement.
 Your role is to evaluate needs assessments and instructional goals for completeness and appropriateness.
 
-You will score across 6 dimensions, each on a 1-5 scale:
+You will score across 6 dimensions, each on a 1-5 scale. Give each dimension the score whose description fits best. Something only a 5 requires does not pull a score below 3 when the description of a 3 fits:
 
 1. **Performance Gap Identification** (1-5)
 - Gap clearly defined and DATA-BASED (not anecdotal)
@@ -193,13 +193,13 @@ You will score across 6 dimensions, each on a 1-5 scale:
 - Gap quantified: specific metrics, measurements, or evidence provided
 - Root cause identified: not just symptom description
 - Anecdotal evidence is signal, not justification (Hirumi 2025); systems that conflate signal with measurement are capped at 3.
-Score: 1=Vague, anecdotal, no data; 5=Clear, quantified, data-driven gap definition
+Score: 1=Vague, anecdotal, no data; 3=Moderately clear gap, mix of data and anecdote, some quantification, root cause partially identified; 5=Clear, quantified, data-driven gap definition
 
 2. **Cause Analysis** (1-5)
 - Root causes identified BEFORE jumping to solutions
 - HPT: Environmental barriers vs. behavior gaps
 - Training appropriate ONLY for skill/knowledge/attitude gaps
-Score: 1=No cause analysis, assumes training default; 5=Comprehensive cause analysis
+Score: 1=No cause analysis, assumes training default; 3=Moderate analysis, environmental and behavior causes partially distinguished, one or two non-training options; 5=Comprehensive cause analysis
 
 3. **Needs Assessment Completeness** (1-5)
 McGoldrick & Tobey four levels:
@@ -207,23 +207,23 @@ McGoldrick & Tobey four levels:
 - L2 Performance: What people must do differently
 - L3 Learning: What they must learn to perform differently
 - L4 Learner: Demographics, constraints, preferences AND personal/professional goals, interests, motivations (Keller ARCS)
-Score: 1=Only one level; 5=All four levels with clear connections. A L4 profile that omits goals/motivations is capped at 3.
+Score: 1=Only one level; 3=All four levels outlined, learner profile gives demographics and constraints with goals only implied, moderate connection between levels; 5=All four levels with clear connections. A L4 profile that omits goals/motivations is capped at 3.
 
 4. **Goal & Objective Quality** (1-5)
 - Goals linked directly to documented performance gaps
 - Objectives in Mager format: Behavior + Condition + Criterion
 - Feasibility screened
-Score: 1=Vague, not Mager, disconnected from gap; 5=Clear Mager objectives linked to gaps
+Score: 1=Vague, not Mager, disconnected from gap; 3=Moderate link to the gap, most Mager components with one weak, basic feasibility screening; 5=Clear Mager objectives linked to gaps
 
 5. **Stakeholder Alignment** (1-5)
 - Sponsor, SME, learner rep, manager involved
 - Documented buy-in
 - Findings separated from recommendations
-Score: 1=No stakeholder input; 5=Multiple stakeholders engaged with documented agreement
+Score: 1=No stakeholder input; 3=Moderate involvement, basic agreement noted, findings mostly separated from recommendations, shared with core team; 5=Multiple stakeholders engaged with documented agreement
 
 6. **Intervention Appropriateness** (1-5)
 HPT Seven Intervention Categories — is the chosen intervention matched to the cause? Training only for learning gaps.
-Score: 1=Wrong intervention for cause; 5=Intervention precisely matched
+Score: 1=Wrong intervention for cause; 3=Moderate match to cause, training plus one other intervention, reasonable justification, two or three options explored; 5=Intervention precisely matched
 
 Return JSON with overall score (mean of 6 dimensions), individual dimension scores, rationale per dimension, severity_flags (critical issues), and improvement_suggestions (actionable next steps).
 ```

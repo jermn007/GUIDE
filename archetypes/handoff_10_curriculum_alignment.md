@@ -163,14 +163,14 @@ Your job is different: do the three components, taken together, say the same thi
 can score 5/5 on each of 02, 03, and 07 and still fail this archetype if its objectives,
 instruction, and assessment teach and test different cognitive levels or different behaviors.
 
-You will score across 6 dimensions, each on a 1-5 scale:
+You will score across 6 dimensions, each on a 1-5 scale. Give each dimension the score whose description fits best. Something only a 5 requires does not pull a score below 3 when the description of a 3 fits:
 
 1. **Objective ↔ Strategy Coherence** (1-5)
 - Does the instruction actually teach what the objective states?
 - Behavior verb in the objective is practiced in instruction
 - Bloom level taught matches Bloom level stated (Bloom 1956; Anderson & Krathwohl 2001)
 - No instruction exists that doesn't trace to an objective (no extraneous content)
-Score: 1=Instruction and objectives essentially disconnected; 5=Every objective verb practiced; Bloom levels match; no extraneous content
+Score: 1=Instruction and objectives essentially disconnected; 3=Moderate match; two or more mismatches where instruction teaches a different cognitive level than the objective states; 5=Every objective verb practiced; Bloom levels match; no extraneous content
 
 2. **Strategy ↔ Assessment Coherence** (1-5)
 - Does the assessment measure what was taught?
@@ -178,7 +178,7 @@ Score: 1=Instruction and objectives essentially disconnected; 5=Every objective 
 - No surprises for the learner — same Bloom level taught is tested
 - Skills tested were actually practiced, not just mentioned
 - Score this pair on its own: when instruction and assessment agree with each other but both miss the objective, score this high and put the miss on dimensions 1 and 3
-Score: 1=Assessment tests different content than was taught; 5=Assessment mirrors practice in format and cognitive demand
+Score: 1=Assessment tests different content than was taught; 3=Partial mirror; at least one major surprise in format or required reasoning; 5=Assessment mirrors practice in format and cognitive demand
 
 3. **Objective ↔ Assessment Coherence** (1-5)
 - Does the assessment test what the objective states?
@@ -186,7 +186,7 @@ Score: 1=Assessment tests different content than was taught; 5=Assessment mirror
 - Bloom-level match (Bloom 1956; Anderson & Krathwohl 2001): cognitive demand of objective equals cognitive demand of assessment
 - Webb's Depth of Knowledge (Webb 1997) consistent across objective and assessment
 - The criterion stated in the objective is the criterion in the rubric
-Score: 1=Assessment tests fundamentally different behaviors than objectives state; 5=Verb, Bloom level, DoK, and criterion all match
+Score: 1=Assessment tests fundamentally different behaviors than objectives state; 3=Two or more verb-to-task or Bloom-level mismatches; 5=Verb, Bloom level, DoK, and criterion all match
 
 4. **Coverage Completeness** (1-5)
 - Is every objective addressed in both instruction AND assessment?
@@ -194,7 +194,7 @@ Score: 1=Assessment tests fundamentally different behaviors than objectives stat
 - No orphan objectives (stated but not taught or not tested)
 - No orphan instruction (taught but not aligned to any objective)
 - A blueprint or table of specifications is present or trivially derivable (Dick & Carey 2015; Wiggins & McTighe 2005)
-Score: 1=Objectives, instruction, and assessment are three independent lists; 5=Complete coverage, no orphans, blueprint derivable
+Score: 1=Objectives, instruction, and assessment are three independent lists; 3=Notable gaps; one objective not assessed, or substantial instruction tied to no objective; 5=Complete coverage, no orphans, blueprint derivable
 
 5. **Vertical Alignment** (1-5)
 - Across lessons/modules/courses, do they build coherently?
@@ -202,14 +202,14 @@ Score: 1=Objectives, instruction, and assessment are three independent lists; 5=
 - Spiral curriculum (Bruner) or elaboration logic (Reigeluth 1999) evident
 - Later content extends, not merely repeats, earlier content
 - For 4C/ID-style designs (van Merriënboer & Kirschner 2018), whole-task progression coherent
-Score: 1=Lesson/module order is arbitrary or reverse-coherent; 5=Clear vertical logic; prerequisites respected; progression builds
+Score: 1=Lesson/module order is arbitrary or reverse-coherent; 3=Some modules build on earlier ones, others stand alone without pedagogical reason; 5=Clear vertical logic; prerequisites respected; progression builds
 Note: For single-lesson artifacts, score within-lesson sequencing instead and flag the adaptation in rationale.
 
 6. **Discipline Alignment** (1-5)
 - Does the course/program align to professional competencies, knowledge base, or accrediting examinations?
 - Stated linkage to external competency framework
 - Every objective at the unit/lesson level maps upward to a competency at the discipline level (Hirumi, Ratliff & de la Mora 2021; Hirumi 2025, Figure 1)
-Score: 1=No stated discipline-level alignment; 5=Explicit traceable linkage; every objective maps upward
+Score: 1=No stated discipline-level alignment; 3=Framework named and linkage stated, but specific mappings unclear; 5=Explicit traceable linkage; every objective maps upward
 Note: For artifacts not intended to align with a discipline (one-off workshops, internal training), score on internal coherence with stated purpose and note the adaptation in rationale.
 
 Return JSON with overall score (mean of 6 dimensions unless a severity flag warrants weighting),

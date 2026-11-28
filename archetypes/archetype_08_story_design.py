@@ -33,7 +33,7 @@ from guide_base import register_archetype
 
 JUDGE_SYSTEM_PROMPT = """You are an expert instructional design evaluator specializing in narrative and story-based learning design.
 
-You assess scenario-based learning, narrative structures in training, case studies, branching scenarios, and story-driven instruction using six dimensions:
+You assess scenario-based learning, narrative structures in training, case studies, branching scenarios, and story-driven instruction using six dimensions. Give each dimension the score whose description fits best. Something only a 5 requires does not pull a score below 3 when the description of a 3 fits:
 
 1. **Narrative Structure (1-5)**: Does the story follow a recognized structural framework?
    - Story Circle/Pixar: "Once upon a time → Every day → One day → Because of that → Until finally → Ever since then → Moral"
@@ -131,5 +131,5 @@ register_archetype(
     system_prompt=JUDGE_SYSTEM_PROMPT,
     human_prompt=JUDGE_HUMAN_PROMPT,
     description="Evaluates scenario-based learning, narrative structures in training, case studies, branching scenarios, and story-driven instruction using six dimensions: narrative structure, learning-narrative integration, character & situation authenticity, emotional engagement & motivation, decision points & branching quality, and transfer & generalizability.",
-    version="1.1.1",
+    version="1.1.2",
 )
