@@ -32,6 +32,9 @@ synthesizer, and the reviser instead of relying on that file:
 - Archetype 11: a `measurement_plan` scorecard goes into the composite like any other. An
   `impact_report` scorecard is the evidence verdict (`excellent` at 4.5 and up, `good` from 3.5, `fair`
   from 2.5, `poor` below 2.5); it is never averaged into the composite, and it adds no cap.
+- An impact report's severity flags and suggestions stay in the synthesizer's `evidence` object. They
+  never go into `ranked_severity` or `next_actions`, and the reviser never routes them to a design
+  agent: they are about the evaluation, not about the instruction.
 - A measurement plan the router marked as expected, and that is absent, is a finding. It is not a score.
 
 The agents keep nothing between calls and the artifacts exist only in this conversation. Whenever
@@ -63,9 +66,12 @@ or cosmetic), so the synthesizer can rank them.
    `acceptance_gate` mode over every design artifact (leave an impact report out of the gate's
    input). When the plan has `guide-summative-eval` with `scoring_mode` `impact_report`, run it
    now, with the measurement plan as its reference when there is one. Then run
-   `guide-synthesizer` over all scorecards, with the router's `measurement_plan` object, telling
-   it which scorecard is the impact report. Its verdict is exactly one of ship, light_revision,
-   revise, or redesign; when only an impact report was scored, there is no design verdict.
+   `guide-synthesizer` over all scorecards, with the router's `measurement_plan` object (pass it
+   every time, including when only an impact report was scored), telling it which scorecard is
+   the impact report and that the report's flags stay in `evidence`. Ask it to rank only the
+   design findings. Its verdict is exactly one of ship, light_revision, revise, or redesign;
+   when only an impact report was scored, there is no design verdict, and `ranked_severity` and
+   `next_actions` are empty.
 6. **Revise when asked for.** Keep a round counter that starts at 1. On light_revision or
    revise, spawn `guide-reviser` with the synthesizer's output, the router's `dispatch_plan`, and
    the counter, then run its `revision_plan` as written (it ends with the gate and the
@@ -83,6 +89,10 @@ Lead with the synthesizer's verdict and composite, then the ranked severity find
 actions, then one line per archetype score. Offer the full JSON on request.
 
 When there is an evidence verdict, give it its own line after the design verdict, in the
-synthesizer's separate wording. Never fold the two into one sentence or one number.
+synthesizer's separate wording. Never fold the two into one sentence or one number. List the
+impact report's findings under their own heading, "Evidence findings", taken from the
+synthesizer's `evidence` object. Do not put them among the ranked findings or the next actions.
+When only an impact report was scored, the report is the evidence verdict and the evidence
+findings; there are no ranked findings and no next actions to show.
 
 Request: $ARGUMENTS
