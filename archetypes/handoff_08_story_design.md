@@ -188,7 +188,7 @@ You assess scenario-based learning, narrative structures in training, case studi
 - Emotional stakes should feel earned and believable
 - Score 5: Characters are vivid, relatable, with realistic motivations; scenarios are grounded in learner reality; decisions involve genuine dilemmas
 - Score 3: Characters are adequate; scenarios are recognizable but somewhat idealized; some decisions feel a bit contrived
-- Score 1: Characters feel generic or unrelatable; scenarios are unrealistic or clichéd; decisions lack authenticity
+- Score 1: Characters feel generic or unrelatable; scenarios are unrealistic, clichéd, or divorced from the learners' context; decisions lack authenticity
 
 4. **Emotional Engagement & Motivation (1-5)**: Does the narrative create productive tension that drives engagement?
 - Emotional stakes should amplify learning, not impair it

@@ -1,0 +1,959 @@
+{
+  "guide_version": "3.5.0 + unreleased changes",
+  "date": "2026-11-28",
+  "backend": "cli (Claude Code 2.1.226)",
+  "model": "claude-sonnet-5-5",
+  "tolerance": 0.7,
+  "note": "The 30 edge cases of archetypes 05 to 09 after they were rewritten to hold the artifact itself (commit 10a8726), scored 1 time(s) each. Before the rewrite the judge was sent a description of each artifact that often stated the verdict.",
+  "cases": 30,
+  "runs": [
+    {
+      "within_tolerance": 23,
+      "mean_drift": -0.42,
+      "mean_absolute_drift": 0.53,
+      "results": [
+        {
+          "archetype": "wcag_accessibility",
+          "case": "good_01_fully_accessible_module",
+          "expected_overall": 5.0,
+          "expected_scores": {
+            "perceivable": 5,
+            "operable": 5,
+            "understandable": 5,
+            "robust": 5,
+            "udl_integration": 5,
+            "remediation_feasibility": 5
+          },
+          "judge_overall": 3.83,
+          "judge_scores": {
+            "perceivable": 4,
+            "operable": 3,
+            "understandable": 3,
+            "robust": 4,
+            "udl_integration": 4,
+            "remediation_feasibility": 5
+          },
+          "severity_flags": [],
+          "drift": -1.17,
+          "whole_number_overall": false,
+          "within_tolerance": false
+        },
+        {
+          "archetype": "wcag_accessibility",
+          "case": "good_02_well_structured_with_uدl",
+          "expected_overall": 4.67,
+          "expected_scores": {
+            "perceivable": 5,
+            "operable": 4,
+            "understandable": 5,
+            "robust": 4,
+            "udl_integration": 5,
+            "remediation_feasibility": 5
+          },
+          "judge_overall": 4.17,
+          "judge_scores": {
+            "perceivable": 4,
+            "operable": 4,
+            "understandable": 4,
+            "robust": 4,
+            "udl_integration": 4,
+            "remediation_feasibility": 5
+          },
+          "severity_flags": [],
+          "drift": -0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "wcag_accessibility",
+          "case": "bad_01_no_accessibility_features",
+          "expected_overall": 1.17,
+          "expected_scores": {
+            "perceivable": 1,
+            "operable": 1,
+            "understandable": 2,
+            "robust": 1,
+            "udl_integration": 1,
+            "remediation_feasibility": 1
+          },
+          "judge_overall": 1.0,
+          "judge_scores": {
+            "perceivable": 1,
+            "operable": 1,
+            "understandable": 1,
+            "robust": 1,
+            "udl_integration": 1,
+            "remediation_feasibility": 1
+          },
+          "severity_flags": [
+            "Instructional images with no text alternative: 9 process flowcharts and 31 interface screenshots have no alt text or description.",
+            "Drag-and-drop items are pictures with no text labels, so they have no accessible name or equivalent.",
+            "Uncaptioned instructional media: 6 videos (22 min) have no captions, transcript or audio description.",
+            "Content is unreachable by keyboard: all 14 practice activities (drag-and-drop, drawing, hover-to-reveal) are mouse-only, and there is no tab order or visible focus indicator.",
+            "Keyboard trap: on several screens focus enters the activity frame and cannot leave without a mouse.",
+            "Unlabeled controls: NVDA announces 'button, button, button', and the module has no ARIA attributes.",
+            "Meaning carried by colour alone: task types (red = complex, blue = simple, yellow = critical) have no icon, pattern or text label.",
+            "Low contrast: text on some panel backgrounds is 3.2:1, below the 4.5:1 minimum.",
+            "Error messages ('Error in step 3') give no explanation or correction guidance.",
+            "Invalid HTML (missing closing tags, orphaned divs) and a fixed-width layout with a broken phone view.",
+            "The module is required for 500+ employees but has no alternative version, so employees with disabilities cannot complete mandatory training. This is a legal and equity risk."
+          ],
+          "drift": -0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "wcag_accessibility",
+          "case": "bad_02_interactive_drag_drop_no_keyboard",
+          "expected_overall": 1.67,
+          "expected_scores": {
+            "perceivable": 2,
+            "operable": 1,
+            "understandable": 2,
+            "robust": 2,
+            "udl_integration": 1,
+            "remediation_feasibility": 2
+          },
+          "judge_overall": 1.5,
+          "judge_scores": {
+            "perceivable": 1,
+            "operable": 1,
+            "understandable": 2,
+            "robust": 1,
+            "udl_integration": 1,
+            "remediation_feasibility": 3
+          },
+          "severity_flags": [
+            "Instructional images of plant parts have no text alternative.",
+            "Core drag-and-drop task is not operable by keyboard, and no alternative exists. Next is disabled until the drag is complete, so keyboard users cannot proceed.",
+            "Draggable labels are announced as 'unlabeled button' (unlabeled controls).",
+            "Correct and incorrect feedback is conveyed by color and a visual icon only. Nothing is announced and no text is shown.",
+            "No visible focus indicator.",
+            "No touch alternative for phone or tablet, and no non-drag path through the activity."
+          ],
+          "drift": -0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "wcag_accessibility",
+          "case": "borderline_01_good_structure_missing_captions",
+          "expected_overall": 4.33,
+          "expected_scores": {
+            "perceivable": 3,
+            "operable": 5,
+            "understandable": 5,
+            "robust": 5,
+            "udl_integration": 4,
+            "remediation_feasibility": 4
+          },
+          "judge_overall": 3.67,
+          "judge_scores": {
+            "perceivable": 2,
+            "operable": 4,
+            "understandable": 4,
+            "robust": 5,
+            "udl_integration": 3,
+            "remediation_feasibility": 4
+          },
+          "severity_flags": [
+            "Uncaptioned instructional media: Video 5 (15-minute equipment demonstration) has no captions, and the auto-generated output for equipment terms was unusable. The course serves deaf and hard-of-hearing learners.",
+            "Inadequate captions on Videos 1-4: automatic captions were only about 70% accurate in the spot check, so roughly 3 in 10 words are wrong. This does not meet 1.2.2 for instructional content.",
+            "Missing transcripts: none exist for Videos 4 and 5. Deaf-blind learners, and anyone who can't use the captions, have no text alternative.",
+            "No audio description: several videos show steps on screen that the narration doesn't describe. Blind and low-vision learners can't follow the procedures (1.2.5)."
+          ],
+          "drift": -0.66,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "wcag_accessibility",
+          "case": "borderline_02_accessible_but_poor_focus_indicators",
+          "expected_overall": 3.67,
+          "expected_scores": {
+            "perceivable": 3,
+            "operable": 3,
+            "understandable": 4,
+            "robust": 4,
+            "udl_integration": 3,
+            "remediation_feasibility": 5
+          },
+          "judge_overall": 3.17,
+          "judge_scores": {
+            "perceivable": 3,
+            "operable": 3,
+            "understandable": 3,
+            "robust": 3,
+            "udl_integration": 3,
+            "remediation_feasibility": 4
+          },
+          "severity_flags": [
+            "Instructional charts in the activity section have the alt text \"Chart\" and no long description, so they have no meaningful text alternative (1.1.1).",
+            "Links inside paragraphs are distinguished only by color, with no underline. The low-vision testers could not identify them (1.4.1).",
+            "The keyboard focus indicator is a 1px #A6A6A6 outline, about 2.4:1 on white and about 2.2:1 on #F2F2F2. It is below 3:1 (1.4.11, 2.4.7), and keyboard users reported losing their place.",
+            "The notes make compliance claims (\"ARIA attributes are correctly applied\", \"text is at 4.5:1 or higher\") with no testing, tool output or screen reader evidence behind them."
+          ],
+          "drift": -0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "formative_evaluation_protocol",
+          "case": "good_01_comprehensive_four_phase",
+          "expected_overall": 5.0,
+          "expected_scores": {
+            "phase_coverage": 5,
+            "evaluator_selection": 5,
+            "data_collection_alignment": 5,
+            "revision_decision_framework": 5,
+            "feasibility_practicality": 5,
+            "usability_integration": 5
+          },
+          "judge_overall": 3.33,
+          "judge_scores": {
+            "phase_coverage": 4,
+            "evaluator_selection": 4,
+            "data_collection_alignment": 3,
+            "revision_decision_framework": 3,
+            "feasibility_practicality": 2,
+            "usability_integration": 4
+          },
+          "severity_flags": [
+            "No time or budget reserved for revisions: phases run back-to-back with no revision windows. The 'fix critical issues before the field trial' rule is unschedulable, and there is only about one week after the field trial before rollout.",
+            "No participant protection: there is no informed consent, confidentiality or data-handling plan. HR-recruited employees may feel pressure to volunteer. Manager interviews about job performance could expose individual employees. Nothing says findings won't affect their evaluations.",
+            "Data is collected without decision rules beyond Phase 1. There are no thresholds for the pre/post gain, SUS score, time on task, or the number of learners who must encounter a problem to trigger revision.",
+            "Budget inconsistencies and underestimates: the incentive line ($15K) doesn't match the plan (about $3.75K at $50 per session). Evaluation takes 60% of the project budget. The 10-hour analysis allocation is implausibly low for the data volume.",
+            "Instruments don't trace to evaluation questions. No evaluation questions are stated, and no instruments are attached. The pre/post test and the manager transfer interview have no development or validation plan.",
+            "Risk of summative claims from formative data: a 50-person field trial with pre/post testing and job-transfer claims could be read as proof of effectiveness. The plan doesn't limit what can be concluded.",
+            "Independence is not established: the ID specialist both reviews the design and analyzes all the data. The plan doesn't say whether facilitators and observers are separate from the development team."
+          ],
+          "drift": -1.67,
+          "whole_number_overall": false,
+          "within_tolerance": false
+        },
+        {
+          "archetype": "formative_evaluation_protocol",
+          "case": "good_02_expert_review_with_right_experts",
+          "expected_overall": 4.83,
+          "expected_scores": {
+            "phase_coverage": 5,
+            "evaluator_selection": 5,
+            "data_collection_alignment": 5,
+            "revision_decision_framework": 4,
+            "feasibility_practicality": 5,
+            "usability_integration": 5
+          },
+          "judge_overall": 2.83,
+          "judge_scores": {
+            "phase_coverage": 2,
+            "evaluator_selection": 3,
+            "data_collection_alignment": 3,
+            "revision_decision_framework": 3,
+            "feasibility_practicality": 3,
+            "usability_integration": 3
+          },
+          "severity_flags": [
+            "No learners from the target population are involved at any point; all findings are expert predictions about learner experience.",
+            "No time or resources are left to revise: the report is delivered at the end of the week when the launch decision is due, and no revision, verification, or re-check window is planned.",
+            "Independence of evaluators is not established. The Training Manager (SME) may be the sponsor or an interested party, and no conflict-of-interest or independence statement is given.",
+            "The post-launch fallback has no decision rule: 'further phases will be considered if issues arise' sets no trigger, metric, or owner, so learner data could be collected with no defined use.",
+            "The 'Must fix' definition covers only usability and accessibility barriers, so content-accuracy or instructional-effectiveness problems have no defined severity or threshold for action.",
+            "The plan asserts that expert review is 'sufficient' without evidence. Its findings should not be used to claim the simulation is effective or learner-ready."
+          ],
+          "drift": -2.0,
+          "whole_number_overall": false,
+          "within_tolerance": false
+        },
+        {
+          "archetype": "formative_evaluation_protocol",
+          "case": "bad_01_skips_to_field_trial_no_foundation",
+          "expected_overall": 1.17,
+          "expected_scores": {
+            "phase_coverage": 1,
+            "evaluator_selection": 1,
+            "data_collection_alignment": 1,
+            "revision_decision_framework": 1,
+            "feasibility_practicality": 2,
+            "usability_integration": 1
+          },
+          "judge_overall": 1.0,
+          "judge_scores": {
+            "phase_coverage": 1,
+            "evaluator_selection": 1,
+            "data_collection_alignment": 1,
+            "revision_decision_framework": 1,
+            "feasibility_practicality": 1,
+            "usability_integration": 1
+          },
+          "severity_flags": [
+            "No independent evaluator: teachers 'monitoring' is the only role, and teachers have a stake in the course's success.",
+            "Data is collected with no decision rule: test scores are gathered, but there is no threshold, no criteria for what counts as failure and no process linking results to revisions.",
+            "Instruments do not match evaluation questions: the plan has no evaluation questions, and end-of-semester scores cannot diagnose design problems.",
+            "No participant protection: about 400 minors will take an untested course, and the plan has no consent or assent, no data privacy and no safeguards for students who are harmed academically.",
+            "No time or budget left to revise: cost is 'None,' revisions happen only after the semester, and there is no plan for a fix cycle during the course.",
+            "Risk of summative claims from formative data: the plan uses an end-of-semester score to judge 'whether students learn it.' This is a summative judgement with no baseline, comparison group or validated instrument.",
+            "No expert review or one-to-one testing before full deployment to all 14 sections, so students are exposed to undetected errors."
+          ],
+          "drift": -0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "formative_evaluation_protocol",
+          "case": "bad_02_no_data_collection_instruments",
+          "expected_overall": 1.67,
+          "expected_scores": {
+            "phase_coverage": 3,
+            "evaluator_selection": 2,
+            "data_collection_alignment": 1,
+            "revision_decision_framework": 1,
+            "feasibility_practicality": 2,
+            "usability_integration": 1
+          },
+          "judge_overall": 1.33,
+          "judge_scores": {
+            "phase_coverage": 2,
+            "evaluator_selection": 1,
+            "data_collection_alignment": 1,
+            "revision_decision_framework": 1,
+            "feasibility_practicality": 2,
+            "usability_integration": 1
+          },
+          "severity_flags": [
+            "Data is collected with no decision rule: there is no revision threshold, severity scale or criteria for acting on findings.",
+            "Instruments don't match any evaluation questions: no questions or instruments are defined, so collection is informal feedback only.",
+            "No participant protection: no consent, confidentiality, or voluntary-participation provisions, which matter especially for employees evaluating employer-mandated training.",
+            "No independent evaluator is identified: the team that built the module appears to run the evaluation, with no stated safeguard against bias.",
+            "No time or budget is reserved for revisions: the 6 weeks are not allocated, and nothing shows revisions between phases or after the last one are covered.",
+            "Risk of overstated claims: 'whether they like it' is satisfaction data, and it can't support conclusions about learning effectiveness."
+          ],
+          "drift": -0.34,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "formative_evaluation_protocol",
+          "case": "borderline_01_good_phases_wrong_evaluators",
+          "expected_overall": 3.67,
+          "expected_scores": {
+            "phase_coverage": 5,
+            "evaluator_selection": 2,
+            "data_collection_alignment": 4,
+            "revision_decision_framework": 4,
+            "feasibility_practicality": 5,
+            "usability_integration": 2
+          },
+          "judge_overall": 3.0,
+          "judge_scores": {
+            "phase_coverage": 4,
+            "evaluator_selection": 2,
+            "data_collection_alignment": 4,
+            "revision_decision_framework": 3,
+            "feasibility_practicality": 3,
+            "usability_integration": 2
+          },
+          "severity_flags": [
+            "No media/technology expert on the expert panel, even though the course is delivered through a custom LMS interface. The third reviewer is a department manager.",
+            "No independent evaluator. The designer reviews the course, observes the one-to-one sessions, keeps the issue log and decides on revisions.",
+            "The one-to-one sample is unrepresentative. All three learners have 5+ years of experience, with no average or below-average learners, so novice difficulties will go undetected. The small group is a self-selected first-to-reply sample.",
+            "No participant protection is described: no informed consent, voluntary participation, confidentiality of observation, interview and test data, or assurance that performance will not reach managers. This matters because employees are evaluated in a corporate setting and a manager is a reviewer.",
+            "No time or budget is left to revise after the field trial. Weeks 7-10 are the last phase, and there is no revision week or budget line after it. Nothing is scheduled between the expert review and the one-to-one either, despite the rule that Critical issues are fixed before the next phase.",
+            "Data is collected without decision rules. The tests, survey and LMS completion data have no mastery, gain, satisfaction or completion thresholds that would trigger revision."
+          ],
+          "drift": -0.67,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "formative_evaluation_protocol",
+          "case": "borderline_02_thorough_data_no_revision_framework",
+          "expected_overall": 4.33,
+          "expected_scores": {
+            "phase_coverage": 5,
+            "evaluator_selection": 5,
+            "data_collection_alignment": 5,
+            "revision_decision_framework": 2,
+            "feasibility_practicality": 4,
+            "usability_integration": 5
+          },
+          "judge_overall": 3.67,
+          "judge_scores": {
+            "phase_coverage": 5,
+            "evaluator_selection": 4,
+            "data_collection_alignment": 4,
+            "revision_decision_framework": 1,
+            "feasibility_practicality": 4,
+            "usability_integration": 4
+          },
+          "severity_flags": [
+            "No decision rule: data is collected across 4 phases and 11 instruments, but there is no severity scale, revision threshold, prioritization or tracking of what gets changed.",
+            "No participant protection: the plan has no mention of informed consent, confidentiality of learner and manager data, voluntary participation or data storage.",
+            "Little time to revise: 2 to 3 day buffers between phases are not enough to make course changes, and the field trial begins right after the small group.",
+            "Risk of summative claims from formative data: small-group 'first outcome data' and field-trial pre/post results could be read as effectiveness evidence, and the plan states no limits on how they will be used.",
+            "No independent evaluator for learner phases: the facilitators and designers who run the one-to-one and small group sessions are not named as independent from the project team, so there is a risk of bias."
+          ],
+          "drift": -0.66,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "needs_analysis_front_end",
+          "case": "good_01_comprehensive_four_level_with_data",
+          "expected_overall": 5.0,
+          "expected_scores": {
+            "performance_gap_identification": 5,
+            "cause_analysis": 5,
+            "needs_assessment_completeness": 5,
+            "goal_objective_quality": 5,
+            "stakeholder_alignment": 5,
+            "intervention_appropriateness": 5
+          },
+          "judge_overall": 4.0,
+          "judge_scores": {
+            "performance_gap_identification": 4,
+            "cause_analysis": 4,
+            "needs_assessment_completeness": 5,
+            "goal_objective_quality": 3,
+            "stakeholder_alignment": 4,
+            "intervention_appropriateness": 4
+          },
+          "severity_flags": [
+            "Arithmetic inconsistency in the business case: 8 to 12 incidents is a 50% increase, not 40%. This undermines credibility of the headline figure.",
+            "The LOTO objective criterion (100% accuracy within 30 seconds) conflicts with the 95% performance target. The 30-second standard has no stated basis. Learning outcomes and job performance requirements are therefore not fully aligned.",
+            "Tying supervisor bonuses to safety metrics risks under-reporting of incidents and concerns, which could hide the problem. It is not tied to the target behavior (responding to concerns within 24 hours).",
+            "No training or performance objective is written for supervisors, although they have a stated learning need (using the tracking system and responding within 24 hours). Supervisors also did not take part in the analysis.",
+            "No evidence links the three targeted behaviors to the actual causes of the 12 incidents, so the expected incident reduction (12 to 6) is unsupported."
+          ],
+          "drift": -1.0,
+          "whole_number_overall": false,
+          "within_tolerance": false
+        },
+        {
+          "archetype": "needs_analysis_front_end",
+          "case": "good_02_clear_performance_gap_with_mager_objectives",
+          "expected_overall": 4.17,
+          "expected_scores": {
+            "performance_gap_identification": 4,
+            "cause_analysis": 4,
+            "needs_assessment_completeness": 4,
+            "goal_objective_quality": 5,
+            "stakeholder_alignment": 4,
+            "intervention_appropriateness": 4
+          },
+          "judge_overall": 3.67,
+          "judge_scores": {
+            "performance_gap_identification": 4,
+            "cause_analysis": 4,
+            "needs_assessment_completeness": 4,
+            "goal_objective_quality": 3,
+            "stakeholder_alignment": 3,
+            "intervention_appropriateness": 4
+          },
+          "severity_flags": [
+            "Feasibility check contradicts the recommendations. It calls the content stable, but streamlining the process and redesigning the CRM will change what the objectives teach. Training built now could be obsolete at launch.",
+            "The core causal assumption is untested. The document never shows that higher compliance will cut cycle time. Rep survey data suggests the process itself adds about 45 minutes per deal, so enforcing more steps could lengthen cycles.",
+            "No analysis of consequences or incentives. The reps are commission-driven, and no one checks whether skipping steps is rewarded or whether managers reinforce compliance. This leaves a likely environmental cause untested.",
+            "The role-play objective has an undefined criterion ('80% accuracy' of what, by what rubric). The manager objective has no quality standard and is not scaled to 48 reps.",
+            "Stakeholder buy-in is thin: only the VP's approval is documented. No agreement from Sales Operations on owning its two recommendations is recorded, and conflicting perspectives are not acknowledged."
+          ],
+          "drift": -0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "needs_analysis_front_end",
+          "case": "bad_01_jumps_to_training_no_needs_data",
+          "expected_overall": 1.0,
+          "expected_scores": {
+            "performance_gap_identification": 1,
+            "cause_analysis": 1,
+            "needs_assessment_completeness": 1,
+            "goal_objective_quality": 1,
+            "stakeholder_alignment": 1,
+            "intervention_appropriateness": 1
+          },
+          "judge_overall": 1.0,
+          "judge_scores": {
+            "performance_gap_identification": 1,
+            "cause_analysis": 1,
+            "needs_assessment_completeness": 1,
+            "goal_objective_quality": 1,
+            "stakeholder_alignment": 1,
+            "intervention_appropriateness": 1
+          },
+          "severity_flags": [
+            "Solution-first request: 'Training will fix it' is asserted with no front-end analysis, and the approval has already been given.",
+            "No data-based performance gap. The evidence is managers' passing comments, and there are no metrics for project delays or stress.",
+            "No root cause analysis. Environmental barriers such as workload, staffing, priorities, process and tools are not distinguished from skill gaps, so the training may target a problem that is not a skill problem.",
+            "Objective 'Employees will learn time management' is not measurable and is not Mager-compliant.",
+            "About $50K is committed for all 200 employees with no business case, success metrics, ROI expectation or evaluation plan.",
+            "Narrow stakeholder base: approval is by HR alone, and department heads, front-line managers and employees are not consulted.",
+            "Blanket audience with no segmentation or learner analysis. Employees who have no time-management gap would be taking the course anyway, which also adds lost productivity to the cost.",
+            "No Level 4 learner analysis, and no consideration of the transfer environment or manager reinforcement."
+          ],
+          "drift": 0.0,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "needs_analysis_front_end",
+          "case": "bad_02_assumes_training_environmental_problem",
+          "expected_overall": 1.83,
+          "expected_scores": {
+            "performance_gap_identification": 4,
+            "cause_analysis": 2,
+            "needs_assessment_completeness": 2,
+            "goal_objective_quality": 1,
+            "stakeholder_alignment": 1,
+            "intervention_appropriateness": 1
+          },
+          "judge_overall": 1.83,
+          "judge_scores": {
+            "performance_gap_identification": 3,
+            "cause_analysis": 2,
+            "needs_assessment_completeness": 2,
+            "goal_objective_quality": 1,
+            "stakeholder_alignment": 2,
+            "intervention_appropriateness": 1
+          },
+          "severity_flags": [
+            "The assessment found the evident root cause (a 20% staffing cut with unchanged email volume) and excluded it as 'out of scope'. The recommendation therefore ignores the evidence the assessment itself gathered.",
+            "Training is recommended for an environmental or resource barrier, with no evidence of a skill or knowledge gap. It is unlikely to close the gap.",
+            "The proposed intervention takes every rep off the queue for two days, which will worsen response times and customer satisfaction in the short term.",
+            "The goal has no measurable criterion. It omits the 4-hour standard and has no Mager behavior, condition or criterion elements, and no feasibility check.",
+            "There is no learner analysis (Level 4) and no documented stakeholder agreement. The sponsor who controls staffing is not engaged, and the conflict between the findings and the conclusion is not acknowledged.",
+            "The 'workload is out of scope' framing leaves the manager with a recommendation that can't fix the problem. It risks wasted spend and reduced credibility for L&D."
+          ],
+          "drift": 0.0,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "needs_analysis_front_end",
+          "case": "borderline_01_good_gap_weak_cause_analysis",
+          "expected_overall": 2.67,
+          "expected_scores": {
+            "performance_gap_identification": 5,
+            "cause_analysis": 2,
+            "needs_assessment_completeness": 3,
+            "goal_objective_quality": 2,
+            "stakeholder_alignment": 2,
+            "intervention_appropriateness": 2
+          },
+          "judge_overall": 2.33,
+          "judge_scores": {
+            "performance_gap_identification": 3,
+            "cause_analysis": 2,
+            "needs_assessment_completeness": 3,
+            "goal_objective_quality": 2,
+            "stakeholder_alignment": 2,
+            "intervention_appropriateness": 2
+          },
+          "severity_flags": [
+            "Training is recommended before any cause has been validated. All three causes are phrased as 'may', and none were tested against data. The pipeline-quality (environmental) cause was listed and then dropped.",
+            "No environmental or non-training causes were examined (lead quality and routing, pricing/rate competitiveness, underwriting turnaround, tools, incentives, market conditions), so training may be aimed at a problem it cannot fix.",
+            "The sales-technique training has no evidence behind it. The 30% confidence gap covers new products only, and nothing shows technique differences between high and low closers.",
+            "Training goal is not in Mager form (no condition, no criterion) and has no measurable tie to the 35% close-rate target or to on-the-job application.",
+            "Stakeholder validation is limited to one sponsor's agreement with a recommendation. No sales managers, SMEs, operations/underwriting, or lead-generation owners were consulted, and no differing views are recorded.",
+            "The gap data is aggregate only and the revenue and close-rate figures aren't reconciled. There is no breakdown by product, tenure, or officer and no timeline relating the decline to the launch of the new products, so the data can't support causal claims."
+          ],
+          "drift": -0.34,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "needs_analysis_front_end",
+          "case": "borderline_02_thorough_assessment_weak_stakeholder_buy_in",
+          "expected_overall": 4.17,
+          "expected_scores": {
+            "performance_gap_identification": 5,
+            "cause_analysis": 5,
+            "needs_assessment_completeness": 5,
+            "goal_objective_quality": 4,
+            "stakeholder_alignment": 1,
+            "intervention_appropriateness": 5
+          },
+          "judge_overall": 3.67,
+          "judge_scores": {
+            "performance_gap_identification": 4,
+            "cause_analysis": 4,
+            "needs_assessment_completeness": 4,
+            "goal_objective_quality": 4,
+            "stakeholder_alignment": 2,
+            "intervention_appropriateness": 4
+          },
+          "severity_flags": [
+            "Stakeholder alignment is nearly absent. The document goes to the Plant Manager for approval with no prior input or agreement from quality, IT, operations managers or SMEs. Several recommendations (schedule changes, IT integration, a quiet space) depend on those groups.",
+            "The causes are asserted without a documented method of confirmation. The document doesn't show how the knowledge, skill and motivation gaps were verified, and the link between defect cause codes and handoff failure is not quantified.",
+            "No evaluation or success-measurement plan. There are no metrics, baselines or timelines to show that handoff transfer reaches target or that defects return to Q2 levels.",
+            "The time targets conflict: a 10-minute protected window, a 10 to 15 minute target and a 15-minute objective criterion. A 100% transfer target is stated without a rationale or a staged goal."
+          ],
+          "drift": -0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_good_01",
+          "expected_overall": 4.7,
+          "expected_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 4
+          },
+          "judge_overall": 4.33,
+          "judge_scores": {
+            "narrative_structure": 4,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [
+            "No debrief or reflection layer: nothing helps learners consolidate principles or relate them to their own organization's reporting procedures, so transfer rests on inference.",
+            "Branching depth is shallow (two layers, terminal endings), so there is no chance to recover after a poor early choice or to explore consequences across successive decisions.",
+            "Path C may read as the 'answer key' because Ms. Adeyemi supplies the entire correct procedure, and learners could pick it without weighing the tradeoffs from the other options."
+          ],
+          "drift": -0.37,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_good_02",
+          "expected_overall": 4.2,
+          "expected_scores": {
+            "narrative_structure": 4,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "judge_overall": 4.67,
+          "judge_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 5,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [],
+          "drift": 0.47,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_bad_01",
+          "expected_overall": 1.7,
+          "expected_scores": {
+            "narrative_structure": 2,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 2,
+            "emotional_engagement_motivation": 2,
+            "decision_points_branching_quality": 1,
+            "transfer_generalizability": 2
+          },
+          "judge_overall": 1.83,
+          "judge_scores": {
+            "narrative_structure": 2,
+            "learning_narrative_integration": 2,
+            "character_situation_authenticity": 2,
+            "emotional_engagement_motivation": 2,
+            "decision_points_branching_quality": 1,
+            "transfer_generalizability": 2
+          },
+          "severity_flags": [
+            "Decision points are trivially obvious: one clearly correct option and strawman distractors that no real agent would choose. They cannot build judgment.",
+            "Wrong answers get no narrative consequence and no explanatory feedback, only 'Incorrect. Try again.' Learners can click through by trial and error without learning.",
+            "The empathy objective is stated but never practiced or assessed. Only a definition is given in a TIP.",
+            "The learning objectives sit at the recall level ('list the steps'), which a story-based scenario does not suit. The pre-scenario reminder gives away the answers.",
+            "Feedback is instruction overlaid on the story ('Correct! X is the second step of L.A.S.'). It reinforces rote labeling, not applying the model."
+          ],
+          "drift": 0.13,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_bad_02",
+          "expected_overall": 2.2,
+          "expected_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 1,
+            "transfer_generalizability": 1
+          },
+          "judge_overall": 2.5,
+          "judge_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 2,
+            "transfer_generalizability": 2
+          },
+          "severity_flags": [
+            "Story and instruction are structurally separated. The narrative halts for a text-heavy policy slide deck, and the policies are never connected to events in Maya's week.",
+            "The 'compliance training' is represented in the story as five green ticks, which shows that completion matters and not that behaviour matters. This risks teaching learners that compliance is box-ticking.",
+            "The module ends on a generic 'Welcome to the firm! Click Next for the knowledge check' with no resolution of the Wednesday thread and no reflection, so the narrative tension is dropped.",
+            "The policy statements are generic, with no specifics (the 'limit' is unnamed, nothing says who 'unauthorized persons' are, and nothing says how to disclose to Compliance). They are unlikely to change behaviour even if they are read.",
+            "The 'click all five to continue' gate measures exposure and not understanding."
+          ],
+          "drift": 0.3,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_borderline_01",
+          "expected_overall": 3.5,
+          "expected_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 2,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 2
+          },
+          "judge_overall": 4.33,
+          "judge_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 5,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [
+            "No critical issues. Two moderate gaps: the construction setting is not linked to the software and cloud-migration audience, and the case has no stated learning objectives or discussion prompts. Some learners may read it as an interesting story with no application to their own projects."
+          ],
+          "drift": 0.83,
+          "whole_number_overall": false,
+          "within_tolerance": false
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_borderline_02",
+          "expected_overall": 3.3,
+          "expected_scores": {
+            "narrative_structure": 4,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 2
+          },
+          "judge_overall": 2.33,
+          "judge_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 2,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 2,
+            "decision_points_branching_quality": 2,
+            "transfer_generalizability": 2
+          },
+          "severity_flags": [
+            "Second-level decisions (A2, B2, C2) are cosmetic. Each pair of options gives effectively identical outcomes ('in both cases'), so the learner's choice has no consequence and the branching is mostly an illusion.",
+            "Path B (immediate termination) has no negative consequence. The option mentions 'risk' but the story shows none (no team impact, legal or HR exposure, or loss of a three-year employee's knowledge), and the adherence goal is met. This can teach the wrong lesson.",
+            "Path A reaches full success without the cause (the school run) ever surfacing, which is implausible. Path C is also rigged to give a near-perfect result (96 quality, mentoring), so the 'right' choice is obvious and the dilemma is not genuine.",
+            "No stated learning objective, feedback, debrief or reflection prompt. 'Scenario complete. Click Next' ends with no comparison of paths or explanation of why outcomes differ, so the learner can't extract a principle.",
+            "Tensions set up at the start (Lena's question, the manager's adherence deadline, the team's workload) are never resolved in a way that tests the learner's judgement."
+          ],
+          "drift": -0.97,
+          "whole_number_overall": false,
+          "within_tolerance": false
+        },
+        {
+          "archetype": "cognitive_neuroscience",
+          "case": "09_good_01",
+          "expected_overall": 4.8,
+          "expected_scores": {
+            "5e_model_alignment": 5,
+            "memory_system_optimization": 5,
+            "attention_management": 5,
+            "emotional_engagement_for_encoding": 4,
+            "synaptic_strengthening_factors": 5,
+            "theory_practice_grounding": 5
+          },
+          "judge_overall": 4.67,
+          "judge_scores": {
+            "5e_model_alignment": 5,
+            "memory_system_optimization": 5,
+            "attention_management": 5,
+            "emotional_engagement_for_encoding": 4,
+            "synaptic_strengthening_factors": 4,
+            "theory_practice_grounding": 5
+          },
+          "severity_flags": [],
+          "drift": -0.13,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "cognitive_neuroscience",
+          "case": "09_good_02",
+          "expected_overall": 4.7,
+          "expected_scores": {
+            "5e_model_alignment": 4,
+            "memory_system_optimization": 5,
+            "attention_management": 5,
+            "emotional_engagement_for_encoding": 5,
+            "synaptic_strengthening_factors": 5,
+            "theory_practice_grounding": 4
+          },
+          "judge_overall": 4.33,
+          "judge_scores": {
+            "5e_model_alignment": 5,
+            "memory_system_optimization": 4,
+            "attention_management": 5,
+            "emotional_engagement_for_encoding": 4,
+            "synaptic_strengthening_factors": 4,
+            "theory_practice_grounding": 4
+          },
+          "severity_flags": [],
+          "drift": -0.37,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "cognitive_neuroscience",
+          "case": "09_bad_01",
+          "expected_overall": 1.0,
+          "expected_scores": {
+            "5e_model_alignment": 1,
+            "memory_system_optimization": 1,
+            "attention_management": 1,
+            "emotional_engagement_for_encoding": 1,
+            "synaptic_strengthening_factors": 1,
+            "theory_practice_grounding": 1
+          },
+          "judge_overall": 1.0,
+          "judge_scores": {
+            "5e_model_alignment": 1,
+            "memory_system_optimization": 1,
+            "attention_management": 1,
+            "emotional_engagement_for_encoding": 1,
+            "synaptic_strengthening_factors": 1,
+            "theory_practice_grounding": 1
+          },
+          "severity_flags": [
+            "No assessment, activities or retrieval practice of any kind. The certificate is issued for watching and cannot show that learning occurred, so for a harassment and security policy the organisation cannot show that staff know the content.",
+            "The 90-minute continuous video has no attention resets, and pause and seek are disabled. Segments run 25-35 minutes, well past the 10-20 minute guideline, and cognitive overload is certain, especially in the final 30 minutes.",
+            "Policy text is read aloud in full from bullet slides (42 slides on harassment alone). Reading text aloud while it is on screen creates redundancy and overload, and nothing links the content to real situations.",
+            "The harassment content is the highest-stakes material in the module, yet it receives no scenarios, no practice with the reporting procedure and no emotional or personal grounding. It also comes first, when the learner is freshest, and is followed by 55 minutes of procedural material.",
+            "Completion is recorded when the video reaches the end, and this measures playback only. Learners can leave the video running without watching it, so the locking design adds friction without any evidence of learning.",
+            "Three unrelated topics are combined in one sitting, with no segmentation, interleaving or spacing. Benefits and IT security content gets no application and is easily forgotten."
+          ],
+          "drift": 0.0,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "cognitive_neuroscience",
+          "case": "09_bad_02",
+          "expected_overall": 1.2,
+          "expected_scores": {
+            "5e_model_alignment": 1,
+            "memory_system_optimization": 1,
+            "attention_management": 2,
+            "emotional_engagement_for_encoding": 1,
+            "synaptic_strengthening_factors": 1,
+            "theory_practice_grounding": 1
+          },
+          "judge_overall": 1.0,
+          "judge_scores": {
+            "5e_model_alignment": 1,
+            "memory_system_optimization": 1,
+            "attention_management": 1,
+            "emotional_engagement_for_encoding": 1,
+            "synaptic_strengthening_factors": 1,
+            "theory_practice_grounding": 1
+          },
+          "severity_flags": [
+            "Fear-based and shame-based design: an unwarned graphic video with no exit, a threat of removal from site, public score announcements by name, and reporting of failures to the manager. This is likely to impair encoding and cause psychological harm, particularly for anyone who has witnessed or been injured in a fall.",
+            "No instruction takes place. Content is tested but never taught or demonstrated, so a fail is likely to reflect an absence of teaching rather than a lack of effort.",
+            "A 40-minute continuous written quiz is a poor fit for the task. It tests recall of rules, not safe behavior at height. A high pass mark does not show that workers can use a harness, choose an anchor point or set a ladder correctly.",
+            "There is no corrective feedback, and retesting uses identical items. This encourages memorization of answers and can cement errors, so a pass can give false assurance on a safety-critical topic.",
+            "Single annual exposure with no follow-up. There is no spacing, refreshers or on-site reinforcement, so retention is likely to decay long before the next induction.",
+            "The written, read-aloud format may disadvantage workers with low literacy, dyslexia, or English as an additional language. A threat of removal from site then turns that disadvantage into a livelihood risk."
+          ],
+          "drift": -0.2,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "cognitive_neuroscience",
+          "case": "09_borderline_01",
+          "expected_overall": 2.8,
+          "expected_scores": {
+            "5e_model_alignment": 3,
+            "memory_system_optimization": 2,
+            "attention_management": 4,
+            "emotional_engagement_for_encoding": 3,
+            "synaptic_strengthening_factors": 2,
+            "theory_practice_grounding": 3
+          },
+          "judge_overall": 1.83,
+          "judge_scores": {
+            "5e_model_alignment": 2,
+            "memory_system_optimization": 2,
+            "attention_management": 2,
+            "emotional_engagement_for_encoding": 2,
+            "synaptic_strengthening_factors": 1,
+            "theory_practice_grounding": 2
+          },
+          "severity_flags": [
+            "The Explore phase is a teacher demonstration, so students don't manipulate anything. Only one pizza model exists and it is the teacher's. The key experiential phase that should build procedural and episodic memory and the conceptual basis for the later Explain phase is effectively missing.",
+            "Students never generate answers independently. The worksheet is worked through as a class and the only assessment is a definition recall by two pairs. The teacher cannot see individual understanding, and students don't receive the retrieval and generation practice that drives retention.",
+            "The Explain phase is built around copying definitions, and the definitions follow a demonstration the students only watched. Declarative learning is therefore not anchored in student-generated experience, and there is a risk of rote, procedure-free understanding of fractions.",
+            "There is no spaced or retrieval-based follow-up (no homework, no review, and the next lesson moves to adding fractions). Fraction concepts, including equivalence, may not be consolidated before they are built on.",
+            "The Engage hook ('Why do recipes say 1/4 cup?') is never revisited, so the curiosity it creates is not resolved or used for relevance."
+          ],
+          "drift": -0.97,
+          "whole_number_overall": false,
+          "within_tolerance": false
+        },
+        {
+          "archetype": "cognitive_neuroscience",
+          "case": "09_borderline_02",
+          "expected_overall": 3.5,
+          "expected_scores": {
+            "5e_model_alignment": 4,
+            "memory_system_optimization": 2,
+            "attention_management": 4,
+            "emotional_engagement_for_encoding": 5,
+            "synaptic_strengthening_factors": 3,
+            "theory_practice_grounding": 3
+          },
+          "judge_overall": 3.33,
+          "judge_scores": {
+            "5e_model_alignment": 3,
+            "memory_system_optimization": 3,
+            "attention_management": 4,
+            "emotional_engagement_for_encoding": 4,
+            "synaptic_strengthening_factors": 3,
+            "theory_practice_grounding": 3
+          },
+          "severity_flags": [
+            "No Elaborate or consolidation phase and no follow-up. A single 45-minute session with nothing afterward means much of the practised skill will fade before it is needed on the floor.",
+            "The key concept (acknowledge-then-act) is named once, by the manager, in the last 15 minutes. It is never practised again after being named. There is no later retrieval, job aid or spaced reinforcement.",
+            "The manager's group-by-group feedback in a 10-minute Debrief for all groups is likely to be rushed and uneven. Evaluating staff in front of their peers may trigger anxiety that works against encoding.",
+            "The reflection only records self-assessments. It does not ask staff to retrieve the sequence or to plan how to apply it, and nothing checks the results."
+          ],
+          "drift": -0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        }
+      ]
+    }
+  ]
+}
