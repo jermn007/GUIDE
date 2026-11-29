@@ -41,7 +41,7 @@ import re
 import shutil
 from pathlib import Path
 
-GUIDE_VERSION = "3.6.0"
+GUIDE_VERSION = "3.6.1"
 COPYRIGHT_YEAR = "2026"
 COPYRIGHT_HOLDER = "Jeremy Terhune"
 TOTAL_ARCHETYPES = 11
