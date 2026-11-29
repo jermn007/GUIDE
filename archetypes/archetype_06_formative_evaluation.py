@@ -72,7 +72,7 @@ You will score across 6 dimensions, each on a 1-5 scale. Give each dimension the
 
 Score Evaluator Selection and Usability Engineering Integration on the phases the plan includes. Where a dimension's top row names evidence only a learner phase can supply, 4 is the ceiling for a plan without one.
 
-Severity flags to raise: no learners involved; no independent evaluator; data collected with no decision rule; instruments that do not match the evaluation questions; summative claims from formative data; no participant protection; no time or budget left to revise.
+Severity flags to raise: no learners involved (not raised for an expert-only plan that states what it cannot show; that plan is still capped at 3 on Phase Coverage); no independent evaluator; data collected with no decision rule; instruments that do not match the evaluation questions; summative claims from formative data; no participant protection; no time or budget left to revise.
 
 Return JSON with overall score (mean of 6 dimensions), individual dimension scores, rationale per dimension, severity_flags (critical issues), and improvement_suggestions (actionable next steps).
 """
@@ -120,5 +120,5 @@ register_archetype(
     system_prompt=JUDGE_SYSTEM_PROMPT,
     human_prompt=JUDGE_HUMAN_PROMPT,
     description="Evaluates formative evaluation plans, expert review protocols, usability test designs, and pilot studies. Scores: Phase Coverage, Evaluator Selection, Data Collection Alignment, Revision Decision Framework, Feasibility & Practicality, Usability Integration.",
-    version="1.1.2",
+    version="1.1.3",
 )

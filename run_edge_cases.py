@@ -138,6 +138,11 @@ def check_file(path: str) -> list[str]:
             problems.append(f"{fname} {cid}: scores must be whole numbers 1-5, got {bad}")
             continue
         stated = (case.get("expected_scores") or {}).get("overall")
+        user_input, output, _, _ = case_text(case)
+        if not output.strip():
+            problems.append(f"{fname} {cid}: no artifact to send (artifact, output, or description)")
+        elif user_input.strip() == output.strip():
+            problems.append(f"{fname} {cid}: the judge would be sent the same text as input and as output")
         if stated is not None and archetype not in WEIGHTED_ARCHETYPES:
             mean = overall_from_dimensions(archetype, dims)
             if abs(mean - float(stated)) > OVERALL_SLACK:
@@ -145,10 +150,20 @@ def check_file(path: str) -> list[str]:
     return problems
 
 
+# What the judge is given as the input when a case holds only an artifact.
+ARTIFACT_ONLY_INPUT = "N/A. The artifact to evaluate is given below, under OUTPUT / RESPONSE TO EVALUATE."
+
+
 def case_text(case: dict) -> tuple[str, str, str, str]:
-    """Return (input, output, context, reference) for the judge from any case shape."""
-    user_input = case.get("input") or case.get("description") or case.get("title") or ""
+    """Return (input, output, context, reference) for the judge from any case shape.
+
+    A case holds its artifact in "artifact" or "output", with the request in "input"; there,
+    "description" is a summary for maintainers and is not sent. The cases of archetypes 05 to 09
+    hold the artifact in "description" and have no request, so the artifact is sent once, as the
+    output, with a neutral input. A case's "title" is never sent: titles state the verdict.
+    """
     output = case.get("artifact") or case.get("output") or case.get("description") or ""
+    user_input = case.get("input") or ARTIFACT_ONLY_INPUT
     context = case.get("context") or "N/A"
     if not isinstance(context, str):
         context = json.dumps(context, ensure_ascii=False)

@@ -83,6 +83,7 @@ Score per the handoff doc's anchors: Phase Coverage, Evaluator Selection, Data C
 ## Hard rules
 
 - Jumping straight to field trial with no expert review or 1:1 is a severity flag.
+- Raise the "no learners involved" flag when a plan stops at expert review and treats its findings as evidence that learners can use the instruction. An expert-only plan that states what it cannot show does not raise the flag, though it is still capped at 3 on Phase Coverage.
 - No instruments described / no revision decision rule → severity flag.
 - Single-expert review (no SME, ID, or media diversity) → severity flag.
 

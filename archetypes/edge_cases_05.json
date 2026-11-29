@@ -56,7 +56,7 @@
       "id": "bad_02_interactive_drag_drop_no_keyboard",
       "title": "Drag-and-Drop Learning Activity Without Keyboard Alternative",
       "category": "bad",
-      "context": "Interactive matching activity in online science course. Learners match plant parts to functions. Designed for mouse interaction only.",
+      "context": "Interactive matching activity in online science course. Learners match plant parts to functions.",
       "description": "ACTIVITY SPEC AND TEST NOTES - \"Match the Plant Part\"\n\nSpec: four labels (Root, Leaf, Stem, Flower), each on a picture of the plant part, and four functions (Photosynthesis, Water absorption, Support, Reproduction). The learner drags each label onto its function. A correct match highlights the target in green. An incorrect match highlights it in red and shows a red X. The Next button is enabled once all four are matched. Designed for mouse interaction.\n\nTest notes:\n- Keyboard: the labels cannot be picked up or moved with the keyboard. There is no keyboard equivalent for the drag.\n- Focus: no visible focus indicator.\n- No skip button: Next stays disabled until all four matches are made, so there is no way forward without completing the drag.\n- Images of the plant parts: no alt text.\n- Feedback: the green and red highlights and the red X are visual only. Nothing is announced and no text is shown.\n- Screen reader: each draggable label is announced as \"unlabeled button\".\n- Touch: no touch alternative is provided for phone or tablet.",
       "expected_scores": {
         "perceivable": 2,
@@ -66,7 +66,7 @@
         "udl_integration": 1,
         "remediation_feasibility": 2
       },
-      "reasoning": "Major barrier for motor and visual disabilities. Keyboard users cannot complete activity. Screen reader users get no meaningful feedback. Must redesign interaction: provide keyboard alternative (keyboard selection + selection, or dropdown match, or text-based matching) and provide text feedback + color. Estimate: 3-5 days to redesign and test. Note for maintainers: this artifact was rewritten on 2026-11-28 so the judge is sent the accessibility notes themselves (what was built and what each test showed), not a description that calls the result good or bad. The facts are the same; the heading 'Critical issues' is gone.",
+      "reasoning": "Major barrier for motor and visual disabilities. Keyboard users cannot complete activity. Screen reader users get no meaningful feedback. Must redesign interaction: provide keyboard alternative (keyboard selection + selection, or dropdown match, or text-based matching) and provide text feedback + color. Estimate: 3-5 days to redesign and test. Note for maintainers: this artifact was rewritten on 2026-11-28 so the judge is sent the accessibility notes themselves (what was built and what each test showed), not a description that calls the result good or bad. The facts are the same; the heading 'Critical issues' is gone. On 2026-11-29 the sentence 'Designed for mouse interaction only.' was removed from the context; the activity spec already says how it was designed, and the context repeated the finding.",
       "difficulty": "easy"
     },
     {

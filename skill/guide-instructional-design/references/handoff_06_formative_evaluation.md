@@ -41,8 +41,10 @@ Does the evaluation plan include appropriate phases from Bordonaro's model? Not 
 | **1** | Missing | Missing | Missing | Only phase | No justification for skipping |
 | **2** | Mentioned | Minimal plan | Not planned | Only phases used | Weak justification |
 | **3** | Planned | Planned | Mentioned | Optional | Moderate justification; logical gaps |
-| **4** | Well-planned | Clear design | Clear design | Optional with rationale | Good justification; minor gaps |
-| **5** | Comprehensive (3 expert types) | Detailed (mixed abilities) | Well-designed (8-12 learners) | Planned with N | Explicit rationale for all decisions |
+| **4** | Well-planned | Clear design | Clear design, or omitted with a reason | Optional with rationale | At least one learner phase; good justification; minor gaps |
+| **5** | Comprehensive (3 expert types) | Detailed (mixed abilities) | Well-designed (8-12 learners), or omitted with an explicit reason | Planned with N, or omitted with an explicit reason | At least one learner phase; explicit rationale for every decision and omission |
+
+In rows 4 and 5 the learner phase may be one-to-one or small group; either satisfies the row when the other is omitted with a reason.
 
 **Bordonaro's Four Phases:**
 1. **Expert Review**: SME, instructional design, media/technology experts evaluate (1-3 days typically)
