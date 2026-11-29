@@ -138,6 +138,8 @@ A choice whose right answer is obvious is not a meaningful decision, however man
 
 Judge transfer by whether the principles are stated or shown in a form learners can carry to their own work. A setting outside the learners' field lowers this score only when nothing in the story generalises the principle.
 
+When every path ends well, learners take away that the choice made no difference. A scenario like that scores no higher than 3 here.
+
 **Why it matters:** Transfer is the ultimate goal of instruction. Stories that support transfer are more valuable long-term. Narratives that embed generalizable principles within specific, engaging contexts achieve the best of both worlds.
 
 ---

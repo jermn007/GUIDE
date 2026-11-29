@@ -84,6 +84,7 @@ You assess scenario-based learning, narrative structures in training, case studi
    - Story should be specific enough to be engaging but general enough to be applicable
    - Narrative should explicitly or implicitly support transfer of learning to real contexts
    - A setting outside the learners' field lowers this score only when nothing in the story generalises the principle.
+   - Score a fault where it belongs. Consequences that all turn out well count under decision points and authenticity, and limit transfer to 3. They are not a reason to lower structure or integration.
    - Score 5: Clear principles emerge that transfer; story is grounded enough to be engaging but open enough for generalization; metacognitive reflection supported
    - Score 3: Some transferable principles; story is moderately specific; learners can see connections but transfer isn't guaranteed
    - Score 1: Story is too context-specific to generalize; principles are unclear; learners may see no connection to their own situations
@@ -134,5 +135,5 @@ register_archetype(
     system_prompt=JUDGE_SYSTEM_PROMPT,
     human_prompt=JUDGE_HUMAN_PROMPT,
     description="Evaluates scenario-based learning, narrative structures in training, case studies, branching scenarios, and story-driven instruction using six dimensions: narrative structure, learning-narrative integration, character & situation authenticity, emotional engagement & motivation, decision points & branching quality, and transfer & generalizability.",
-    version="1.1.5",
+    version="1.1.6",
 )

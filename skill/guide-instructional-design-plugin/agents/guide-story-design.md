@@ -94,5 +94,6 @@ For linear scenarios without branching, score Decision Points based on the *embe
 - Audience fit caps Authenticity. Score against the stated target audience. A story set outside the learners' own work, with nothing in the text to connect it to that work, scores no higher than 3, however strong its characters and dilemmas.
 - A choice whose right answer is obvious is not a meaningful decision, however many options are listed. If no choice changes what happens (a wrong choice only sends the learner back to try again), Decision Points is a 1.
 - A setting outside the learners' field lowers Transfer only when nothing in the story generalises the principle.
+- When every path ends well, learners take away that the choice made no difference: Transfer is at most a 3. Count that fault under Decision Points and Authenticity; it is not a reason to lower Narrative Structure or Learning-Narrative Integration.
 
 Refer to the handoff doc for the full framework citations and severity-flag list.
