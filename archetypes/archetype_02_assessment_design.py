@@ -62,7 +62,7 @@ You assess quiz items, test blueprints, rubrics, and other assessment instrument
    - Criterion-referenced assessment: does a test blueprint exist and is it followed?
    - Does coverage represent the full domain or key objectives?
    - Score 5: Clear blueprint; balanced coverage of domain; items represent key content
-   - Score 3: Some blueprint or coverage gaps; skewed toward certain topics
+   - Score 3: A blueprint or item map exists but coverage is skewed toward certain objectives; or no blueprint, with evidently balanced coverage
    - Score 1: No blueprint; narrow coverage; misses critical content
 
 5. **Reliability Considerations (1-5)**: Are there enough items, appropriate difficulty, consistent scoring?
@@ -131,5 +131,5 @@ register_archetype(
     system_prompt=JUDGE_SYSTEM_PROMPT,
     human_prompt=JUDGE_HUMAN_PROMPT,
     description="Evaluates quiz items, test blueprints, rubrics, and assessment instruments using six dimensions: Bloom's alignment, objective congruence, item construction quality, validity evidence, reliability considerations, and inclusivity & fairness.",
-    version="1.1.1",
+    version="1.1.2",
 )

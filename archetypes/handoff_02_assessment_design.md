@@ -71,9 +71,9 @@ When objective quality and item mapping point to different scores, score the map
 
 ### Validity Evidence
 - **5**: Clear test blueprint; balanced coverage of domain; items represent key content
-- **4**: Blueprint exists; minor coverage gaps
-- **3**: Some blueprint or coverage evidence; skewed toward certain topics
-- **2**: Minimal blueprint; gaps in coverage
+- **4**: Blueprint exists and the items follow it; minor coverage gaps.
+- **3**: A blueprint or item map exists, but coverage is skewed: some objectives are over-tested and others thin. Or there is no blueprint and coverage is evidently balanced.
+- **2**: No blueprint or item map, or one in name only; coverage has gaps, with at least one key objective untested.
 - **1**: No blueprint; narrow coverage; misses critical content areas
 
 ### Reliability Considerations
@@ -141,7 +141,7 @@ You assess quiz items, test blueprints, rubrics, and other assessment instrument
 - Criterion-referenced assessment: does a test blueprint exist and is it followed?
 - Does coverage represent the full domain or key objectives?
 - Score 5: Clear blueprint; balanced coverage of domain; items represent key content
-- Score 3: Some blueprint or coverage gaps; skewed toward certain topics
+- Score 3: A blueprint or item map exists but coverage is skewed toward certain objectives; or no blueprint, with evidently balanced coverage
 - Score 1: No blueprint; narrow coverage; misses critical content
 
 5. **Reliability Considerations (1-5)**: Are there enough items, appropriate difficulty, consistent scoring?
