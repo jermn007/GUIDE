@@ -166,7 +166,7 @@ When scoring < 4 on any dimension:
 
 ## References
 
-- Dick, W., Carey, L., & Carey, J.O. (2015). *The Systematic Design of Instruction* (8th ed.). Pearson.
+- Dick, W., Carey, L., & Carey, J.O. (2009). *The Systematic Design of Instruction* (7th ed.). Pearson.
 - Gagné, R.M., Wager, W.W., Golas, K.C., & Keller, J.M. (2005). *Principles of Instructional Design* (5th ed.). Wadsworth/Thomson Learning.
 - Keller, J.M. (1987). Development and Use of the ARCS Model of Instructional Design. *Journal of Instructional Development*, 10(3), 2-10.
 - Keller, J.M. (2010). *Motivational Design for Learning and Performance: The ARCS Model Approach*. Springer.

@@ -22,7 +22,7 @@ Citation Sources:
     - Sweller, J. (1988). Cognitive Load During Problem Solving. Cognitive Science, 12(2), 257-285.
     - W3C WAI (2018). Web Content Accessibility Guidelines (WCAG) 2.1.
     - Nielsen, J. (1994). Severity Ratings for Usability Problems.
-    - Dick, W., Carey, L., & Carey, J.O. (2015). The Systematic Design of Instruction (8th ed.).
+    - Dick, W., Carey, L., & Carey, J.O. (2009). The Systematic Design of Instruction (7th ed.).
 
 Author: Jeremy Terhune
 Copyright 2026 Jeremy Terhune
@@ -117,7 +117,7 @@ need to learn.
 ---
 
 ### Dimension 4: ACCURACY & GROUNDING (RAG Alignment)
-Grounding: Dick, Carey & Carey (2015) emphasize that instructional content must be
+Grounding: Dick, Carey & Carey (2009) emphasize that instructional content must be
 validated against authoritative source material. In a RAG-based system, accuracy means
 the response faithfully reflects the retrieved source documents without hallucination,
 distortion, or unsupported extrapolation. This parallels the "golden answer" validation

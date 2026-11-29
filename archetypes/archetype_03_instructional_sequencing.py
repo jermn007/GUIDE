@@ -22,7 +22,7 @@ Dimensions:
 
 Citations:
 - Gagné, R.M., Wager, W.W., Golas, K.C., & Keller, J.M. (2005). Principles of Instructional Design (5th ed.)
-- Dick, W., Carey, L., & Carey, J.O. (2015). The Systematic Design of Instruction (8th ed.)
+- Dick, W., Carey, L., & Carey, J.O. (2009). The Systematic Design of Instruction (7th ed.)
 - BSCS (2006). The BSCS 5E Instructional Model
 - Keller, J.M. (1987, 2010). ARCS Model of Motivational Design (Attention, Relevance, Confidence, Satisfaction)
 

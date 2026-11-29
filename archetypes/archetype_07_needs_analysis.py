@@ -9,7 +9,7 @@ References:
 - Van Tiem, D., Moseley, J., & Dessinger, J. (2000). Human Performance Technology Model (ISPI).
 - McGoldrick, B. & Tobey, D. (2016). Needs Assessment Basics (2nd ed.). ATD Press.
 - Mager, R.F. (1997). Preparing Instructional Objectives (3rd ed.).
-- Dick, W., Carey, L., & Carey, J.O. (2015). The Systematic Design of Instruction (8th ed.).
+- Dick, W., Carey, L., & Carey, J.O. (2009). The Systematic Design of Instruction (7th ed.).
 - Keller, J.M. (1987, 2010). ARCS Model of Motivational Design (Attention, Relevance, Confidence, Satisfaction).
 
 Author: Jeremy Terhune

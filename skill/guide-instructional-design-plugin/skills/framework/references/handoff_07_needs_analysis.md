@@ -219,7 +219,7 @@ Return this shape when the user wants machine-readable output (scores are intege
 - Kaufman, R. & Valentine, G. (1999). Operational Processes for Needs Assessment. *Training & Development*, 53(7), 20-27.
 
 **Instructional Design**
-- Dick, W., Carey, L., & Carey, J.O. (2015). *The Systematic Design of Instruction* (8th ed.). Pearson.
+- Dick, W., Carey, L., & Carey, J.O. (2009). *The Systematic Design of Instruction* (7th ed.). Pearson.
 - Mager, R.F. (1997). *Preparing Instructional Objectives* (3rd ed.). Center for Effective Performance.
 
 **Learning Transfer**

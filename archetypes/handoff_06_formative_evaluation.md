@@ -335,7 +335,7 @@ Look for and flag critical issues. Each one means the evaluation cannot support 
 
 **Formative Evaluation Models**
 - Bordonaro, T. (1995). Formative Evaluation model. (Foundational four-phase model)
-- Dick, W., Carey, L., & Carey, J.O. (2015). The Systematic Design of Instruction (8th ed.). Pearson. (Chapters on formative evaluation; one-to-one and small group protocols)
+- Dick, W., Carey, L., & Carey, J.O. (2009). The Systematic Design of Instruction (7th ed.). Pearson. (Chapters on formative evaluation; one-to-one and small group protocols)
 
 **Usability and Severity Ratings**
 - Nielsen, J. (1994). Heuristic Evaluation. https://www.nngroup.com/articles/ten-usability-heuristics/
