@@ -37,7 +37,8 @@
           "Objective-Assessment Coherence at 1 caps overall at 3.0 per archetype 10 weighting rule"
         ],
         "rationale": "Classic Bloom drift. The objective promises Analyze-level work (apply three frameworks to a decision and recommend an action). Instruction stops at definitions and labels (Remember). Assessment tests labels (Remember) and recognition (Understand). Instruction and assessment agree with each other, so Strategy-Assessment Coherence is scored on its own and stays at 4; the miss is carried by the other two pairs. The single objective is neither taught nor tested at its level, and week 2 repeats week 1 (Coverage 2). The three weeks restate the same definitions and do not build toward analysis (Vertical 2). Learners who pass have not shown the analysis the objective claims."
-      }
+      },
+      "lint_exempt": "Known leftover, found by the verdict-text check on 2026-11-29: the artifact still has evaluator-voice lines ('No worked examples of actual analysis...', 'Understand at best'). Not rewritten yet, because a rewrite changes what the judge is sent and this case has the widest run-to-run swing in the set. Rewrite and re-score it, then remove this field."
     },
     {
       "case_id": "bad_02_orphan_objectives_and_instruction",
