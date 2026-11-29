@@ -68,7 +68,10 @@ from dataclasses import dataclass, field, asdict
 from enum import Enum
 from typing import Optional
 
-from guide_base import GUIDEResult, CompositeResult, evaluate_standalone, list_archetypes
+from guide_base import (
+    CAP_RULE_CEILING, CAP_RULE_DIMENSION, CAP_RULE_THRESHOLD,
+    GUIDEResult, CompositeResult, evaluate_standalone, list_archetypes,
+)
 
 
 # ---------------------------------------------------------------------------
@@ -129,11 +132,8 @@ PHASE_ORDER: dict[Archetype, int] = {
     Archetype.CURRICULUM_ALIGNMENT: 6,   # Gate
 }
 
-# Archetype 10's cap rule: if Objective↔Assessment Coherence ≤ 2, the composite
-# overall is capped at 3.0 no matter what else scores.
-CAP_RULE_DIMENSION = "objective_assessment_coherence"
-CAP_RULE_THRESHOLD = 2          # score ≤ this triggers the cap
-CAP_RULE_CEILING   = 3.0        # composite cannot exceed this when triggered
+# Archetype 10's cap rule (CAP_RULE_DIMENSION, CAP_RULE_THRESHOLD, CAP_RULE_CEILING) is defined
+# once, in guide_base, with the arithmetic that applies it to an overall.
 
 # Threshold map for the final verdict band.
 VERDICT_BANDS: list[tuple[float, str, str]] = [
@@ -465,18 +465,14 @@ class ADDIEPipeline:
         """The evidence verdict as a dict, or None when no impact report was scored."""
         if evidence_result is None:
             return None
-        score = float(evidence_result.overall_score)
-        band, explanation = EVIDENCE_BANDS[-1][1], EVIDENCE_BANDS[-1][2]
-        for threshold, name, text in EVIDENCE_BANDS:
-            if score >= threshold:
-                band, explanation = name, text
-                break
-        top_finding = evidence_result.severity_flags[0] if evidence_result.severity_flags else (
-            next(iter(evidence_result.improvement_suggestions), "") if evidence_result.improvement_suggestions else ""
-        )
+        # From the dimension scores, like every other overall: a reply that leaves out
+        # "overall" must not read as a score of 0 and a verdict of "poor".
+        score = float(evidence_result.computed_overall)
+        band, explanation = ADDIEPipeline._band_for(score, EVIDENCE_BANDS)
+        top_finding = ADDIEPipeline._top_finding(evidence_result)
         return {
             "archetype": evidence_result.archetype,
-            "mode": "impact_report",
+            "mode": IMPACT_REPORT_SLOT,
             "evidence_score": round(score, 2),
             "evidence_verdict": band,
             "explanation": explanation,
@@ -550,13 +546,12 @@ class ADDIEPipeline:
         # Per-archetype summary
         by_archetype: dict[str, dict] = {}
         for r in all_results:
-            overall = self._gate_overall(r) if r is gate_result else r.overall_score
-            top_finding = r.severity_flags[0] if r.severity_flags else (
-                next(iter(r.improvement_suggestions), "") if r.improvement_suggestions else ""
-            )
+            # Every overall comes from the result's own dimension scores, so a judge that
+            # misstates or omits its overall cannot move the composite. Archetype 01 keeps
+            # its stated, weighted overall. See guide_base.overall_from_dimensions.
             by_archetype[r.archetype] = {
-                "overall": overall,
-                "top_finding": top_finding,
+                "overall": round(r.computed_overall, 2),
+                "top_finding": self._top_finding(r),
                 "severity_flags": list(r.severity_flags),
             }
 
@@ -575,7 +570,7 @@ class ADDIEPipeline:
         )
 
         # Verdict band
-        band, explanation = self._verdict_for(capped)
+        band, explanation = self._band_for(capped, VERDICT_BANDS)
 
         # Ranked severity
         ranked = self._rank_severity(all_results, gate_result)
@@ -591,7 +586,7 @@ class ADDIEPipeline:
         evidence = self._evidence_block(evidence_result, evidence_scored_against_plan)
 
         # Revision actions
-        actions = self._plan_revisions(all_results, gate_result)
+        actions = self._plan_revisions(specialist_results, gate_result)
 
         # Non-progress check (only meaningful if a prior score is provided)
         non_progress = (
@@ -619,28 +614,19 @@ class ADDIEPipeline:
         )
 
     @staticmethod
-    def _verdict_for(score: float) -> tuple[str, str]:
-        for threshold, band, explanation in VERDICT_BANDS:
+    def _band_for(score: float, bands: list[tuple[float, str, str]]) -> tuple[str, str]:
+        """The first band whose threshold the score reaches; the lowest band otherwise."""
+        for threshold, band, explanation in bands:
             if score >= threshold:
                 return band, explanation
-        return "redesign", VERDICT_BANDS[-1][2]
+        return bands[-1][1], bands[-1][2]
 
     @staticmethod
-    def _gate_overall(gate_result: GUIDEResult) -> float:
-        """Archetype 10's overall, computed from its own dimension scores.
-
-        The gate's judge states an overall, and it has reported the cap value, 3.0, for
-        dimension scores that average 2. The cap is a ceiling, so the overall is the mean of
-        the dimensions, held to 3.0 when the cap rule applies. A result with no dimension
-        scores keeps its stated overall.
-        """
-        dims = [v for k, v in gate_result.scores.items() if k != "overall" and isinstance(v, (int, float))]
-        if not dims:
-            return gate_result.overall_score
-        mean = sum(dims) / len(dims)
-        if gate_result.scores.get(CAP_RULE_DIMENSION, 5) <= CAP_RULE_THRESHOLD:
-            mean = min(mean, CAP_RULE_CEILING)
-        return round(mean, 2)
+    def _top_finding(result: GUIDEResult) -> str:
+        """A result's first severity flag, or failing that its first suggestion."""
+        if result.severity_flags:
+            return result.severity_flags[0]
+        return next(iter(result.improvement_suggestions), "") if result.improvement_suggestions else ""
 
     @staticmethod
     def _rank_severity(all_results: list[GUIDEResult], gate_result: GUIDEResult) -> list[dict]:

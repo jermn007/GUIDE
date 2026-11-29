@@ -22,6 +22,42 @@ from typing import Optional, Callable
 
 
 # ---------------------------------------------------------------------------
+# Overall scores
+# ---------------------------------------------------------------------------
+
+# Archetype 10's cap rule: when Objective-Assessment Coherence scores at or below the
+# threshold, an overall cannot exceed the ceiling. The cap is a ceiling, never a floor.
+CAP_RULE_ARCHETYPE = "curriculum_alignment"
+CAP_RULE_DIMENSION = "objective_assessment_coherence"
+CAP_RULE_THRESHOLD = 2
+CAP_RULE_CEILING = 3.0
+# Archetype 01's overall is weighted by its judge, not a plain mean, so a stated overall is kept.
+WEIGHTED_ARCHETYPES = frozenset({"adult_learning_communication"})
+
+
+def overall_from_dimensions(archetype: str, scores: dict, stated=None) -> float:
+    """The overall that a set of dimension scores gives.
+
+    A judge states an overall, and it can get the arithmetic wrong or leave the key out:
+    archetype 10's judge has reported the cap value, 3.0, for dimension scores that average 2.
+    So the overall is the mean of the dimension scores, with archetype 10's cap applied as a
+    ceiling. The stated overall is used only for a weighted archetype, or when there are no
+    dimension scores to average. With neither, the overall is 0.0 (not scored).
+    """
+    dims = {k: v for k, v in scores.items()
+            if k != "overall" and isinstance(v, (int, float)) and not isinstance(v, bool)}
+    has_stated = isinstance(stated, (int, float)) and not isinstance(stated, bool)
+    if has_stated and (archetype in WEIGHTED_ARCHETYPES or not dims):
+        return float(stated)
+    if not dims:
+        return 0.0
+    mean = sum(dims.values()) / len(dims)
+    if archetype == CAP_RULE_ARCHETYPE and dims.get(CAP_RULE_DIMENSION, 5) <= CAP_RULE_THRESHOLD:
+        mean = min(mean, CAP_RULE_CEILING)
+    return mean
+
+
+# ---------------------------------------------------------------------------
 # Data Classes
 # ---------------------------------------------------------------------------
 
@@ -39,6 +75,11 @@ class GUIDEResult:
     @property
     def overall_score(self) -> int:
         return self.scores.get("overall", 0)
+
+    @property
+    def computed_overall(self) -> float:
+        """The overall from this result's own dimension scores (see overall_from_dimensions)."""
+        return overall_from_dimensions(self.archetype, self.scores, self.scores.get("overall"))
 
     def to_dict(self) -> dict:
         return asdict(self)

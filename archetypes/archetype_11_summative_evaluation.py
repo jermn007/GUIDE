@@ -14,7 +14,7 @@ Two modes, one rubric (see guide_pipeline.py for how each is used):
 
 References (full list and evidence notes in archetypes/handoff_11_summative_evaluation.md and
 docs/archetype_11_evidence_and_decisions.md):
-- Kirkpatrick, D.L., & Kirkpatrick, J.D. (2006). Evaluating Training Programs: The Four Levels.
+- Kirkpatrick, J.D., & Kirkpatrick, W.K. (2016). Kirkpatrick's Four Levels of Training Evaluation.
 - Thalheimer, W. (2018). The Learning-Transfer Evaluation Model.
 - Baldwin, T.T., & Ford, J.K. (1988). Transfer of training: A review and directions for future research.
 - Shadish, W.R., Cook, T.D., & Campbell, D.T. (2002). Experimental and Quasi-Experimental Designs
@@ -30,11 +30,9 @@ import sys, os
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from guide_base import register_archetype
 
-# The two ways this archetype is run. The rubric and the output keys are the same for both;
-# the pipeline decides what each score counts toward.
-MODE_MEASUREMENT_PLAN = "measurement_plan"
-MODE_IMPACT_REPORT = "impact_report"
-MODES = (MODE_MEASUREMENT_PLAN, MODE_IMPACT_REPORT)
+# This archetype is run two ways, on a measurement plan and on an impact report. The rubric and
+# the output keys are the same for both; guide_pipeline.py names the two artifact slots
+# (MEASUREMENT_PLAN_SLOT, IMPACT_REPORT_SLOT) and decides what each score counts toward.
 
 JUDGE_SYSTEM_PROMPT = """You are an expert in training evaluation, learning transfer, and learning analytics.
 Your role is to assess summative evaluation plans, measurement plans, dashboard specifications,
