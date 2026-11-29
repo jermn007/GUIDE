@@ -110,3 +110,22 @@ Re-scored the same day at commit 62f0411, archetype 10 only, 6 cases, three roun
 - `borderline_02_strong_vertical_weak_unit`: 3.80; 3.67, 3.67, 3.33.
 
 Archetype 10 has been 6 of 6 within tolerance in each of its last twelve rounds (four runs on 2026-11-29).
+
+## Archetype 10: three open items closed
+
+Added on 2026-11-29. The run in the section above left three items open; the author decided each the same day.
+
+- `good_01_full_alignment`, artifact corrected. In every round the judge had found that the Module 3 objective requires a note in SBAR format and the rubric scores SBAR structure, while no instruction taught SBAR; and that the framework mapping stopped at AACN Essentials domains, where row 5 of Discipline Alignment asks for a competency. Module 3 now teaches the format with a template, and its worked examples are annotated for it. Each objective names competencies: M1.1 to 1.2, M2.1 to 2.2 and 2.3, M3.1 to 8.4 and 6.1 (the handoff, in place of a loose link to Domain 2). The competency numbers and statements were checked on the AACN Essentials domain pages at aacnnursing.org on 2026-11-29; the 2021 print edition could not be read and was not checked. The artifact paraphrases the statements. Expected scores unchanged.
+- `borderline_01_strong_unit_no_vertical`, Vertical Alignment and Discipline Alignment: 4 to 5 (judge 5 on both in every round). The reasons recorded for 4, a prerequisite gap and a thinly stated purpose, did not hold against the corrected artifact: the prerequisites are stated, the practice fades support step by step, and every part serves the stated purpose. Expected overall 4.7 to 5.0. The case is labelled a good case and keeps its id.
+- `bad_02_orphan_objectives_and_instruction`, Strategy-Assessment Coherence: 2 to 3 (judge 4, 3, 3). The rubric says to score each pair on its own. The quiz tests only RACI, which was taught and practiced; the surprise is the format, which is row 3. Expected overall 2.3 to 2.5.
+
+Re-scored the same day at commit 500314c, archetype 10 only, 6 cases, three rounds on Claude Sonnet 5.5, judge v1.0.3 ([results](edge_case_run_2026-11-29_archetype_10_open_items_sonnet_5_5.json)). Within tolerance: 6, 6 and 6 of 6, no errors; mean drift -0.17, -0.12, -0.17; mean absolute drift 0.17, 0.12, 0.17. Expected, then scored per round:
+
+- `good_01_full_alignment`: 5.00; 4.83, 4.83, 5.00 (4.67, 4.33, 4.67 before). The only difference left is Discipline Alignment, 4 in rounds one and two.
+- `bad_01_bloom_drift`: 2.20; 2.00 in every round. Discipline Alignment read 1 against an expected 2 in every round.
+- `bad_02_orphan_objectives_and_instruction`: 2.50; 2.17, 2.33, 2.33. Strategy-Assessment Coherence matched the decided 3 in every round. Objective-Strategy Coherence read 2 against an expected 3 in every round.
+- `borderline_01_strong_unit_no_vertical`: 5.00; 5.00 in every round, matching on every dimension.
+- `bad_03_assessment_without_instruction`: 2.20; 2.00, 2.17, 2.00.
+- `borderline_02_strong_vertical_weak_unit`: 3.80; 3.67, 3.67, 3.33. Vertical and Discipline Alignment read 4 against an expected 5 in every round.
+
+Archetype 10 has been 6 of 6 within tolerance in each of its last fifteen rounds (five runs on 2026-11-29). The set is now two good cases, three bad and one borderline.
