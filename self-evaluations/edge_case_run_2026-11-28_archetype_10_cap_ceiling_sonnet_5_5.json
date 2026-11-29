@@ -1,0 +1,623 @@
+{
+  "guide_version": "3.5.0 + unreleased changes",
+  "date": "2026-11-28",
+  "backend": "cli (Claude Code 2.1.226)",
+  "model": "claude-sonnet-5-5",
+  "tolerance": 0.7,
+  "note": "Archetype 10 only (6 cases), three rounds on the reference judge, with the judge at v1.0.3 (the cap worded as a ceiling) and the runner computing each overall from the judge's dimension scores. Scored on the case files of commit 3524ab2 with the judge and runner of d6c30a8, the combination that commit 5bdf6f2 holds. judge_stated_overall is the figure the judge itself reported. No expected score was changed before or after this run.",
+  "cases": 6,
+  "runs": [
+    {
+      "within_tolerance": 6,
+      "errors": 0,
+      "mean_drift": -0.28,
+      "mean_absolute_drift": 0.33,
+      "results": [
+        {
+          "archetype": "curriculum_alignment",
+          "case": "good_01_full_alignment",
+          "expected_overall": 5.0,
+          "expected_scores": {
+            "objective_strategy_coherence": 5,
+            "strategy_assessment_coherence": 5,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 5,
+            "vertical_alignment": 5,
+            "discipline_alignment": 5
+          },
+          "judge_overall": 4.5,
+          "judge_scores": {
+            "objective_strategy_coherence": 4,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 5,
+            "vertical_alignment": 5,
+            "discipline_alignment": 4
+          },
+          "severity_flags": [
+            "Minor: SBAR format is required by the M3.1 objective and scored in the M3 rubric, but the instruction never explicitly teaches or models SBAR, so learners could be assessed on a structure they weren't taught.",
+            "Minor: AACN mappings are at domain level only, which is thin evidence for a CCNE site visit."
+          ],
+          "judge_stated_overall": 4.5,
+          "stated_overall_disagrees": false,
+          "drift": -0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "bad_01_bloom_drift",
+          "expected_overall": 2.2,
+          "expected_scores": {
+            "objective_strategy_coherence": 2,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 1,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 2
+          },
+          "judge_overall": 1.83,
+          "judge_scores": {
+            "objective_strategy_coherence": 1,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 1,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 1
+          },
+          "severity_flags": [
+            "Critical: The objective is Analyze (Bloom 4) but both instruction and assessment sit at Remember/Understand (Bloom 1-2). The module teaches and tests a lower cognitive level than it promises.",
+            "Critical: No assessment task requires analyzing a decision or recommending an action. The core performance in the objective is never measured, so passing the exam does not show the objective was met.",
+            "Critical: No worked examples, guided practice, or peer practice exist. Students are never shown or asked to analyze, so the assessment's high-stakes level would be a surprise if it were raised without changing instruction.",
+            "Major: Week 2 duplicates Week 1 content, and Week 3 examples are one-sentence mentions with no analysis. These fill time without moving learners toward the objective.",
+            "Major: No linkage to a discipline-level competency framework and no blueprint or table of specifications."
+          ],
+          "judge_stated_overall": 1.83,
+          "stated_overall_disagrees": false,
+          "drift": -0.37,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "bad_02_orphan_objectives_and_instruction",
+          "expected_overall": 2.2,
+          "expected_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 2,
+            "objective_assessment_coherence": 2,
+            "coverage_completeness": 1,
+            "vertical_alignment": 3,
+            "discipline_alignment": 2
+          },
+          "judge_overall": 2.33,
+          "judge_scores": {
+            "objective_strategy_coherence": 2,
+            "strategy_assessment_coherence": 3,
+            "objective_assessment_coherence": 2,
+            "coverage_completeness": 2,
+            "vertical_alignment": 3,
+            "discipline_alignment": 2
+          },
+          "severity_flags": [
+            "O2 and O3 are never assessed, so two of three objectives have no evidence of learning.",
+            "About 50% of workshop time (welcome/VP talk, case study video, difficult stakeholders) is tied to no objective, while the objectives that need practice get none.",
+            "O2 ('Conduct') is taught only at Remember level, with no practice running a kickoff. This is a Bloom-level mismatch between objective and instruction.",
+            "O3 ('Identify and escalate') is covered only by an instructor demo, with no learner practice identifying or escalating risks.",
+            "The only assessment is 5 multiple-choice items on RACI, which probably cannot show the 'Apply' behavior stated in O1."
+          ],
+          "judge_stated_overall": 2.33,
+          "stated_overall_disagrees": false,
+          "drift": 0.13,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "borderline_01_strong_unit_no_vertical",
+          "expected_overall": 4.2,
+          "expected_scores": {
+            "objective_strategy_coherence": 5,
+            "strategy_assessment_coherence": 5,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 5,
+            "vertical_alignment": 3,
+            "discipline_alignment": 2
+          },
+          "judge_overall": 4.0,
+          "judge_scores": {
+            "objective_strategy_coherence": 4,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 4,
+            "vertical_alignment": 4,
+            "discipline_alignment": 3
+          },
+          "severity_flags": [
+            "The 10-minute time criterion appears in the objective and the assessment but is never practiced. Independent practice is allotted 15 minutes, with hints and step checks that the assessment does not offer.",
+            "Only about 30 of the 90 minutes are accounted for, so the remaining time has no stated purpose or objective link.",
+            "No prerequisites are stated, so learners without basic Excel skills may fail the timed task for reasons the module does not address."
+          ],
+          "judge_stated_overall": 4.0,
+          "stated_overall_disagrees": false,
+          "drift": -0.2,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "bad_03_assessment_without_instruction",
+          "expected_overall": 2.3,
+          "expected_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 1,
+            "objective_assessment_coherence": 3,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 3
+          },
+          "judge_overall": 1.83,
+          "judge_scores": {
+            "objective_strategy_coherence": 2,
+            "strategy_assessment_coherence": 1,
+            "objective_assessment_coherence": 2,
+            "coverage_completeness": 2,
+            "vertical_alignment": 3,
+            "discipline_alignment": 1
+          },
+          "severity_flags": [
+            "Critical instruction-assessment mismatch: the 40% final assessment is a qualitative study, but qualitative methods got a single 90-minute lecture with no practice (no coding, no transcript analysis, no inter-rater reliability).",
+            "Roughly 11 weeks of quantitative instruction, including heavy SPSS practice, are never assessed, and the quantitative skills students practiced never appear in the grade-bearing task.",
+            "The rubric omits research-question fit and methodological design justification, so the 'design' and 'appropriate to a stated research question' parts of the objective go unmeasured.",
+            "Students are assessed at a higher cognitive level (independent execution, theme development) than they were taught (Remember-level definitions). This is a fairness and validity risk for a high-stakes assessment.",
+            "No discipline or program-level competency framework is referenced."
+          ],
+          "judge_stated_overall": 1.83,
+          "stated_overall_disagrees": false,
+          "drift": -0.47,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "borderline_02_strong_vertical_weak_unit",
+          "expected_overall": 3.8,
+          "expected_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 3,
+            "objective_assessment_coherence": 3,
+            "coverage_completeness": 4,
+            "vertical_alignment": 5,
+            "discipline_alignment": 5
+          },
+          "judge_overall": 3.5,
+          "judge_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 3,
+            "objective_assessment_coherence": 4,
+            "coverage_completeness": 3,
+            "vertical_alignment": 4,
+            "discipline_alignment": 4
+          },
+          "severity_flags": [
+            "Week 5: the objective says 'Apply' in a real application, but instruction is about 80% lecture and reading, and the assessment is a syntax multiple-choice quiz (Remember level). Neither instruction nor assessment reaches the stated Bloom level.",
+            "Week 11: students are assessed on analyzing unseen schemas but never practice analysis themselves, so the assessment tests a skill that was only demonstrated and never practiced.",
+            "No blueprint or table of specifications is provided, so objective-instruction-assessment coverage cannot be verified across the programme."
+          ],
+          "judge_stated_overall": 3.5,
+          "stated_overall_disagrees": false,
+          "drift": -0.3,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        }
+      ]
+    },
+    {
+      "within_tolerance": 5,
+      "errors": 0,
+      "mean_drift": -0.26,
+      "mean_absolute_drift": 0.31,
+      "results": [
+        {
+          "archetype": "curriculum_alignment",
+          "case": "good_01_full_alignment",
+          "expected_overall": 5.0,
+          "expected_scores": {
+            "objective_strategy_coherence": 5,
+            "strategy_assessment_coherence": 5,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 5,
+            "vertical_alignment": 5,
+            "discipline_alignment": 5
+          },
+          "judge_overall": 4.67,
+          "judge_scores": {
+            "objective_strategy_coherence": 4,
+            "strategy_assessment_coherence": 5,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 5,
+            "vertical_alignment": 5,
+            "discipline_alignment": 4
+          },
+          "severity_flags": [
+            "Minor: M3.1 requires SBAR format and the rubric scores it, but the listed instruction never explicitly teaches SBAR. It is only implicitly modeled in the worked examples."
+          ],
+          "judge_stated_overall": 4.67,
+          "stated_overall_disagrees": false,
+          "drift": -0.33,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "bad_01_bloom_drift",
+          "expected_overall": 2.2,
+          "expected_scores": {
+            "objective_strategy_coherence": 2,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 1,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 2
+          },
+          "judge_overall": 1.83,
+          "judge_scores": {
+            "objective_strategy_coherence": 1,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 1,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 1
+          },
+          "severity_flags": [
+            "CRITICAL: The objective is Analyze (Bloom 4), but both instruction and assessment sit at Remember/Understand. A student could pass the exam without ever analyzing a case.",
+            "CRITICAL: Analysis is never modeled or practiced. There are no worked examples, guided practice, or peer practice, and Week 3 contains no analysis at all.",
+            "CRITICAL: The 'recommend the most defensible action' component of the objective is neither taught nor assessed.",
+            "The assessment format (all multiple-choice, with no case or written justification) cannot measure the stated objective, whatever the item quality.",
+            "No linkage to a discipline-level competency or framework is stated.",
+            "Weeks 1 and 2 are redundant, and instructional time is spent on recall that the objective does not require."
+          ],
+          "judge_stated_overall": 1.8,
+          "stated_overall_disagrees": false,
+          "drift": -0.37,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "bad_02_orphan_objectives_and_instruction",
+          "expected_overall": 2.2,
+          "expected_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 2,
+            "objective_assessment_coherence": 2,
+            "coverage_completeness": 1,
+            "vertical_alignment": 3,
+            "discipline_alignment": 2
+          },
+          "judge_overall": 2.33,
+          "judge_scores": {
+            "objective_strategy_coherence": 2,
+            "strategy_assessment_coherence": 3,
+            "objective_assessment_coherence": 2,
+            "coverage_completeness": 2,
+            "vertical_alignment": 3,
+            "discipline_alignment": 2
+          },
+          "severity_flags": [
+            "Two of three objectives (O2 conduct kickoff, O3 identify and escalate risks) are not assessed at all, so the workshop cannot show that learners can perform them.",
+            "O2 and O3 are taught at Remember or Understand level (slides, demo) while the objective verbs require Apply, with no practice of conducting a kickoff or identifying and escalating risks.",
+            "About 2 of 4 hours (VP talk, inspirational video, difficult-stakeholders session, plus ice-breaker) are tied to no objective, while the objective-aligned practice time is minimal.",
+            "The only assessment is a 5-item multiple-choice quiz on RACI. It likely measures recall, not the 'Apply' behavior of O1, so even the assessed objective is not validly measured."
+          ],
+          "judge_stated_overall": 2.33,
+          "stated_overall_disagrees": false,
+          "drift": 0.13,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "borderline_01_strong_unit_no_vertical",
+          "expected_overall": 4.2,
+          "expected_scores": {
+            "objective_strategy_coherence": 5,
+            "strategy_assessment_coherence": 5,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 5,
+            "vertical_alignment": 3,
+            "discipline_alignment": 2
+          },
+          "judge_overall": 4.0,
+          "judge_scores": {
+            "objective_strategy_coherence": 4,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 4,
+            "coverage_completeness": 4,
+            "vertical_alignment": 4,
+            "discipline_alignment": 4
+          },
+          "severity_flags": [
+            "The 10-minute time limit is assessed and written into the objective but not practiced in the instruction. The independent practice is not described as timed, so the assessment adds a condition that was never rehearsed.",
+            "The 'formatted' element of the objective has no explicit instruction and no defined pass criterion. The rubric checks only structure and totals.",
+            "The 90-minute stated duration does not match the roughly 30 minutes of listed instruction plus a 10-minute assessment, so about 50 minutes of content or time is unaccounted for."
+          ],
+          "judge_stated_overall": 4.0,
+          "stated_overall_disagrees": false,
+          "drift": -0.2,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "bad_03_assessment_without_instruction",
+          "expected_overall": 2.3,
+          "expected_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 1,
+            "objective_assessment_coherence": 3,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 3
+          },
+          "judge_overall": 1.5,
+          "judge_scores": {
+            "objective_strategy_coherence": 1,
+            "strategy_assessment_coherence": 1,
+            "objective_assessment_coherence": 2,
+            "coverage_completeness": 1,
+            "vertical_alignment": 2,
+            "discipline_alignment": 2
+          },
+          "severity_flags": [
+            "Final assessment (40% of grade) requires qualitative research skills (interviewing, transcription, thematic coding, theme development) that were never practiced; instruction was ~11 weeks quantitative and 90 minutes of definitional qualitative lecture with no practice.",
+            "The stated objective's verbs 'design' and 'execute' are never practiced in instruction: no whole-study design task and no study execution anywhere in the 12 weeks.",
+            "The assessment prescribes the method (3 interviews, thematic analysis), so 'design a study appropriate to a research question' and 'sound methodology' are not actually tested; 50% of the rubric (literature use, report writing) is not objective criteria.",
+            "No formative assessment or practice-with-feedback precedes a high-stakes summative worth 40% of the grade; students face a surprise in method, format, and cognitive demand.",
+            "Quantitative instruction in Weeks 1-11 is orphan relative to the assessment, and no discipline competency framework is referenced."
+          ],
+          "judge_stated_overall": 1.5,
+          "stated_overall_disagrees": false,
+          "drift": -0.8,
+          "whole_number_overall": false,
+          "within_tolerance": false
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "borderline_02_strong_vertical_weak_unit",
+          "expected_overall": 3.8,
+          "expected_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 3,
+            "objective_assessment_coherence": 3,
+            "coverage_completeness": 4,
+            "vertical_alignment": 5,
+            "discipline_alignment": 5
+          },
+          "judge_overall": 3.83,
+          "judge_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 3,
+            "objective_assessment_coherence": 4,
+            "coverage_completeness": 4,
+            "vertical_alignment": 5,
+            "discipline_alignment": 4
+          },
+          "severity_flags": [
+            "Week 5 'React State Management': the objective is Apply (hooks in a real application), but the assessment is a multiple-choice syntax quiz that tests recall only. A learner could pass without being able to manage state in an application.",
+            "Week 5: instruction is about 80% lecture and reading with one small exercise, which is too little practice of the stated Apply behavior.",
+            "Week 11 'Database Normalization': students are tested on analyzing an unseen schema but never analyze one during instruction, so the assessment measures an unpracticed skill.",
+            "The Week 5 and Week 11 mismatches suggest a pattern of passive instruction for higher-order objectives. If it recurs in the other modules, it threatens the claim that graduates are junior-developer ready."
+          ],
+          "judge_stated_overall": 3.83,
+          "stated_overall_disagrees": false,
+          "drift": 0.03,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        }
+      ]
+    },
+    {
+      "within_tolerance": 6,
+      "errors": 0,
+      "mean_drift": -0.28,
+      "mean_absolute_drift": 0.33,
+      "results": [
+        {
+          "archetype": "curriculum_alignment",
+          "case": "good_01_full_alignment",
+          "expected_overall": 5.0,
+          "expected_scores": {
+            "objective_strategy_coherence": 5,
+            "strategy_assessment_coherence": 5,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 5,
+            "vertical_alignment": 5,
+            "discipline_alignment": 5
+          },
+          "judge_overall": 4.5,
+          "judge_scores": {
+            "objective_strategy_coherence": 4,
+            "strategy_assessment_coherence": 5,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 5,
+            "vertical_alignment": 4,
+            "discipline_alignment": 4
+          },
+          "severity_flags": [],
+          "judge_stated_overall": 4.5,
+          "stated_overall_disagrees": false,
+          "drift": -0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "bad_01_bloom_drift",
+          "expected_overall": 2.2,
+          "expected_scores": {
+            "objective_strategy_coherence": 2,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 1,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 2
+          },
+          "judge_overall": 1.83,
+          "judge_scores": {
+            "objective_strategy_coherence": 1,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 1,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 1
+          },
+          "severity_flags": [
+            "Critical Bloom-level mismatch on both the instruction and assessment sides: the objective is Analyze (Bloom 4), but instruction teaches Remember/Understand and the exam tests Remember (25 items) and at most Understand (5 items). Objective-to-assessment coherence is 1, so the overall score is capped.",
+            "No instruction in analysis: there are no worked examples, guided practice, case analysis, or peer practice. Students are assessed at the end on a skill they were never taught.",
+            "The exam cannot detect whether the objective was met. A student can earn full marks without analyzing any decision or making a recommendation.",
+            "The 'recommend the most defensible action' component of the objective has no instruction, no practice, no assessment task, and no rubric criterion.",
+            "No stated linkage to any discipline-level competency or accreditation standard."
+          ],
+          "judge_stated_overall": 1.83,
+          "stated_overall_disagrees": false,
+          "drift": -0.37,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "bad_02_orphan_objectives_and_instruction",
+          "expected_overall": 2.2,
+          "expected_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 2,
+            "objective_assessment_coherence": 2,
+            "coverage_completeness": 1,
+            "vertical_alignment": 3,
+            "discipline_alignment": 2
+          },
+          "judge_overall": 2.33,
+          "judge_scores": {
+            "objective_strategy_coherence": 2,
+            "strategy_assessment_coherence": 3,
+            "objective_assessment_coherence": 2,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 3
+          },
+          "severity_flags": [
+            "O2 and O3 are never assessed, so the workshop cannot show that learners can conduct a kickoff or identify and escalate risks.",
+            "O2 is taught at Remember level (slides only) while the objective requires 'conduct' (apply or create). O3 is demo-only with no practice. Instruction does not reach the stated cognitive level for two of three objectives.",
+            "About 50% of seat time (120 of 240 minutes) is orphan content tied to no objective: the VP talk, the video, and the difficult-stakeholders session.",
+            "The only assessment is a 5-item multiple-choice quiz on RACI, which likely tests recognition and not the 'apply' behavior stated in O1."
+          ],
+          "judge_stated_overall": 2.33,
+          "stated_overall_disagrees": false,
+          "drift": 0.13,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "borderline_01_strong_unit_no_vertical",
+          "expected_overall": 4.2,
+          "expected_scores": {
+            "objective_strategy_coherence": 5,
+            "strategy_assessment_coherence": 5,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 5,
+            "vertical_alignment": 3,
+            "discipline_alignment": 2
+          },
+          "judge_overall": 3.83,
+          "judge_scores": {
+            "objective_strategy_coherence": 4,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 4,
+            "vertical_alignment": 3,
+            "discipline_alignment": 3
+          },
+          "severity_flags": [
+            "The 10-minute time criterion is assessed but never practiced under timed conditions, so learners may meet an unrehearsed demand in the assessment.",
+            "No prerequisites are stated for a performance task that assumes Excel navigation skills and an understanding of flat or tabular data.",
+            "The instruction does not explicitly teach or specify 'totals' (grand totals and subtotals) or the two-categorical-field layout, even though both are assessed. Only 30 of the 90 minutes are described."
+          ],
+          "judge_stated_overall": 3.83,
+          "stated_overall_disagrees": false,
+          "drift": -0.37,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "bad_03_assessment_without_instruction",
+          "expected_overall": 2.3,
+          "expected_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 1,
+            "objective_assessment_coherence": 3,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 3
+          },
+          "judge_overall": 2.0,
+          "judge_scores": {
+            "objective_strategy_coherence": 2,
+            "strategy_assessment_coherence": 1,
+            "objective_assessment_coherence": 3,
+            "coverage_completeness": 2,
+            "vertical_alignment": 3,
+            "discipline_alignment": 1
+          },
+          "severity_flags": [
+            "Critical strategy-assessment mismatch: the 40% final tests qualitative thematic analysis, but the course gave only one 90-min definitional lecture with no practice (no coding, no transcript analysis, no inter-rater work).",
+            "About 11 of 12 weeks of quantitative instruction (SPSS, ANOVA, regression, surveys, sampling, APA tables) are never assessed, so most of the course does not count toward the final grade.",
+            "The rubric does not measure the 'design' and 'appropriate to a stated research question' parts of the objective. Method-question fit and design justification are not scored, and half the weight goes to report writing and literature use.",
+            "Single umbrella objective with no sub-objectives or blueprint, so alignment cannot be verified or traced.",
+            "No linkage to a disciplinary competency framework or professional standards."
+          ],
+          "judge_stated_overall": 2.0,
+          "stated_overall_disagrees": false,
+          "drift": -0.3,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "borderline_02_strong_vertical_weak_unit",
+          "expected_overall": 3.8,
+          "expected_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 3,
+            "objective_assessment_coherence": 3,
+            "coverage_completeness": 4,
+            "vertical_alignment": 5,
+            "discipline_alignment": 5
+          },
+          "judge_overall": 3.5,
+          "judge_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 3,
+            "objective_assessment_coherence": 4,
+            "coverage_completeness": 3,
+            "vertical_alignment": 4,
+            "discipline_alignment": 4
+          },
+          "severity_flags": [
+            "Week 5 'React State Management': the objective is Apply, but the assessment is a multiple-choice quiz on syntax (Remember level). A student can pass without being able to manage state in an application.",
+            "Week 5: instruction is about 80% lecture and reading with a single small exercise, so the Apply behaviour is barely practised.",
+            "Week 11 'Database Normalization': students are assessed on analyzing an unseen schema but never analyze a schema themselves beforehand. The assessed skill is untaught by practice, which is an unfair surprise.",
+            "No blueprint or objective-instruction-assessment table of specifications is shown, and the capstone's assessment and rubric are not described."
+          ],
+          "judge_stated_overall": 3.5,
+          "stated_overall_disagrees": false,
+          "drift": -0.3,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        }
+      ]
+    }
+  ]
+}
