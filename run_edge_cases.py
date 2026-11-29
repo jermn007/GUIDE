@@ -182,6 +182,22 @@ def evaluate_with_cli(archetype: str, user_input: str, output: str, context: str
     return GUIDEResult.from_json(text[start:end + 1], archetype=archetype)
 
 
+def overall_from_dimensions(archetype: str, scores: dict, stated) -> float:
+    """The overall a judge's own dimension scores give.
+
+    A judge states an overall, and it can get the arithmetic wrong: archetype 10's judge has
+    reported the cap value, 3.0, for dimension scores that average 2. So the overall is computed
+    here from the dimension scores, with archetype 10's cap applied as a ceiling. Archetype 01's
+    overall is weighted by the judge, so its stated overall is kept.
+    """
+    if not scores or archetype in WEIGHTED_ARCHETYPES:
+        return float(stated) if isinstance(stated, (int, float)) else sum(scores.values()) / max(len(scores), 1)
+    mean = sum(scores.values()) / len(scores)
+    if archetype == CAP_ARCHETYPE and scores.get(CAP_DIMENSION, 5) <= 2:
+        mean = min(mean, CAP_VALUE)
+    return mean
+
+
 def score_case(archetype: str, case: dict, model: str, backend: str) -> dict:
     """Score one case and return a result row; a failed call is a row with an error, not an exception."""
     want = expected_overall(archetype, case)
@@ -198,11 +214,13 @@ def score_case(archetype: str, case: dict, model: str, backend: str) -> dict:
         row["error"] = str(exc)
         return row
     scores = {k: v for k, v in result.scores.items() if k != "overall" and isinstance(v, (int, float))}
-    got = result.scores.get("overall")
-    if not isinstance(got, (int, float)):
-        got = sum(scores.values()) / max(len(scores), 1)
+    stated = result.scores.get("overall")
+    got = overall_from_dimensions(archetype, scores, stated)
     row.update(judge_overall=round(float(got), 2), judge_scores=scores, severity_flags=result.severity_flags,
                rationale=result.rationale)
+    if isinstance(stated, (int, float)):
+        row["judge_stated_overall"] = round(float(stated), 2)
+        row["stated_overall_disagrees"] = abs(float(stated) - float(got)) > OVERALL_SLACK
     if want is not None:
         row["drift"] = round(float(got) - want, 2)
         # A case that expects only a whole-number overall (no dimension scores) cannot be matched
@@ -235,7 +253,8 @@ def run_live(paths: list[str], model: str, tolerance: float, backend: str, jobs:
             else:
                 verdict = "ok   " if within(row, tolerance) else "DRIFT"
                 print(f"  {verdict} {cid}: expected {row['expected_overall']:.2f}, "
-                      f"judge {row['judge_overall']:.2f} ({row['drift']:+.2f})")
+                      f"judge {row['judge_overall']:.2f} ({row['drift']:+.2f})"
+                      + (f"  [judge stated {row['judge_stated_overall']:.2f}]" if row.get("stated_overall_disagrees") else ""))
                 for key, exp in row["expected_scores"].items():
                     act = row["judge_scores"].get(key)
                     if isinstance(act, (int, float)) and abs(act - exp) >= 2:

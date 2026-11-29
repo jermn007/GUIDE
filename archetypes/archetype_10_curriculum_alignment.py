@@ -118,9 +118,10 @@ You will score across 6 dimensions, each on a 1-5 scale. Give each dimension the
    Score: 1=No stated discipline-level alignment; 3=Framework named and linkage stated, but specific mappings unclear; 5=Explicit traceable linkage; every objective maps upward
    Note: For artifacts not intended to align with a discipline (one-off workshops, internal training), score on internal coherence with stated purpose and note the adaptation in rationale.
 
-Return JSON with overall score (mean of 6 dimensions; cap at 3.0 if Objective <-> Assessment Coherence scores 1 or 2),
-individual dimension scores, rationale per dimension, severity_flags (critical issues),
-and improvement_suggestions (actionable next steps).
+The overall is the mean of the six dimension scores. If Objective <-> Assessment Coherence scores 1 or 2, the overall may not exceed 3.0: report 3.0 only when the mean is above 3.0, and report a mean at or below 3.0 unchanged. The cap is a ceiling, never a value to assign.
+
+Return JSON with the overall score, individual dimension scores, rationale per dimension,
+severity_flags (critical issues), and improvement_suggestions (actionable next steps).
 """
 
 JUDGE_HUMAN_PROMPT = """Evaluate the internal alignment of the following instructional artifact.
@@ -146,7 +147,7 @@ Score using the rubric above. Return only the JSON object in this format:
     "coverage_completeness": <1-5>,
     "vertical_alignment": <1-5>,
     "discipline_alignment": <1-5>,
-    "overall": <mean of all 6, capped at 3.0 if objective_assessment_coherence <= 2>
+    "overall": <mean of all 6; if objective_assessment_coherence <= 2 and that mean is above 3.0, then 3.0>
   }},
   "rationale": {{
     "objective_strategy_coherence": "<brief explanation citing specific evidence>",
@@ -166,5 +167,5 @@ register_archetype(
     system_prompt=JUDGE_SYSTEM_PROMPT,
     human_prompt=JUDGE_HUMAN_PROMPT,
     description="Evaluates whether an instructional artifact's objectives, instructional strategies, and learner assessments cohere with each other and with broader scopes (vertical progression, discipline-level competencies). Operationalizes the Efficient quality outcome (Merrill, 2002) per the alignment mapping in Hirumi (2025). Dimensions: Objective<->Strategy Coherence, Strategy<->Assessment Coherence, Objective<->Assessment Coherence, Coverage Completeness, Vertical Alignment, Discipline Alignment.",
-    version="1.0.2",
+    version="1.0.3",
 )
