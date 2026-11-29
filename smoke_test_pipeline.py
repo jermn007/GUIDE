@@ -518,10 +518,6 @@ def scenario_m_evidence_only():
     _ok("verdict serializes to JSON")
 
 
-# ---------------------------------------------------------------------------
-# Run all scenarios
-# ---------------------------------------------------------------------------
-
 def scenario_n_gate_overall_is_computed():
     """A gate that states the cap value as its overall does not lift its own score."""
     print("\n[N] Gate overall comes from its dimension scores; the cap is a ceiling")
@@ -542,6 +538,50 @@ def scenario_n_gate_overall_is_computed():
     _ok("a mean above 3.0 is held to 3.0 when the cap rule applies")
 
 
+def scenario_o_every_overall_is_computed():
+    """A specialist or an impact report that misstates or omits its overall is read from its dimensions."""
+    print("\n[O] Specialist and evidence overalls come from their dimension scores")
+    _stage_mocks(ALL_SPECIALISTS_5, gate_scores={})
+    # Six 2s with a stated overall of 5: the composite must see 2.0, as the edge-case runner does.
+    _MOCK_RESPONSES["assessment_design"] = _make_specialist_result("assessment_design", 2)
+    _MOCK_RESPONSES["assessment_design"].scores["overall"] = 5
+    verdict = guide_pipeline.ADDIEPipeline().run_evaluation(request="Course", artifact=ARTIFACT_FULL)
+    got = verdict.by_archetype["assessment_design"]["overall"]
+    assert got == 2.0, f"expected the mean of the dimensions (2.0), got {got}"
+    assert verdict.composite_score < 5.0, "a misstated overall of 5 lifted the composite"
+    _ok("stated overall 5 with dimensions averaging 2 enters the composite as 2.0")
+
+    # Archetype 01's overall is weighted by its judge, so the stated value is kept.
+    _stage_mocks(ALL_SPECIALISTS_5, gate_scores={})
+    _MOCK_RESPONSES["adult_learning_communication"].scores["overall"] = 4
+    verdict = guide_pipeline.ADDIEPipeline().run_evaluation(request="Course", artifact=ARTIFACT_FULL)
+    got = verdict.by_archetype["adult_learning_communication"]["overall"]
+    assert got == 4.0, f"expected archetype 01's stated overall (4.0), got {got}"
+    _ok("archetype 01 keeps its stated, weighted overall")
+
+    # An impact report scored six 5s with no "overall" key is excellent, not poor.
+    _stage_mocks(ALL_SPECIALISTS_5, gate_scores={})
+    _stage_impact_report(5)
+    del _MOCK_RESPONSES[IMPACT_REPORT_KEY].scores["overall"]
+    artifact = dict(ARTIFACT_FULL, impact_report="90-day results against the plan's thresholds")
+    verdict = guide_pipeline.ADDIEPipeline().run_evaluation(request="Course", artifact=artifact)
+    assert verdict.evidence["evidence_score"] == 5.0, f"expected 5.0, got {verdict.evidence['evidence_score']}"
+    assert verdict.evidence["evidence_verdict"] == "excellent", verdict.evidence["evidence_verdict"]
+    _ok("an impact report with no stated overall is scored from its dimensions")
+
+    # The gate's low dimensions give one revision action each, not two.
+    _stage_mocks(ALL_SPECIALISTS_5, gate_scores={"vertical_alignment": 3, "discipline_alignment": 2})
+    verdict = guide_pipeline.ADDIEPipeline().run_evaluation(request="Course", artifact=ARTIFACT_FULL)
+    gate_actions = [a.dimension for a in verdict.next_actions if a.fix_owner_archetype == "curriculum_alignment"]
+    assert sorted(gate_actions) == ["discipline_alignment", "vertical_alignment"], gate_actions
+    _ok("each low gate dimension gives one revision action")
+
+
+# ---------------------------------------------------------------------------
+# Run all scenarios
+# ---------------------------------------------------------------------------
+
+
 if __name__ == "__main__":
     print("=" * 65)
     print("  GUIDE Pipeline Smoke Test")
@@ -560,5 +600,6 @@ if __name__ == "__main__":
     scenario_l_verdicts_do_not_stand_in()
     scenario_m_evidence_only()
     scenario_n_gate_overall_is_computed()
+    scenario_o_every_overall_is_computed()
     print()
     print("All scenarios passed.")

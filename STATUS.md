@@ -1,6 +1,6 @@
 # Status
 
-What works, what is open, and what is next. Last checked: 2026-11-13, at v3.5.0. Rows for archetype 11, which is not yet released, were added on 2026-11-28 from offline checks only.
+What works, what is open, and what is next. Last checked: 2026-11-13, at v3.5.0. Rows for archetype 11, which is not yet released, were added on 2026-11-28; each row says whether it rests on offline checks or on live runs.
 
 Each item is marked by its evidence:
 
