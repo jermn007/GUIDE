@@ -6,6 +6,21 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Added
+- `check_versions.py`: fails when any of the 19 places that state the version disagrees with `GUIDE_VERSION`, or when a file states an old count of archetypes, dimensions or agents. It runs in CI.
+- `run_edge_cases.py` checks that no text sent to the judge reads like a verdict on the artifact (a labelled judgement, a line listing what the artifact lacks, evaluator-voice wording). It is a heuristic for known wording. A case that keeps such a line on purpose says why in a `lint_exempt` field.
+- `run_edge_cases.py --rounds N` scores every case N times, writes all rounds to one report, and prints the summary line to quote. `--archetype` takes several numbers separated by commas, and `--note` stores a note in the report.
+- `CODING_STANDARDS.md` (what a review reads for), `AGENTS.md` (pointers for coding agents), and `docs/RELEASING.md` (the release procedure).
+- `.gitattributes`: text files use LF line endings on every machine.
+- `self-evaluations/validation_log_v3.6.md`: the full record of the v3.6 validation runs, moved word for word from `STATUS.md`.
+
+### Changed
+- `STATUS.md` rows are short and link to the validation log. Rows that mixed finished work with open items are split: the finished part is marked `tested`, and two new `open` rows hold what is left ("Pipeline orchestrator", "Edge cases still to settle").
+- The check that a case does not send the judge the same text twice now runs for every case; it skipped cases with no dimension-level expected scores (archetype 01).
+
+### Known
+- Archetype 10 edge case `bad_01_bloom_drift` still has evaluator-voice lines in its artifact. The new check found them. The case carries a `lint_exempt` note and is listed as open in `STATUS.md`; it is not rewritten here because a rewrite changes what the judge is sent.
+
 ## [3.6.1] - 2026-11-29
 
 ### Added

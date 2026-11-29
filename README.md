@@ -259,15 +259,18 @@ GUIDE/
 ├── docs/
 │   ├── art/                               # README hero (hero.html) and plugin icon (icon.py) sources, rendered PNGs
 │   ├── archetype_11_evidence_and_decisions.md # Archetype 11: evidence table, verification notes, design decisions
+│   ├── RELEASING.md                       # Release procedure, step by step
 │   ├── build_rubric_docx.py               # Regenerates the printable rubric's archetype sections from archetypes/
 │   └── practice.md                        # Three score-then-compare exercises and a spaced review schedule
-├── self-evaluations/                      # One self-evaluation per scored release
+├── self-evaluations/                      # One self-evaluation per scored release, live-run results, validation log
 ├── skill/
 │   ├── guide-instructional-design/        # Canonical skill source
 │   ├── guide-instructional-design-plugin/ # Installable plugin (skill mirror, 3 commands, 14 agents, PIPELINE.md, README.md)
 │   ├── README.md                          # Skill and plugin install, build, and sync
 │   └── build_skill.py                     # Regenerates skill references and plugin mirror from archetypes/
+├── AGENTS.md                              # Pointers for coding agents working in this repository
 ├── CHANGELOG.md                           # Release history
+├── CODING_STANDARDS.md                    # What a review reads for; what checks decide instead
 ├── CITATION.cff                           # Citation metadata (Cite this repository)
 ├── GUIDE_Rubric_Document.docx             # Printable rubric (v3.6.1); archetype sections are generated
 ├── Installing-GUIDE-in-Claude.pdf         # Install guide with screenshots
@@ -276,6 +279,7 @@ GUIDE/
 ├── PRIVACY.md                             # Privacy policy (the plugin collects and sends nothing)
 ├── README.md                              # This file
 ├── STATUS.md                              # What works, what is open, what is next
+├── check_versions.py                      # Fails when a version site or a stated count is out of date
 ├── run_edge_cases.py                      # Checks the edge-case files; --live scores them with a judge
 ├── guide_base.py                          # Result types, registry, evaluation runners
 ├── guide_pipeline.py                      # ADDIE multi-archetype orchestrator

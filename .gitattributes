@@ -1,0 +1,7 @@
+# Text files are stored and checked out with LF line endings on every machine, so a
+# generator run on Windows shows no changes and a release archive needs no special flags.
+* text=auto eol=lf
+
+*.docx binary
+*.pdf binary
+*.png binary

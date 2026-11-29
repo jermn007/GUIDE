@@ -13,8 +13,10 @@ the scores an expert would give it, and why. This script uses them two ways.
                                         signed in to (no API key).
 
 The check confirms that every case names exactly its judge's six dimensions, that
-every expected score is a whole number from 1 to 5, and that a stated overall agrees
-with its own dimension scores. It exits non-zero on any problem, so it can run in CI.
+every expected score is a whole number from 1 to 5, that a stated overall agrees
+with its own dimension scores, that no case sends the judge the same text twice, and
+that no text sent to the judge reads like a verdict (see VERDICT_PATTERNS). It exits
+non-zero on any problem, so it can run in CI.
 
 The live run sends each case's artifact to a judge and prints expected versus actual.
 It exits non-zero when any case drifts from its expected overall by more than
@@ -24,11 +26,14 @@ It exits non-zero when any case drifts from its expected overall by more than
   --backend cli   the `claude` command, with the judge prompt as the system prompt
                   and no tools. It scores --jobs cases at a time (default 4).
 
---report FILE writes the results as JSON, to keep with a release.
+--report FILE writes the results as JSON, to keep with a release. --rounds N scores every case
+N times and writes all the rounds to one report, with the summary line to quote in STATUS.md.
+--archetype takes one number or several separated by commas.
 
     python run_edge_cases.py --live --archetype 02
     python run_edge_cases.py --live --model claude-sonnet-5-5 --tolerance 0.7
     python run_edge_cases.py --live --backend cli --model sonnet --report drift.json
+    python run_edge_cases.py --live --backend cli --archetype 03,05,06 --rounds 3 --report rounds.json
 
 Author: Jeremy Terhune
 Copyright 2026 Jeremy Terhune
@@ -66,6 +71,23 @@ OVERALL_SLACK = 0.25
 # Archetype 10's cap and archetype 01's weighted overall are defined once, in guide_base
 # (overall_from_dimensions). Archetype 01's stated overalls are not checked against a mean.
 NON_SCORE_KEYS = {"overall", "rationale", "severity_flags"}
+
+# A case holds an artifact as its author wrote it. Text that judges the artifact belongs in the
+# case's reasoning, notes or reviewer_notes, which are not sent. These patterns catch the forms
+# that have slipped into sent text before; each is matched against one line, ignoring case. The
+# check is a heuristic: it finds known wording, not every verdict. A case that keeps a matching
+# line on purpose says why in a "lint_exempt" field, which silences the check for that case.
+VERDICT_PATTERNS = [
+    (r"^\W*(issues?|problems?|weakness(es)?|strengths?|critique|verdict|critical issues?)\s*:",
+     "a labelled judgement"),
+    (r"^\W*no (worked examples?|scaffolding|feedback|guided practice|activities|follow-up|connection|room for|"
+     r"low-stakes|lecture or instruction|reading guide|in-class feedback|peer review)\b",
+     "a line that lists what the artifact lacks"),
+    (r"\b(very thorough|poorly designed|(is|are) weak because|transfer is weak|appears? (disengaged|stuck|confused)|"
+     r"leave confused|would be stronger if)\b",
+     "evaluator-voice wording"),
+]
+SENT_FIELDS = ("input", "output", "context", "reference")
 
 
 def load_cases(path: str) -> tuple[str, list[dict]]:
@@ -123,6 +145,12 @@ def check_file(path: str) -> list[str]:
         if cid in seen:
             problems.append(f"{fname} {cid}: duplicate case id")
         seen.add(cid)
+        user_input, output, _, _ = case_text(case)
+        if not output.strip():
+            problems.append(f"{fname} {cid}: no artifact to send (artifact, output, or description)")
+        elif user_input.strip() == output.strip():
+            problems.append(f"{fname} {cid}: the judge would be sent the same text as input and as output")
+        problems += [f"{fname} {cid}: {found}" for found in verdict_lines(case)]
         dims = expected_dimensions(case)
         if not dims:
             if "expected_overall" not in case:
@@ -138,11 +166,6 @@ def check_file(path: str) -> list[str]:
             problems.append(f"{fname} {cid}: scores must be whole numbers 1-5, got {bad}")
             continue
         stated = (case.get("expected_scores") or {}).get("overall")
-        user_input, output, _, _ = case_text(case)
-        if not output.strip():
-            problems.append(f"{fname} {cid}: no artifact to send (artifact, output, or description)")
-        elif user_input.strip() == output.strip():
-            problems.append(f"{fname} {cid}: the judge would be sent the same text as input and as output")
         if stated is not None and archetype not in WEIGHTED_ARCHETYPES:
             mean = overall_from_dimensions(archetype, dims)
             if abs(mean - float(stated)) > OVERALL_SLACK:
@@ -169,6 +192,20 @@ def case_text(case: dict) -> tuple[str, str, str, str]:
         context = json.dumps(context, ensure_ascii=False)
     reference = case.get("reference") or "N/A"
     return str(user_input), str(output), context, str(reference)
+
+
+def verdict_lines(case: dict) -> list[str]:
+    """Lines in the text sent to the judge that read like a verdict on the artifact."""
+    if case.get("lint_exempt"):
+        return []
+    found = []
+    for field, text in zip(SENT_FIELDS, case_text(case)):
+        for line in text.splitlines():
+            for pattern, what in VERDICT_PATTERNS:
+                if re.search(pattern, line, re.IGNORECASE):
+                    found.append(f"{field} sent to the judge has {what}: \"{line.strip()[:90]}\"")
+                    break
+    return found
 
 
 def evaluate_with_cli(archetype: str, user_input: str, output: str, context: str, reference: str, model: str) -> GUIDEResult:
@@ -228,7 +265,8 @@ def within(row: dict, tolerance: float) -> bool:
     return abs(row["drift"]) <= allowed + 1e-9
 
 
-def run_live(paths: list[str], model: str, tolerance: float, backend: str, jobs: int, report: str | None) -> int:
+def score_round(paths: list[str], model: str, tolerance: float, backend: str, jobs: int) -> list[dict]:
+    """Score every case once and print each result; return the result rows."""
     rows: list[dict] = []
     for path in paths:
         archetype, cases = load_cases(path)
@@ -253,39 +291,97 @@ def run_live(paths: list[str], model: str, tolerance: float, backend: str, jobs:
                     if isinstance(act, (int, float)) and abs(act - exp) >= 2:
                         print(f"          {key}: expected {exp}, judge {act}")
         sys.stdout.flush()
+    return rows
+
+
+def summarize(rows: list[dict], tolerance: float) -> dict:
+    """The figures for one round, computed from its rows."""
     scored = [r for r in rows if "drift" in r]
-    errors = [r for r in rows if "error" in r]
-    drifted = [r for r in scored if not within(r, tolerance)]
-    mean_signed = sum(r["drift"] for r in scored) / len(scored) if scored else 0.0
-    mean_abs = sum(abs(r["drift"]) for r in scored) / len(scored) if scored else 0.0
-    print(f"\n{len(scored) - len(drifted)} of {len(scored)} scored cases within {tolerance} of the expected overall "
-          f"(mean absolute drift {mean_abs:.2f}, mean drift {mean_signed:+.2f}); {len(errors)} error(s).")
+    inside = sum(within(r, tolerance) for r in scored)
+    return {
+        "cases": len(rows),
+        "scored": len(scored),
+        "within_tolerance": inside,
+        "errors": sum("error" in r for r in rows),
+        "mean_absolute_drift": round(sum(abs(r["drift"]) for r in scored) / len(scored), 3) if scored else 0.0,
+        "mean_drift": round(sum(r["drift"] for r in scored) / len(scored), 3) if scored else 0.0,
+    }
+
+
+def summarize_rounds(rounds: list[list[dict]], tolerance: float) -> dict:
+    """Figures across rounds. A case counts as within in every round only if it was scored in every round."""
+    by_case: dict[tuple, list] = {}
+    for rows in rounds:
+        for r in rows:
+            by_case.setdefault((r["archetype"], r["case"]), []).append(within(r, tolerance) if "drift" in r else None)
+    return {
+        "rounds": len(rounds),
+        "cases": len(by_case),
+        "within_in_every_round": sum(len(v) == len(rounds) and all(x is True for x in v) for v in by_case.values()),
+        "within_in_every_round_scored": sum(
+            any(x is not None for x in v) and all(x for x in v if x is not None) for v in by_case.values()),
+        "outside_in_any_round": sorted(f"{a} {c}" for (a, c), v in by_case.items() if any(x is False for x in v)),
+        "errored_in_any_round": sorted(f"{a} {c}" for (a, c), v in by_case.items() if any(x is None for x in v)),
+    }
+
+
+def run_live(paths: list[str], model: str, tolerance: float, backend: str, jobs: int, report: str | None,
+             rounds: int = 1, note: str = "") -> int:
+    all_rows: list[list[dict]] = []
+    summaries: list[dict] = []
+    for number in range(1, rounds + 1):
+        if rounds > 1:
+            print(f"\n----- Round {number} of {rounds} -----")
+        rows = score_round(paths, model, tolerance, backend, jobs)
+        s = summarize(rows, tolerance)
+        all_rows.append(rows)
+        summaries.append(s)
+        print(f"\n{s['within_tolerance']} of {s['scored']} scored cases within {tolerance} of the expected overall "
+              f"(mean absolute drift {s['mean_absolute_drift']:.2f}, mean drift {s['mean_drift']:+.2f}); "
+              f"{s['errors']} error(s).")
+    failed = any(s["errors"] or s["within_tolerance"] < s["scored"] for s in summaries)
+    if rounds == 1:
+        payload = {"model": model, "backend": backend, "tolerance": tolerance, **summaries[0], "results": all_rows[0]}
+        payload.pop("scored")
+    else:
+        across = summarize_rounds(all_rows, tolerance)
+        # The line to quote. It is printed from the same figures the report holds.
+        print(f"\nAcross {rounds} rounds: " + ", ".join(str(s["within_tolerance"]) for s in summaries)
+              + f" of {summaries[0]['cases']} within tolerance; mean drift "
+              + ", ".join(f"{s['mean_drift']:+.2f}" for s in summaries) + "; mean absolute drift "
+              + ", ".join(f"{s['mean_absolute_drift']:.2f}" for s in summaries)
+              + f". {across['within_in_every_round']} of {across['cases']} cases were scored and within tolerance in "
+              f"every round; {len(across['errored_in_any_round'])} errored in at least one.")
+        payload = {"model": model, "backend": backend, "tolerance": tolerance, "note": note, **across,
+                   "runs": [{**{k: v for k, v in s.items() if k not in ("cases", "scored")}, "results": rows}
+                            for s, rows in zip(summaries, all_rows)]}
     if report:
         with open(report, "w", encoding="utf-8") as fh:
-            json.dump({"model": model, "backend": backend, "tolerance": tolerance,
-                       "cases": len(rows), "within_tolerance": len(scored) - len(drifted), "errors": len(errors),
-                       "mean_absolute_drift": round(mean_abs, 3), "mean_drift": round(mean_signed, 3),
-                       "results": rows}, fh, indent=2, ensure_ascii=False)
+            json.dump(payload, fh, indent=2, ensure_ascii=False)
             fh.write("\n")
         print(f"Report written to {report}")
-    return 1 if drifted or errors else 0
+    return 1 if failed else 0
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description="Check or run the GUIDE edge cases.")
     parser.add_argument("--live", action="store_true", help="score each case with a live judge (needs ANTHROPIC_API_KEY)")
-    parser.add_argument("--archetype", help="two-digit archetype number, e.g. 02 (default: all)")
+    parser.add_argument("--archetype", help="two-digit archetype number, or several separated by commas, "
+                                            "e.g. 02 or 03,05,06 (default: all)")
     parser.add_argument("--model", default=DEFAULT_MODEL, help=f"model for --live (default {DEFAULT_MODEL})")
     parser.add_argument("--tolerance", type=float, default=0.7, help="allowed drift in the overall for --live (default 0.7)")
     parser.add_argument("--backend", choices=("api", "cli"), default="api",
                         help="how --live reaches a model: the Anthropic API (default) or the signed-in claude CLI")
     parser.add_argument("--jobs", type=int, default=4, help="cases scored at once with --backend cli (default 4)")
     parser.add_argument("--report", help="write the --live results to this JSON file")
+    parser.add_argument("--rounds", type=int, default=1, help="score every case this many times with --live (default 1)")
+    parser.add_argument("--note", default="", help="a note to store in a --rounds report (commit, what changed)")
     args = parser.parse_args()
 
+    wanted = {n.strip() for n in args.archetype.split(",")} if args.archetype else set()
     paths = sorted(
         os.path.join(ARCHETYPES_DIR, f) for f in os.listdir(ARCHETYPES_DIR)
-        if re.fullmatch(r"edge_cases_\d{2}\.json", f) and (not args.archetype or f == f"edge_cases_{args.archetype}.json")
+        if re.fullmatch(r"edge_cases_\d{2}\.json", f) and (not wanted or f[11:13] in wanted)
     )
     if not paths:
         print("No edge-case files matched.")
@@ -313,7 +409,8 @@ def main() -> int:
     if args.backend == "api" and not os.environ.get("ANTHROPIC_API_KEY"):
         print("\n--live needs ANTHROPIC_API_KEY in the environment, or use --backend cli.")
         return 1
-    return run_live(paths, args.model, args.tolerance, args.backend, args.jobs, args.report)
+    return run_live(paths, args.model, args.tolerance, args.backend, args.jobs, args.report,
+                    rounds=max(args.rounds, 1), note=args.note)
 
 
 if __name__ == "__main__":

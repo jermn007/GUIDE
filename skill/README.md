@@ -172,7 +172,7 @@ The script replaces everything from "Archetype 01" to "Severity Flagging" with a
 
 ## Versioning
 
-Skill and plugin versions track the GUIDE framework version (currently 3.6.1). When bumping GUIDE:
+Skill and plugin versions track the GUIDE framework version (currently 3.6.1). When bumping GUIDE: The full release procedure is in [docs/RELEASING.md](../docs/RELEASING.md), and `python check_versions.py` fails if any site is left behind.
 
 1. Update `GUIDE_VERSION` in `build_skill.py`.
 2. Update `version` in `guide-instructional-design/package.json`. Keep that file to the plain npm fields it has now: the Claude directory refuses a plugin whose `package.json` carries custom fields.

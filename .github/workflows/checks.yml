@@ -17,9 +17,11 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Every version site and count agrees with the files
+        run: python check_versions.py
       - name: Judges and handoffs agree on dimension keys
         run: python test_judge_schemas.py
-      - name: Edge cases are well-formed
+      - name: Edge cases are well-formed and send no verdict text
         run: python run_edge_cases.py
       - name: Pipeline math, cap rule, and verdict bands
         run: python smoke_test_pipeline.py
