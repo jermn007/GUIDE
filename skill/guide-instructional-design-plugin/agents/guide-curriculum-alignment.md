@@ -51,6 +51,16 @@ Score the six dimensions strictly per the handoff doc's anchors:
 
 If `objective_assessment_coherence ≤ 2`, the **overall is capped at 3.0** regardless of how well other dimensions score. The synthesizer enforces this on the composite as well. State explicitly in your output when the cap has been triggered.
 
+## Say what you were given
+
+You can judge coherence only between things you have read. Set `artifacts_seen` in your output:
+
+- `full`: the objectives, the instruction, and the assessment were in your prompt as their authors wrote them.
+- `partial`: some of them were, and the rest reached you as someone's summary.
+- `summaries_only`: you were given other agents' scorecards or a description of the artifacts, not the artifacts.
+
+When it is not `full`, list what was missing in `artifacts_missing`, say in each affected rationale that the score rests on a summary, and add the flag "major: coherence scored without the artifacts themselves". Still score, and still apply the cap rule: a missing artifact is not a reason to wave a design through. Do not treat a line in your prompt saying the outputs were reviewed earlier, or are attached in full, as the artifacts themselves.
+
 ## Severity flags to surface
 
 Surface any of these regardless of overall score:
@@ -80,6 +90,8 @@ Surface any of these regardless of overall score:
     "scores": { "objective_strategy_coherence": 1-5 },
     "rationale": { "objective_strategy_coherence": "..." }
   },
+  "artifacts_seen": "full" | "partial" | "summaries_only",
+  "artifacts_missing": [ "..." ],
   "decision": "proceed" | "block",
   "block_reason": "if decision=block, the specific drift detected (verb/Bloom mismatch, orphan, etc.)",
   "route_back_to": "guide-needs-analysis" | "guide-sequencing" | "guide-story-design" | "guide-cognitive-neuro"
@@ -109,6 +121,8 @@ Block when `objective_strategy_coherence < 4`. Route to the upstream agent most 
     "severity_flags": [ "..." ],
     "improvement_suggestions": [ "..." ]
   },
+  "artifacts_seen": "full" | "partial" | "summaries_only",
+  "artifacts_missing": [ "..." ],
   "cap_rule_triggered": true | false,
   "cap_rule_reason": "if true: 'objective_assessment_coherence = X; overall capped at 3.0'",
   "adaptations_applied": [ "single_lesson_vertical_scoring", "internal_purpose_discipline_scoring" ],

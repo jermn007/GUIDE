@@ -65,7 +65,8 @@ You will score across 6 dimensions, each on a 1-5 scale. Give each dimension the
 4. **Attribution & Comparison** (1-5)
    - Baseline and some form of comparison (comparison group, staggered rollout, trend line)
    - Success cases show that it worked for some people and why; they are not a comparison and do not support an average effect
-   - No impact or return-on-investment figure without a step that isolates the training's effect
+   - No result or return-on-investment figure attributed to the training without a step that isolates its effect
+   - A claim that training contributed is acceptable when it rests on evidence at each link and is worded as contribution, not cause
    - Other explanations for the result listed and addressed
    - Claims proportionate to the design; limits stated
    Score: 1=Causal claims from after-only data; 3=Measured baseline with before/after only, other explanations mentioned, claims mostly proportionate; 5=Designed comparison, alternatives examined, confidence stated
