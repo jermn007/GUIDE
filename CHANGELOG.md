@@ -6,6 +6,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Added
+- [v3.6.0 self-evaluation](self-evaluations/GUIDE_Self_Evaluation_v3.6.0.md): 4.4 on the six applicable archetypes and 4.4 with archetype 10 (4.42 and 4.36), with no dimension moved from v3.5.0. One pass, made after the release. It found two defects in the released files: the plugin synthesizer still takes overalls as stated while the Python pipeline computes them, and the printable rubric's back-matter References list omits archetype 11's main sources. Archetype 11 is N/A for GUIDE itself, with the finding that GUIDE has no measurement plan.
+
 ## [3.6.0] - 2026-11-29
 
 ### Added

@@ -216,7 +216,7 @@ python smoke_test_pipeline.py
 <details>
 <summary><strong>Self-evaluation history</strong></summary>
 
-GUIDE is scored against its own rubrics at most releases. Six archetypes apply to GUIDE itself (01, 02, 03, 04, 05, 09). Archetypes 06, 07, and 08 score artifact types GUIDE is not, so they are marked N/A. Archetype 10 applies from v3.1.0.
+GUIDE is scored against its own rubrics at most releases. Six archetypes apply to GUIDE itself (01, 02, 03, 04, 05, 09). Archetypes 06, 07, 08, and 11 score artifact types GUIDE is not, so they are marked N/A. Archetype 10 applies from v3.1.0.
 
 | Version | Composite, 6 archetypes | With archetype 10 | Report |
 |---|---|---|---|
@@ -227,6 +227,7 @@ GUIDE is scored against its own rubrics at most releases. Six archetypes apply t
 | v3.3.0 | 4.3 / 5 | 4.3 / 5 | [v3.3.0](self-evaluations/GUIDE_Self_Evaluation_v3.3.0.md) |
 | v3.4.0 | 4.4 / 5 | 4.3 / 5 | [v3.4.0](self-evaluations/GUIDE_Self_Evaluation_v3.4.0.md) |
 | v3.5.0 | 4.4 / 5 | 4.4 / 5 | [v3.5.0](self-evaluations/GUIDE_Self_Evaluation_v3.5.0.md) |
+| v3.6.0 | 4.4 / 5 | 4.4 / 5 | [v3.6.0](self-evaluations/GUIDE_Self_Evaluation_v3.6.0.md) |
 
 Highlights:
 
@@ -234,6 +235,7 @@ Highlights:
 - **v3.3.0** added the discipline crosswalk and raised that score from 2 to 4. It stops at 4 because a self-published crosswalk is not accreditation.
 - **v3.4.0** brought the printable rubric back to parity and added the first diagram, which raised Multimedia Principle Compliance from 3 to 4.
 - **v3.5.0** scored the living framework and the printable rubric together, re-reading every dimension against its anchor, and came out at 4.4 on the six archetypes (4.42) and 4.4 with archetype 10 (4.36, just over the rounding line), the same headline as v3.4.0. The earlier figure reads about 4.2 under the same strict scoring, so this release is a gain: practice exercises, a spaced review schedule, three new diagrams, a screen-reader pass, a reason-to-care scenario for each archetype, and live runs of the edge cases on two models and of the full pipeline earned back eight points. Some of that evidence is thin (one screen reader, one run per case per model), and the report says where.
+- **v3.6.0** came out at the same 4.42 and 4.36, with no dimension moved. The release added an eleventh archetype and made the validation more honest: the edge cases no longer tell the judge the verdict, and the scores that rest on them held on a harder test. Archetype 11 is N/A for GUIDE itself, and applying it returns a finding: GUIDE has no measurement plan, so the score describes a design, not evidence that it works. This was a single pass made after the release; it found two defects in the released files, and the report lists them.
 
 v3.2.2 was packaging only, and v3.4.1 fixed only the Python output format for three archetypes, so neither was re-scored.
 
