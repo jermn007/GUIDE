@@ -65,3 +65,20 @@ Re-scored the same day at commit 67f6903, archetype 10 only, 6 cases, three roun
 - `borderline_01_strong_unit_no_vertical`: 4.20; 4.17, 4.00, 4.17. Discipline Alignment read 4 against an expected 2 in every round.
 - `bad_03_assessment_without_instruction`: 2.30; 1.83, 2.00, 1.83. Discipline Alignment read 2, 1 and 2 against an expected 3. In rounds one and three the judge stated an overall of 3.00 and 2.20 where its own dimension scores average 1.83; the runner computes the overall from the dimension scores, so the figures here are the computed ones. A stated 3.00 is the cap misread as a floor, which the v1.0.3 wording was meant to stop; the re-score after the cap fix and the run in the section above showed no stated 3.00.
 - `borderline_02_strong_vertical_weak_unit`: 3.80; 3.67 in every round.
+
+## Archetype 10 after the rewrite of bad_03 and borderline_01
+
+Added on 2026-11-29. The three archetype 10 artifacts not yet read for verdict wording were read line by line. Two carried a reader's notes. `bad_03_assessment_without_instruction`: "heavy SPSS practice", "Brief lecture ... no practice", and the line "No coding practice, no transcript analysis exercise, no inter-rater reliability work". `borderline_01_strong_unit_no_vertical`: "(different domain - HR data instead of sales)" on the assessment task, and the closing line "No prerequisites stated. Not mapped to any role-based curriculum or competency framework". Both were rewritten as the author's text, with the removed text in `reviewer_notes`: the `bad_03` schedule now says the week 12 lecture is the only class time given to qualitative methods, and `borderline_01` has a catalogue entry giving its listing, prerequisites (none) and framework (none). `good_01_full_alignment` was read and left as it is: its "Builds on" lines, objective trace and competency map are the author's document; the labels "(Remember)", "(Apply)" and "(Analyze)" on its assessment lines are a judgement call and stay. No expected score, rubric row or judge prompt changed.
+
+The verdict-text check gained three patterns for this wording. It failed on these two cases before the rewrite, catches all ten lines removed from `bad_01` and `bad_02`, and passes on all 76 cases.
+
+Re-scored the same day at commit e5d7cad, archetype 10 only, 6 cases, three rounds on Claude Sonnet 5.5, judge v1.0.3 ([results](edge_case_run_2026-11-29_archetype_10_bad_03_borderline_01_rewrite_sonnet_5_5.json)). Within tolerance: 6, 6 and 6 of 6, no errors; mean drift -0.09, -0.12, -0.17; mean absolute drift 0.23, 0.21, 0.21. Expected, then scored per round:
+
+- `good_01_full_alignment`: 5.00; 4.50, 4.67, 4.50.
+- `bad_01_bloom_drift`: 2.20; 2.17, 2.17, 2.00.
+- `bad_02_orphan_objectives_and_instruction`: 2.20; 2.50, 2.50, 2.33.
+- `borderline_01_strong_unit_no_vertical`: 4.20; 4.33, 4.17, 4.17 (4.17, 4.00, 4.17 before the rewrite). Discipline Alignment read 4 against an expected 2 in every round, as before. Vertical Alignment read 5, 4 and 4 against an expected 3. Objective-Strategy, Strategy-Assessment and Coverage Completeness read 4 against an expected 5 in every round.
+- `bad_03_assessment_without_instruction`: 2.30; 2.17, 2.00, 2.00 (1.83, 2.00, 1.83 before the rewrite). The case did not score lower with the list of what the course lacks removed. Discipline Alignment read 1 against an expected 3 in every round, and Vertical Alignment 3 against an expected 2. The judge's stated overall matched the computed one in all three rounds.
+- `borderline_02_strong_vertical_weak_unit`: 3.80; 3.50, 3.50, 3.67.
+
+Archetype 10 has been 6 of 6 within tolerance in each of its last nine rounds (three runs on 2026-11-29). Tolerance is measured on the overall. The dimension differences above that repeat in every round are not decided here.
