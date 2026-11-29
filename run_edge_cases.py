@@ -83,6 +83,12 @@ VERDICT_PATTERNS = [
     (r"^\W*no (worked examples?|scaffolding|feedback|guided practice|activities|follow-up|connection|room for|"
      r"low-stakes|lecture or instruction|reading guide|in-class feedback|peer review)\b",
      "a line that lists what the artifact lacks"),
+    (r"(^\W*|[;,(]\s*)no [\w'/ -]{0,40}?(practice|exercises?|activity|activities|analysis|work)\s*($|[;,.)])",
+     "a note of what the artifact lacks"),
+    (r"\bno [\w -]{1,30} (stated|tied|demonstrated)\b|\bnot (tied|mapped|linked|connected) to any\b|\bnot in any stated\b",
+     "a reader's note that something is missing or unconnected"),
+    (r"\b(at best|level only|only O\d|covers O\d|serves O\d)\b",
+     "a reviewer's aside on what an item covers"),
     (r"\b(very thorough|poorly designed|(is|are) weak because|transfer is weak|appears? (disengaged|stuck|confused)|"
      r"leave confused|would be stronger if)\b",
      "evaluator-voice wording"),

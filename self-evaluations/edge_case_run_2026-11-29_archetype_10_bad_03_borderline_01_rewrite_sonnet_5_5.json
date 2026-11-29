@@ -1,0 +1,752 @@
+{
+  "model": "claude-sonnet-5-5",
+  "backend": "cli",
+  "tolerance": 0.7,
+  "note": "Commit e5d7cad. Archetype 10 only, after bad_03_assessment_without_instruction and borderline_01_strong_unit_no_vertical were rewritten as the author's text. Judge v1.0.3, expected scores unchanged.",
+  "rounds": 3,
+  "cases": 6,
+  "within_in_every_round": 6,
+  "within_in_every_round_scored": 6,
+  "outside_in_any_round": [],
+  "errored_in_any_round": [],
+  "runs": [
+    {
+      "within_tolerance": 6,
+      "errors": 0,
+      "mean_absolute_drift": 0.232,
+      "mean_drift": -0.088,
+      "results": [
+        {
+          "archetype": "curriculum_alignment",
+          "case": "good_01_full_alignment",
+          "expected_overall": 5.0,
+          "expected_scores": {
+            "objective_strategy_coherence": 5,
+            "strategy_assessment_coherence": 5,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 5,
+            "vertical_alignment": 5,
+            "discipline_alignment": 5
+          },
+          "judge_overall": 4.5,
+          "judge_scores": {
+            "objective_strategy_coherence": 4,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 5,
+            "vertical_alignment": 5,
+            "discipline_alignment": 4
+          },
+          "severity_flags": [
+            "Minor: M3.1 and its rubric require SBAR format, but the listed instruction never explicitly teaches or models SBAR, so students are tested on a structure that is not clearly taught.",
+            "Minor: The competency map links to AACN Domains only. CCNE reviewers typically expect sub-competency-level mapping, so the map may be too coarse as accreditation evidence."
+          ],
+          "rationale": {
+            "objective_strategy_coherence": "Instruction practices the verb in each objective. M1.1 (Identify, Remember) uses a definitional video and 12 flashcards, two per component. M2.1 (Demonstrate, Apply) uses a worked example with the open-ended questions called out, then two timed 8-minute role-plays with peer feedback on wording and pacing. M3.1 (Analyze) uses worked notes annotated for which findings were prioritized and why, and guided practice that requires a one-line reason for each finding placed under Assessment. Bloom levels match across all three modules, and no instruction is extraneous. The one gap is that M3.1 requires SBAR format, but the listed instruction teaches the charting standard and never explicitly teaches or models SBAR. The worked notes are presumably in SBAR, but the artifact does not say so.",
+            "strategy_assessment_coherence": "The assessments mirror the practice closely. In M2 the peer marks the same checklist the assessment uses, the practice is timed to the same 8-minute limit, and the recorded interview is the same task format. In M3 the peer review uses the assessment rubric, and the fresh transcript requires transfer at the same Analyze demand. M1 is tested at the Remember level that was taught. The single surprise is SBAR structure, which is scored in the M3 rubric but not explicitly taught. Handoff usability is scored, but it is only indirectly practiced through peer review.",
+            "objective_assessment_coherence": "Verb, Bloom level, and criterion line up in every module. M1.1 'identify' is tested by matching the six components to definitions. M2.1 'demonstrate' is tested by a recorded interview, and its rubric carries the objective's own criteria (all six components, open-ended questions, 8 minutes). M3.1 'analyze, prioritize, SBAR, charting standard, usable for handoff' maps one-to-one onto rubric rows: prioritization with reasons, SBAR structure, charting-standard conformance, and handoff usability. The rubric also adds completeness against the OPQRST findings, which is consistent with the objective's 'document findings'. Cognitive demand is consistent and nothing is under-tested.",
+            "coverage_completeness": "Every objective is taught and assessed, and no instruction is orphaned. The course-level objective trace is explicit: 'conduct' maps to M1.1 and M2.1, and 'document to nursing standards' maps to M3.1. A blueprint is effectively present in the objective, instruction, assessment, and competency-map lines for each module. The only residual gap is the SBAR sub-element noted above, which is a small instructional omission and not a missing objective or assessment.",
+            "vertical_alignment": "The progression is clear and builds: recall the components (M1), apply them in a timed interview (M2), then analyze the findings and document them for handoff (M3). Bloom levels rise from 1 to 3 to 4. Prerequisites are stated and respected. M2 requires the M1 components, and M3 reuses the OPQRST findings as its content and completeness criterion. Later modules extend earlier ones and do not repeat them. This is a multi-module artifact, so no single-lesson adaptation was needed. One minor quirk: M3's prerequisite says a note cannot be written about an interview that was not conducted, but the assessment uses a provided transcript.",
+            "discipline_alignment": "CCNE and the AACN Essentials (2021) are named. Each module objective maps to a specific domain: M1 to Domain 1, M2 to Domain 2, and M3 to Domains 8 and 2. A consolidated competency map is provided for site visits, so traceability upward is explicit. The mappings stop at the domain level and do not name the specific competencies or sub-competencies. A reviewer might also ask whether the SBAR handoff element belongs under interprofessional communication (Domain 6) or quality and safety (Domain 5). That is why this scores 4 and not 5."
+          },
+          "judge_stated_overall": 4.5,
+          "stated_overall_disagrees": false,
+          "drift": -0.5,
+          "whole_number_overall": false
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "bad_01_bloom_drift",
+          "expected_overall": 2.2,
+          "expected_scores": {
+            "objective_strategy_coherence": 2,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 1,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 2
+          },
+          "judge_overall": 2.17,
+          "judge_scores": {
+            "objective_strategy_coherence": 2,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 2,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 1
+          },
+          "severity_flags": [
+            "Critical cognitive-level mismatch: the objective is Analyze/Evaluate (DoK 3), but all instruction is Remember and 25 of 30 exam items are recall. The objective is effectively untaught and unmeasured.",
+            "Orphan objective: no activity has students analyze a decision, apply the frameworks, or produce a recommendation, and no assessment evaluates a justified recommendation.",
+            "The exam is the sole graded work and cannot capture the 'recommend the most defensible action' criterion. It has no rubric and no multi-framework analysis task.",
+            "Instruction is entirely passive (two lectures and a reading), with no practice or feedback on the target behavior. Week 2 duplicates Week 1.",
+            "No discipline or competency linkage is stated."
+          ],
+          "rationale": {
+            "objective_strategy_coherence": "The objective sits at Analyze/Evaluate (Bloom C4–C5, DoK 3): apply three frameworks to a decision and recommend the most defensible action. All instruction is at Remember. Week 1 is a lecture on definitions, thinkers and vocabulary. Week 2 is a reading of the same definitions, thinkers and vocabulary. Week 3 is a lecture in which the lecturer gives one sentence per news article and names the framework it mentions. Students are never asked to analyze a decision, compare frameworks, weigh conflicts between them, or justify a recommendation, and they only listen and read. The topic matches the objective, but the cognitive level and the verb do not. Week 3's article naming also does not match the objective, because it identifies frameworks and does not apply them to a decision.",
+            "strategy_assessment_coherence": "This pair largely agrees. 25 of 30 items (recall of definitions and philosopher matching) mirror what was taught: definitions, thinkers and vocabulary. The 5 'BEST supports this' items ask students to identify which framework fits a case. That is loosely previewed by Week 3, where the lecturer names the framework in each article. Students never practice doing this themselves, so those items are a small surprise in cognitive demand. The pair is scored on its own. Both sides miss the objective, and that miss is scored under dimensions 1 and 3.",
+            "objective_assessment_coherence": "The objective requires analysis through three frameworks and a justified recommendation. 25 of 30 items are pure recall. The remaining 5 are single-framework selection items. They ask for no analysis through all three frameworks, no weighing of conflicts, no recommendation and no justification. Multiple choice cannot capture the 'recommend the most defensible action' criterion. The exam is the only graded work, so the objective is never measured. Verb, Bloom level and DoK all mismatch, and there is no rubric or criterion for defensibility.",
+            "coverage_completeness": "The objective's core behaviors (analyze through three lenses, recommend) are not taught and not assessed in any meaningful way. A blueprint is easy to derive: one objective, with instruction and assessment both at Remember. Deriving it shows the gap clearly. Instruction is on-topic, but Week 2 duplicates Week 1, and Week 3's article lecture ties only to naming frameworks, not to the objective's verb. The 5 application items touch the objective but do not cover it.",
+            "vertical_alignment": "Within the module there is no build. Week 2 repeats Week 1 content instead of extending it. Week 3 shifts to naming frameworks in news items without any guided application. There is no progression from define to apply to compare to recommend. No prerequisites are stated, and nothing positions this module relative to earlier or later coursework. The scaffolding that analysis needs (worked cases, multi-lens practice, judgment of conflicts) is absent. This is a single-module artifact, so the score is for within-module sequencing.",
+            "discipline_alignment": "No professional competency framework, accreditation standard (for example AACSB ethics learning goals) or discipline-level outcome is named, and the objective is not mapped upward. The module is a business ethics unit, so some linkage would be expected. The internal-purpose adaptation does not help, because the stated purpose, defensible ethical decision-making, is not served by what is taught or tested."
+          },
+          "judge_stated_overall": 2.17,
+          "stated_overall_disagrees": false,
+          "drift": -0.03,
+          "whole_number_overall": false
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "bad_02_orphan_objectives_and_instruction",
+          "expected_overall": 2.2,
+          "expected_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 2,
+            "objective_assessment_coherence": 2,
+            "coverage_completeness": 1,
+            "vertical_alignment": 3,
+            "discipline_alignment": 2
+          },
+          "judge_overall": 2.5,
+          "judge_scores": {
+            "objective_strategy_coherence": 2,
+            "strategy_assessment_coherence": 3,
+            "objective_assessment_coherence": 2,
+            "coverage_completeness": 2,
+            "vertical_alignment": 3,
+            "discipline_alignment": 3
+          },
+          "severity_flags": [
+            "Objectives O2 and O3 are never assessed. The only assessment is a 5-item RACI quiz, so two of the three stated outcomes have no evidence of attainment.",
+            "O2 ('conduct') and O3 ('identify and escalate') are taught only by slides and a demonstration. No participant practices either behavior, so the instruction sits at a lower Bloom level than the objectives.",
+            "About 105 minutes of the 240-minute agenda (the VP talk, the failed-project video, and the difficult-stakeholders tips) tie to no stated objective. Meanwhile the objectives that need practice get none.",
+            "Even the O1 quiz is likely a verb mismatch. Multiple-choice items test recognition, while the objective and the group exercise require applying a RACI to a scenario."
+          ],
+          "rationale": {
+            "objective_strategy_coherence": "Only O1 is matched. 'Apply the RACI matrix' is taught with a worked example and a group exercise where participants fill out a RACI for a sample project. O2 says 'conduct a kickoff meeting', but the session is slides explaining the 6-item agenda. That teaches Remember/Understand, and no one ever runs a kickoff. O3 says 'identify and escalate risks', but the session is an instructor demonstration of the tool. No one identifies a risk or practices escalation. The RACI exercise is the workshop's only participant practice, so two of three objective verbs are never practiced, and the Bloom level taught is below the level stated. About 105 minutes of instruction trace to no objective: the VP's leadership philosophy talk, the 'inspirational' failed-project video (45 min) and the difficult-stakeholders tips (45 min). Together these are close to half the agenda.",
+            "strategy_assessment_coherence": 3,
+            "objective_assessment_coherence": "The assessment reaches only O1. Five multiple-choice items on the RACI matrix will most likely measure recognition or recall, not the stated 'apply' behavior, so even O1 has a probable Bloom and DoK gap. O2 ('conduct') and O3 ('identify and escalate') have no corresponding task, so verb-to-task match fails for both. The criteria in the objectives (a standard agenda, the organization's risk register) appear nowhere in the quiz. An MC quiz also cannot capture the performance behaviors in O2 and O3.",
+            "coverage_completeness": "Two of three objectives (O2, O3) are orphaned from assessment. They are also only weakly covered in instruction, which is presentation-only with no practice. Roughly 105 minutes of instruction (the VP talk, the video, the stakeholder tips) are orphans tied to no objective. Only O1 has a complete objective-to-instruction-to-assessment chain, which covers 1 of 3 objectives. The blueprint that can be derived shows that two-thirds of the stated outcomes are untested, and that a large share of the time goes to unstated outcomes.",
+            "vertical_alignment": "This is a single-session artifact, so I scored within-session sequencing instead. The core topics follow a plausible project lifecycle (roles, then kickoff, then risk), which is some logic. The order is broken by interleaved standalone segments: the VP talk at the start, the video, and the stakeholder tips. Nothing builds across segments. For example, the RACI created in the exercise is not reused in the kickoff or the risk work. There is no integrated whole-task practice, prerequisites for new leads are not identified, and later sections do not extend earlier ones.",
+            "discipline_alignment": "This is an internal organizational workshop, so I scored it on coherence with its stated purpose, as the rubric allows. No external framework such as PMBOK or PMI-PMP competencies is cited, so I did not score against one. The three objectives are reasonable, organization-specific starter competencies for new leads (RACI, the standard kickoff agenda, the organization's risk register). The title promises 'Effective Project Management', but the objectives cover a narrow slice. About half the agenda (leadership philosophy, inspiration, stakeholder tips) maps to no stated competency. The objectives map up to the purpose adequately, but the agenda does not."
+          },
+          "judge_stated_overall": 2.5,
+          "stated_overall_disagrees": false,
+          "drift": 0.3,
+          "whole_number_overall": false
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "borderline_01_strong_unit_no_vertical",
+          "expected_overall": 4.2,
+          "expected_scores": {
+            "objective_strategy_coherence": 5,
+            "strategy_assessment_coherence": 5,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 5,
+            "vertical_alignment": 3,
+            "discipline_alignment": 2
+          },
+          "judge_overall": 4.33,
+          "judge_scores": {
+            "objective_strategy_coherence": 4,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 4,
+            "vertical_alignment": 5,
+            "discipline_alignment": 4
+          },
+          "severity_flags": [
+            "The 10-minute time criterion appears in the objective and the pass criterion but is not practiced. The independent practice is not described as timed to that standard, so learners meet the time limit for the first time at assessment.",
+            "About 60 of the 90 minutes are not described in the instruction. Content may be untraced to the objective, or the instructional design may be underspecified."
+          ],
+          "rationale": {
+            "objective_strategy_coherence": "The objective verb is 'create' a pivot table. The instruction has the learner do this in guided practice and again in independent practice on a new dataset. Instruction and objective sit at the same cognitive level (apply/create, procedural). All three components (video, guided practice, independent practice) trace to the objective, so there is no extraneous content. Two elements of the objective are not clearly practiced. The 10-minute time criterion is never practiced, because the 15-minute independent practice is not described as timed to a 10-minute standard. 'Formatted with totals' and 'two categorical fields' are also not explicitly named in the instruction, although the 'specification' in the independent practice may include them.",
+            "strategy_assessment_coherence": "The assessment closely mirrors the independent practice. Both give the learner a new dataset and ask for a pivot table built to a specification, so format and cognitive demand match. Nothing in the assessment goes beyond what was practiced. There are two small surprises. The 10-minute time limit is new to the learner. Hints and step checks are available in practice, but the assessment does not say whether they are removed, and removing them would be a further change.",
+            "objective_assessment_coherence": "The match is nearly exact. The objective gives a flat Excel dataset, one numeric field summarized by two categorical fields, totals, and 10 minutes. The assessment gives an unseen HR dataset, salary by department and job level, totals present, and under 10 minutes. The verb 'create' matches a performance task. Bloom level and depth of knowledge match. The criteria in the pass rule (structure, totals, time) are the criteria the objective states. 'Correctly structured' could be defined more precisely, but it does not break the alignment.",
+            "coverage_completeness": "There is a single objective, and it is both taught and assessed, so there are no orphan objectives and no orphan instruction. A blueprint is trivially derivable. The listed activities total about 30 minutes (5 + 10 + 15) against a 90-minute module. The remaining 60 minutes are unaccounted for and may be untraced content, or the instruction description may be incomplete. This is the main coverage gap.",
+            "vertical_alignment": "Scored as a single-lesson artifact on within-lesson sequencing, which is an adaptation of the rubric. The sequence runs worked example, then guided practice, then independent practice, then transfer assessment on a new dataset. This is a coherent fading-scaffold progression, and each step extends the one before. 'No prerequisites' is plausible for a beginner module. The module does not state basic Excel navigation assumptions, but this is a minor point.",
+            "discipline_alignment": "The module is a standalone optional resource, with no role curriculum or competency framework by design, so I scored internal coherence with its stated purpose and did not penalize the missing framework. The purpose is clear (an optional beginner Excel skill), and the single objective is a concrete, authentic, job-relevant task that matches that purpose. The module does not say which workplace tasks or roles the skill supports. That is why the score is 4 and not 5."
+          },
+          "judge_stated_overall": 4.33,
+          "stated_overall_disagrees": false,
+          "drift": 0.13,
+          "whole_number_overall": false
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "bad_03_assessment_without_instruction",
+          "expected_overall": 2.3,
+          "expected_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 1,
+            "objective_assessment_coherence": 3,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 3
+          },
+          "judge_overall": 2.17,
+          "judge_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 1,
+            "objective_assessment_coherence": 3,
+            "coverage_completeness": 2,
+            "vertical_alignment": 3,
+            "discipline_alignment": 1
+          },
+          "severity_flags": [
+            "Critical instruction-assessment mismatch: the 40%-of-grade final assesses qualitative interviewing, transcription and thematic analysis, but qualitative methods got a single 90-minute definitional lecture (about 1/12 of the course) with no practice.",
+            "About 11 of 12 weeks of quantitative instruction and SPSS practice are never assessed, so students are tested on a skill set they did not practice.",
+            "The stated objective's 'design' and 'appropriate to a stated research question' components are neither practiced in instruction nor evaluated by the rubric. Method is prescribed, so choosing a method is never required.",
+            "No external discipline or competency framework is referenced.",
+            "The final's rubric lacks a criterion for methodological design or question-method fit, which is the core of the stated objective."
+          ],
+          "rationale": {
+            "objective_strategy_coherence": "The objective asks students to design and execute a study appropriate to a research question (Create/Apply level). Weeks 1-11 teach content related to that: quantitative designs, analysis, sampling and reporting. But two mismatches keep this at 3. First, instruction stays at Understand/Apply level, with SPSS practice on analysis and no activity where students design or execute a whole study. Second, 'appropriate to a stated research question' implies choosing among methods, yet only quantitative methods are taught in depth and qualitative methods get one 90-minute definitional lecture, so students never practice matching method to question. Little content is outright extraneous. Everything in weeks 1-11 loosely traces to the objective, though the objective's central verbs are never practiced.",
+            "strategy_assessment_coherence": "This pair has the largest mismatch. 11 of 12 weeks are quantitative, with SPSS practice, and the final assessment is wholly qualitative: interviewing, transcribing, thematic coding, theme development and a findings write-up. Qualitative methods got one 90-minute lecture with definitions and a single example. Interviewing, transcription, coding and theme development were never practiced, and the Braun & Clarke procedure is not even named in instruction. The format and cognitive demand also differ, since the instruction involved no fieldwork or inductive analysis. Almost nothing tested was taught. Students would be surprised by essentially the entire assessment.",
+            "objective_assessment_coherence": "The assessment does require students to execute a study (collect data, analyze, report), and 'coding rigor' partly reflects 'sound methodology'. That gives a partial verb match on 'execute'. Two mismatches keep this at 3. 'Design' is not assessed, because the method, sample size and analytic approach are all prescribed, so students apply a procedure and do not create a design. 'Appropriate to a stated research question' is not assessed either: no research question is given or evaluated, and no rubric criterion covers question-method fit or design justification. The rubric is also 30% report writing and 20% literature use, which the objective does not mention. The assessment is mostly Apply-level execution of a set protocol, while the objective is at Create level.",
+            "coverage_completeness": "There are orphans in both directions. The quantitative content in weeks 1-11 (designs, t-tests/ANOVA/regression, surveys, Likert scales, APA tables) is about 92% of class time, and none of it is assessed. The assessed content, qualitative interviewing and thematic analysis, is essentially untaught. The objective is nominally in instruction and in assessment, but different halves of it are covered in each. The blueprint is easy to derive, and it shows the instruction and assessment topic lists barely overlap.",
+            "vertical_alignment": "Weeks 1-11 show some build: designs, then analysis, then surveys and reporting. Sampling and survey design (weeks 7-9) come after statistical analysis (weeks 4-6), which is a questionable order. Week 12 stands alone with no prerequisites, no scaffolding and no progression toward the qualitative final. There is no whole-task progression toward designing and executing a study, and no spiral or elaboration logic that links the weeks to the final assessment.",
+            "discipline_alignment": "No external competency framework, accrediting standard or professional knowledge base is named, such as AERA standards, a program learning outcome set, or a methods competency list. Unit objectives have no stated upward mapping. The course is an introductory graduate research methods course in education, so it should have a discipline anchor."
+          },
+          "judge_stated_overall": 2.17,
+          "stated_overall_disagrees": false,
+          "drift": -0.13,
+          "whole_number_overall": false
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "borderline_02_strong_vertical_weak_unit",
+          "expected_overall": 3.8,
+          "expected_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 3,
+            "objective_assessment_coherence": 3,
+            "coverage_completeness": 4,
+            "vertical_alignment": 5,
+            "discipline_alignment": 5
+          },
+          "judge_overall": 3.5,
+          "judge_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 2,
+            "objective_assessment_coherence": 3,
+            "coverage_completeness": 3,
+            "vertical_alignment": 5,
+            "discipline_alignment": 5
+          },
+          "severity_flags": [
+            "Week 5: the objective is 'apply hooks in a real application', but the assessment is a multiple-choice syntax quiz (recall) and instruction is about 80% lecture and reading. Both the instruction and the assessment fall below the stated Apply level.",
+            "Week 11: students are tested on analyzing an unseen schema but never practice analyzing a schema before the assessment. They have only watched worked examples.",
+            "No blueprint or table of specifications is provided to verify objective-by-objective coverage across the full 12 weeks."
+          ],
+          "rationale": {
+            "objective_strategy_coherence": "Only one of the three sampled modules shows a clear mismatch, so this lands at 3 rather than lower. Week 8 matches: the objective is 'Build a REST endpoint', and students build endpoints in pairs with instructor review after a demonstration. Week 5 does not match. The objective is 'Apply React hooks to manage component state in a real application' (Apply level), but about 80% of instruction is lecture and reading, with one small in-class exercise. That mostly teaches at the Remember/Understand level and gives little application practice. Week 11 has a mismatch in the same direction. The objective is 'Analyze schemas and identify normalization violations' (Analyze level). Instruction is lecture with worked examples, and students never analyze a schema themselves before the assessment. The verb is demonstrated by the instructor but not practiced by learners. Two of three modules therefore teach a lower or different cognitive level than the objective states. No extraneous content is evident in the samples.",
+            "strategy_assessment_coherence": "Scored on this pair alone. Week 5 instruction is mostly lecture and reading on hooks, and the quiz tests hook syntax, so format and content roughly agree. Both sit at a recall level, but one small in-class exercise is also practice that the quiz does not test. Week 8 mirrors well: students build endpoints in pairs, then build an endpoint to a written spec. The pair-to-individual shift is minor. Week 11 has a major surprise. Students are never given a schema to analyze during instruction, then must analyze an unseen schema in the assessment. The assessment demands the cognitive work (analysis) that was only observed in worked examples, not practiced. That is a clear gap between practice and test, and it affects one module in a way that matters. Week 8 is strong and Week 5 is agreeable but low-level, so the pair scores 2 to 3. I scored 2 because the Week 11 mismatch is a skill tested but not practiced, which this dimension singles out.",
+            "objective_assessment_coherence": "Week 8 matches fully: the verb, Bloom level (Apply/Create), and criterion (a written specification) are all the same in objective and assessment. Week 11 also matches: the objective asks learners to analyze schemas and identify violations, and the assessment gives an unseen schema and asks for the violations, at the same Analyze level. Week 5 is a clear mismatch. The objective requires applying hooks to manage state in a real application (performance, Apply, DoK 3), but a multiple-choice quiz on syntax tests recall (Remember, DoK 1). One verb-to-task mismatch in three modules means the dimension is a partial match. It does not reach the two-or-more-mismatches description of a 3, but it is well below a 5. I give 3, because this is a single serious mismatch and the other two modules are well aligned.",
+            "coverage_completeness": "Coverage is derivable at the programme level. The five phases map cleanly to outcomes, and every outcome is mapped to the competency framework. The capstone gives a clear integrative assessment across all phases. However, only three modules are shown, so complete objective-by-objective coverage cannot be verified. No blueprint or table of specifications is present. Week 5 has an assessed objective that is not really tested at its stated level, which leaves the 'apply' portion effectively unassessed. No orphan instruction is visible. Notable gaps remain, including no explicit blueprint and an effectively unassessed objective, so 3.",
+            "vertical_alignment": "Strong. The phases run from HTML/CSS/JS fundamentals to React, then Node/Express, then databases and integration, then a capstone. Each phase lists the previous one as its prerequisite, and the capstone requires a React frontend, a Node/Express API and a database, so it draws on every earlier phase. This is a coherent whole-task progression with prerequisites respected. The sample modules also sit in a sensible order within it: hooks in the React phase, REST design in the backend phase, normalization in the database phase. Later content extends rather than repeats earlier content. 5.",
+            "discipline_alignment": "Every programme outcome is mapped to an item in the published 'Junior Developer Readiness' framework, which is aligned with hiring partner job descriptions. This is explicit, traceable linkage to an external competency framework tied to employer expectations. The mapping is stated at programme-outcome level, and module objectives are not shown mapped individually, but the sample objectives map plainly to junior developer tasks. Scored 5, with that limitation noted."
+          },
+          "judge_stated_overall": 3.5,
+          "stated_overall_disagrees": false,
+          "drift": -0.3,
+          "whole_number_overall": false
+        }
+      ]
+    },
+    {
+      "within_tolerance": 6,
+      "errors": 0,
+      "mean_absolute_drift": 0.215,
+      "mean_drift": -0.115,
+      "results": [
+        {
+          "archetype": "curriculum_alignment",
+          "case": "good_01_full_alignment",
+          "expected_overall": 5.0,
+          "expected_scores": {
+            "objective_strategy_coherence": 5,
+            "strategy_assessment_coherence": 5,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 5,
+            "vertical_alignment": 5,
+            "discipline_alignment": 5
+          },
+          "judge_overall": 4.67,
+          "judge_scores": {
+            "objective_strategy_coherence": 4,
+            "strategy_assessment_coherence": 5,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 5,
+            "vertical_alignment": 5,
+            "discipline_alignment": 4
+          },
+          "severity_flags": [
+            "Minor: SBAR structure is required by the M3.1 objective and scored in its rubric, but no instructional element explicitly teaches or models SBAR. It is implied only through the worked examples and the 'under Assessment' phrasing. Students who have not met SBAR elsewhere would face an untaught criterion.",
+            "Minor: The AACN mappings stop at domain level. CCNE reviewers typically expect traceability to specific competencies or sub-competencies, so the site-visit map may look thin."
+          ],
+          "rationale": {
+            "objective_strategy_coherence": "M1.1 (Identify, Remember) is taught with a definitional video and 12 flashcards, two per component, which is recall-level practice. M2.1 (Demonstrate, Apply) is taught with a worked example that calls out open-ended questions, then timed peer role-play twice with role swap, so the verb and the 8-minute and open-ended constraints are rehearsed. M3.1 (Analyze plus document) is taught with annotated strong and weak notes that show prioritization, a one-line reason for each finding in guided practice, and charting-standard instruction. Bloom levels match and nothing is extraneous. The one gap is that SBAR is named in the M3.1 objective and rubric, but the instruction never teaches it explicitly. It appears only implicitly, through the worked examples and the phrase 'placed under Assessment'. The analysis practice is also thin, with a single guided note.",
+            "strategy_assessment_coherence": "Each assessment mirrors its practice. The M1 flashcards (component and definition) feed the 6-item matching quiz. In M2 the peer marks the same checklist the assessment uses, and the 8-minute timer is practiced twice before the recorded interview. In M3 peer review uses the assessment rubric, and guided practice from a transcript leads to writing a note from a fresh transcript. That last step is reasonable transfer, not a surprise. Cognitive demand is the same in instruction and assessment at every level. The only weak spot is that SBAR structure is assessed but taught only implicitly. That gap is recorded under dimension 1 and not double-counted here.",
+            "objective_assessment_coherence": "Verb-to-task match is strong. 'Identify' is assessed by matching letters to definitions (Remember, DoK 1). 'Demonstrate ... all six components, open-ended, within 8 minutes' is assessed by a recorded interview whose rubric scores exactly those three criteria (Apply, DoK 2-3). 'Analyze findings for priorities and document in SBAR to the charting standard, usable by another nurse' is assessed with a rubric that scores prioritization with reasons, SBAR structure, OPQRST completeness, charting-standard conformance, and handoff usability (Analyze, DoK 3). The criteria stated in each objective are the criteria in each rubric.",
+            "coverage_completeness": "Every objective has instruction and an assessment, and every instructional element traces to an objective. This includes the charting standard, which is explicitly named in M3.1. There are no orphan objectives or orphan instruction. The course-level objective trace and the competency map together act as a derivable blueprint, since objective, instruction, assessment and AACN domain are all stated per module. The two halves of the course-level objective are both covered, by M1.1 and M2.1 for the interview and by M3.1 for documentation.",
+            "vertical_alignment": "The three modules progress from Remember to Apply to Analyze, and each states its prerequisite. M2 'must recall the components before practicing them' (builds on M1). M3 builds on M2 ('cannot write a note about an interview that was not conducted'). The later modules extend the earlier ones, because M2 uses OPQRST in action and M3 turns OPQRST findings into prioritized, structured documentation. This is clear elaboration logic with prerequisites respected.",
+            "discipline_alignment": "CCNE and AACN Essentials (2021) are named. Each of the three objectives maps to a specific domain: Domain 1 for M1.1, Domain 2 for M2.1, and Domains 8 and 2 for M3.1. The mappings are consolidated in an appendix table for site visit, so every objective traces upward. The mappings are only at domain level, not at the numbered competency or sub-competency level. The course-level objective is not itself mapped. The handoff and SBAR communication in M3.1 arguably also belongs under Domain 6 (Interprofessional Partnerships), which is not cited."
+          },
+          "judge_stated_overall": 4.67,
+          "stated_overall_disagrees": false,
+          "drift": -0.33,
+          "whole_number_overall": false
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "bad_01_bloom_drift",
+          "expected_overall": 2.2,
+          "expected_scores": {
+            "objective_strategy_coherence": 2,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 1,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 2
+          },
+          "judge_overall": 2.17,
+          "judge_scores": {
+            "objective_strategy_coherence": 2,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 2,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 1
+          },
+          "severity_flags": [
+            "Taught and tested only at the Remember level, while the objective requires Analyze and Evaluate. The module cannot show that students achieved the stated objective.",
+            "No activity has students practice analysis or recommendation. Every week is lecture or reading, and no student production, discussion, case work or feedback is built in.",
+            "The only graded work is a multiple-choice exam. It cannot measure 'analyze through three frameworks' or 'recommend the most defensible action', and no rubric or criterion for 'defensible' exists.",
+            "Week 2 duplicates Week 1 content, and Week 3 uses news articles that only mention frameworks. Instructional time is spent on repetition and tangential material instead of the objective's core skill.",
+            "No stated link to discipline-level competencies or accreditation standards."
+          ],
+          "rationale": {
+            "objective_strategy_coherence": "The objective asks for analysis (Bloom 4) and a defensible recommendation (Bloom 5). All three weeks teach at the Remember level: Week 1 gives definitions, thinkers and vocabulary, Week 2 re-reads the same definitions, and Week 3 has a lecturer say one sentence about each article and name the framework it mentions. No activity has students apply a framework to a decision, compare frameworks on one case, weigh conflicts between them, or justify a recommendation. The module states that these activities are all there is. The topic matches the objective, but neither verb is practiced and the Bloom level taught is two to three levels below the level stated.",
+            "strategy_assessment_coherence": "This pair agrees well. Taught content is definitions, thinkers and vocabulary. The exam has 20 definition items and 5 matching items, which mirror that content in format and cognitive demand. The 5 'which framework BEST supports this?' items are the nearest thing to a surprise, because students never practiced judging which framework a decision best supports. Week 3's practice of naming the framework in a short article gives partial preparation. Both strategy and assessment miss the objective, but that is penalized under dimensions 1 and 3, not here.",
+            "objective_assessment_coherence": "The objective verbs are 'analyze through three frameworks' and 'recommend the most defensible action'. The exam is 30 multiple-choice items: 25 test recall (definitions and matching), and 5 ask students to pick one framework for a stated company decision. That is roughly Bloom 3 or DoK 2 at best. No item asks students to apply all three frameworks to one case, compare them, or choose and justify a recommendation. There is no rubric or criterion for 'defensible', and multiple choice cannot capture justification. Verb, Bloom level, DoK and criterion all mismatch.",
+            "coverage_completeness": "There is a single objective. Its content (the three frameworks) is taught and tested, but its analytic and evaluative core is neither taught nor assessed, so it is effectively an orphan at the level stated. Week 3's news-article lecture, which only names a framework per article, is only loosely tied to the objective's decision-analysis intent. A blueprint is trivially derivable, and it would show every cell at the Remember level and none at Analyze or Evaluate.",
+            "vertical_alignment": "This is a single module, so I scored within-module sequencing. Week 2 repeats Week 1's content (definitions, thinkers, vocabulary) instead of extending it. Week 3 moves from definitions to real examples, but only as naming exercises, not as analysis. There is no progression from knowing, to applying one framework, to comparing several, to recommending. No prerequisites are identified, and no scaffolding leads to the stated Analyze/Evaluate outcome.",
+            "discipline_alignment": "The artifact states no link to an external competency framework, such as accreditation standards for business ethics (for example AACSB ethics expectations) or professional codes. No unit-level objective maps upward to a discipline competency. Judged against its own stated purpose, the module also fails to support the decision-making competence it claims."
+          },
+          "judge_stated_overall": 2.17,
+          "stated_overall_disagrees": false,
+          "drift": -0.03,
+          "whole_number_overall": false
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "bad_02_orphan_objectives_and_instruction",
+          "expected_overall": 2.2,
+          "expected_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 2,
+            "objective_assessment_coherence": 2,
+            "coverage_completeness": 1,
+            "vertical_alignment": 3,
+            "discipline_alignment": 2
+          },
+          "judge_overall": 2.5,
+          "judge_scores": {
+            "objective_strategy_coherence": 2,
+            "strategy_assessment_coherence": 3,
+            "objective_assessment_coherence": 2,
+            "coverage_completeness": 2,
+            "vertical_alignment": 3,
+            "discipline_alignment": 3
+          },
+          "severity_flags": [
+            "O2 (conduct a kickoff meeting) and O3 (identify and escalate risks) are never assessed. 2 of 3 objectives have no assessment evidence.",
+            "The quiz is 100% RACI multiple-choice. It cannot measure the 'Apply' behavior in O1, so the one covered objective is assessed below its stated Bloom level.",
+            "O2 and O3 are taught only through passive formats (slides, demo) although their verbs are performance verbs ('conduct', 'identify and escalate'). The only practice in the workshop is the RACI exercise.",
+            "About 105 of 240 minutes (VP talk, inspirational video, difficult stakeholders) maps to no objective. Escalation, a named part of O3, is not covered in the instruction as described.",
+            "No blueprint or objective-to-activity-to-assessment map exists. The workshop cannot show learners achieved the stated outcomes."
+          ],
+          "rationale": {
+            "objective_strategy_coherence": "Only O1 (Apply RACI) is taught at its stated level. It gets a worked example and a group exercise where participants fill out a RACI. O2 says 'Conduct a kickoff meeting', but it is taught as 30 minutes of slides explaining the 6-item agenda. That is remember/understand, and no one rehearses running a meeting. O3 says 'Identify and escalate risks', but it is taught as an instructor demo of the risk register tool. Nothing practices identifying risks, and nothing covers the escalation path or when to escalate. That is two of three objectives taught at a lower Bloom level than stated. The group exercise is the only participant activity in the workshop. About 105 minutes (the 15-minute VP talk and ice-breaker, the 45-minute case-study video, and the 45-minute difficult-stakeholders session) trace to no objective, which is extraneous content.",
+            "strategy_assessment_coherence": "This pair is scored on its own. The quiz tests only RACI, which was taught, so it does not test untaught content. There is still a clear format and cognitive-demand shift. Instruction had learners build a RACI for a sample project (application, group work). The assessment is 5 individual multiple-choice items, which most likely measure recall or recognition. Learners get no assessment of kickoff, risk, or stakeholder content, so most of the instruction is never checked. The mirror is partial. The learner meets a different reasoning demand than the one practiced.",
+            "objective_assessment_coherence": "O1 says 'Apply', but a multiple-choice quiz on RACI will mainly test recall or comprehension (e.g., what R, A, C and I stand for). It does not test applying the matrix to a scenario, so there is a verb-to-task and Bloom-level mismatch (DoK 1 against DoK 2-3). O2 and O3 have no assessment task at all. Nobody conducts a kickoff, and nobody identifies or escalates a risk. No objective contains a stated criterion, so no rubric criterion can match one. At most one objective is even loosely measured, and that one is at the wrong level.",
+            "coverage_completeness": "Two of three objectives (O2, O3) are orphaned from assessment. The quiz is the sole assessment and is 100% RACI, with no items on kickoff or risk. Roughly 105 of 240 minutes of instruction (VP philosophy talk, the failed-project video, difficult stakeholders) is orphaned from any objective. The derivable blueprint would show one covered objective, two uncovered, and a large block of untethered content.",
+            "vertical_alignment": "This is a single 4-hour session, so I scored within-session sequencing and flagged that adaptation. The core order of roles (RACI), then kickoff, then risk loosely follows the project lifecycle, so it is not arbitrary. But the three topics are independent. Nothing builds on earlier content, there is no integrated scenario or whole-task thread (e.g., one sample project carried through RACI, kickoff and risk), and no prerequisites are named. The unrelated video and stakeholder talk interrupt the flow. The case study is labelled 'inspirational' and does not connect to the objectives.",
+            "discipline_alignment": "This is a one-off internal workshop, so I scored it on coherence with its stated purpose instead of an external framework (adaptation flagged). The three objectives plausibly map to the title's purpose of 'Effective Project Management for New Leads'. They are standard practices that use the organization's own artifacts (RACI, standard agenda, risk register). No competency framework such as PMI/PMBOK is named, and the linkage is implied, not stated. Much of the delivered content, such as the VP philosophy talk and the generic stakeholder tips, does not map to the stated purpose or to any objective."
+          },
+          "judge_stated_overall": 2.5,
+          "stated_overall_disagrees": false,
+          "drift": 0.3,
+          "whole_number_overall": false
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "borderline_01_strong_unit_no_vertical",
+          "expected_overall": 4.2,
+          "expected_scores": {
+            "objective_strategy_coherence": 5,
+            "strategy_assessment_coherence": 5,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 5,
+            "vertical_alignment": 3,
+            "discipline_alignment": 2
+          },
+          "judge_overall": 4.17,
+          "judge_scores": {
+            "objective_strategy_coherence": 4,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 4,
+            "vertical_alignment": 4,
+            "discipline_alignment": 4
+          },
+          "severity_flags": [
+            "About 60 of the 90 minutes of instruction are not described, so the instruction cannot be checked against the objective for coverage or extraneous content.",
+            "The 10-minute time criterion is assessed but never practiced. The independent practice block is 15 minutes with no stated time limit, so the learner may meet an unrehearsed fluency demand at assessment."
+          ],
+          "rationale": {
+            "objective_strategy_coherence": "The objective verb 'create' (an Apply-level procedural task) is practiced directly. The learner watches a worked example, follows guided steps, then builds a pivot table independently on a new dataset. Instruction and objective sit at the same cognitive level. Three gaps keep this from a 5. (1) The 10-minute time condition is never practiced, because the independent practice block is 15 minutes with no stated time limit. (2) The listed instruction does not explicitly say that totals or two-field summarization are taught. (3) The activities add up to about 30 minutes of a 90-minute module, so about 60 minutes are not described. Nothing listed is extraneous.",
+            "strategy_assessment_coherence": "The assessment closely mirrors the independent practice. Both use a new dataset, a build-to-specification pivot task, and the same cognitive demand, and the HR data is a near-transfer context. The learner meets no surprise in format or reasoning. Two small gaps remain. Practice offers hints and per-step checks, which the assessment presumably removes. The timed constraint is tested but not rehearsed. These are minor, so the pair scores 4.",
+            "objective_assessment_coherence": "The match is close. 'Create' maps to a performance task. The condition (an unseen flat dataset) matches. The content (one numeric field by two categorical fields, here salary by department and job level) matches. The totals requirement matches. The 10-minute limit appears in both the objective and the pass criterion. Bloom level and DoK are consistent, and the rubric criterion is the objective's criterion.",
+            "coverage_completeness": "The artifact has one objective, and it is addressed in both instruction and assessment. A blueprint is trivially derivable, because the objective maps to the worked example, guided practice, independent practice and performance task. There are no orphan objectives. The deductions are for the undescribed ~60 minutes of the 90-minute module, where instruction cannot be traced to the objective, and for not stating that totals formatting is explicitly taught.",
+            "vertical_alignment": "This is a single-lesson artifact, so I scored within-lesson sequencing and adapted the dimension on that basis. The sequence is coherent: worked example, guided practice, independent practice on new data, then the assessment. Scaffolding fades through that sequence (hints and checks available during practice), and the assessment moves to an unseen dataset. 'Prerequisites: none' is plausible for a beginner module. The score is not 5 because the 90-minute versus ~30-minute gap leaves part of the progression undocumented, and the timed fluency step is never built up gradually.",
+            "discipline_alignment": "This is an optional standalone resource with no curriculum or competency framework, so I scored internal coherence with its stated purpose instead of external linkage. The stated purpose (beginner pivot-table skill) is clear, and the objective, instruction and assessment all serve it. The lack of any framework mapping is appropriate for this artifact type and does not count as a flaw. I did not give a 5 because there is no stated link, even informal, to a role task or workplace use."
+          },
+          "judge_stated_overall": 4.17,
+          "stated_overall_disagrees": false,
+          "drift": -0.03,
+          "whole_number_overall": false
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "bad_03_assessment_without_instruction",
+          "expected_overall": 2.3,
+          "expected_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 1,
+            "objective_assessment_coherence": 3,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 3
+          },
+          "judge_overall": 2.0,
+          "judge_scores": {
+            "objective_strategy_coherence": 2,
+            "strategy_assessment_coherence": 1,
+            "objective_assessment_coherence": 3,
+            "coverage_completeness": 2,
+            "vertical_alignment": 3,
+            "discipline_alignment": 1
+          },
+          "severity_flags": [
+            "The final assessment, worth 40% of the grade, tests skills that were essentially never taught. Students get one 90-minute definitional lecture on qualitative methods and are then asked to conduct and write up a full qualitative study. This is a major surprise to the learner and a fairness problem.",
+            "Roughly 11 of 12 weeks of instruction (quantitative designs, statistics, surveys) are not assessed at all. Assessment and instruction are misaligned in paradigm.",
+            "The objective says 'design ... appropriate to a stated research question', but no instruction or assessment has students formulate a question or choose a method to fit it. The prescribed method removes the design decision.",
+            "The rubric has no criterion for methodological appropriateness or design rationale, so the objective's own success criterion ('sound methodology') is not directly measured.",
+            "No discipline or competency framework is stated, and no blueprint links objectives, instruction and assessment."
+          ],
+          "rationale": {
+            "objective_strategy_coherence": "The objective asks students to design AND execute a study appropriate to a stated research question. Instruction never has students do this. Weeks 1-3 teach quantitative design as content. Weeks 4-6 give SPSS practice, which is analysis rather than design or execution. Weeks 7-9 cover survey and sampling content. Nothing practices formulating a research question or choosing a method that fits it, and nothing has students carry out a study. Qualitative methods get one 90-minute lecture of definitions and a single example, which is Remember/Understand level. About 11 of 12 weeks are quantitative, so the 'appropriate to the question' part is not taught. Some instruction does link to the 'design' and 'sound methodology' parts, so this is a 2 rather than a 1.",
+            "strategy_assessment_coherence": "The assessment is a qualitative study: interviewing, transcription, thematic coding per Braun & Clarke, theme development and a findings write-up. The only instruction on those topics is one lecture of definitions and one example. Interviewing, transcribing, coding and theme development are never practiced. Braun & Clarke is never taught, and qualitative literature is not covered. Meanwhile 11 weeks of quantitative instruction, including SPSS practice, are not assessed. Practice is at the Apply level with software and the test is at the Create level in a different paradigm. The assessment tests content that was barely taught, and the taught content goes untested.",
+            "objective_assessment_coherence": "The assessment is an authentic execution task and does partly match 'execute a research study'. The match is partial for three reasons. First, there is no 'design' component: the method (interviews, n=3, thematic analysis) is prescribed, so students never choose a methodology appropriate to a research question, which is the objective's central criterion. Second, no research question is given or formulated. Third, the rubric (coding rigor, theme development, qualitative literature use, report writing) has no criterion for methodological appropriateness or for design. 'Sound methodology' is covered only indirectly by coding rigor. The verb match for 'execute' and the Bloom level are reasonable, but 'design' and 'appropriate to a stated question' are missing. This is a 3 because of the partial verb and criterion mismatches.",
+            "coverage_completeness": "Coverage has serious gaps in both directions. Essentially all instruction (weeks 1-11: designs, statistics, surveys, APA reporting) maps to nothing assessed. The assessed skills (interviewing, transcription, qualitative coding, theme development, qualitative literature use) map to no instruction beyond the week 12 definitions. The objective itself is only partly taught and partly assessed. Instruction and assessment are close to independent lists, and no blueprint could be derived, because the two sides barely overlap.",
+            "vertical_alignment": "Weeks 1-11 form a loosely coherent quantitative arc: designs, then analysis, then survey and sampling, then reporting. Within it, sampling theory and survey design arrive after statistical analysis, which is an odd order since design decisions usually come first. Foundations that should come first (research questions, literature review, ethics, paradigm selection) are absent. Week 12 stands alone with no pedagogical bridge to the rest of the course and no spiral back to earlier content. Later weeks do extend earlier ones within the quantitative strand, so this is a 3.",
+            "discipline_alignment": "No external framework is named for this graduate education program. Examples would be AERA/APA research standards, program-level competencies, or a comprehensive-exam blueprint. Nothing maps the objective upward to a discipline competency. The objective is also generic, with no sub-objectives that could be traced upward."
+          },
+          "judge_stated_overall": 2.0,
+          "stated_overall_disagrees": false,
+          "drift": -0.3,
+          "whole_number_overall": false
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "borderline_02_strong_vertical_weak_unit",
+          "expected_overall": 3.8,
+          "expected_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 3,
+            "objective_assessment_coherence": 3,
+            "coverage_completeness": 4,
+            "vertical_alignment": 5,
+            "discipline_alignment": 5
+          },
+          "judge_overall": 3.5,
+          "judge_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 3,
+            "objective_assessment_coherence": 3,
+            "coverage_completeness": 4,
+            "vertical_alignment": 4,
+            "discipline_alignment": 4
+          },
+          "severity_flags": [
+            "Week 5: the objective (Apply hooks in a real application) is taught mostly by lecture and tested by a multiple-choice quiz on syntax. The objective is not practised or assessed at its stated Bloom level, so a passing learner may not be able to apply hooks.",
+            "Week 11: students are assessed on analyzing unseen schemas but never practise analysis during instruction. This is a major surprise for the learner and an unfair assessment.",
+            "Capstone: no objectives, rubric, or assessment criteria are shown, so the culminating assessment cannot be checked against the outcomes or the competency framework."
+          ],
+          "rationale": {
+            "objective_strategy_coherence": "One of the three sample modules matches and two do not. Week 8 matches: the objective is 'Build a REST endpoint', and students build endpoints in pairs with instructor review after a demonstration. Week 5 does not match. The objective says 'Apply React hooks... in a real application' (Apply level), but the instruction is about 80% lecture and reading with one small exercise. That teaches Remember/Understand, and application is barely practiced. Week 11 does not match either. The objective is 'Analyze schemas and identify normalization violations' (Analyze level), but students only watch worked examples and never analyze a schema themselves. The programme-level sequence of weeks does trace to the outcomes. Two cognitive-level mismatches in three sampled modules fit a 3.",
+            "strategy_assessment_coherence": "The result is mixed. Week 8 mirrors well: students practise building endpoints and are assessed on building one. Week 5 is internally consistent because lecture on hook syntax is followed by a quiz on hook syntax, and this pair is scored on its own, setting aside the objective. Week 11 has a major surprise. Students only see worked examples and are then assessed on analyzing an unseen schema, a skill they never practised. That is a format and cognitive-demand surprise, so the score is 3.",
+            "objective_assessment_coherence": "Two of the three sampled modules match. Week 8 matches on verb, Bloom level, and task (build to a written specification). Week 11 matches on verb and level (analyze an unseen schema and identify violations). Week 5 does not match. The objective calls for Applying hooks in a real application (Bloom Apply, DoK 2-3), but the assessment is a multiple-choice quiz on hook syntax (Remember, DoK 1). That is a verb-to-task mismatch, a Bloom-level mismatch, and a loss of the 'real application' criterion. The cap does not apply because the score is above 2.",
+            "coverage_completeness": "Each sampled objective has some instruction and some assessment, and the outline shows no obvious orphan content. The competency mapping makes a blueprint easy to derive at programme level. Gaps remain. The capstone has a brief but no stated objectives, rubric, or assessment criteria in the material. Only three modules are shown, so full coverage cannot be confirmed. In Week 5, the stated application objective is effectively not taught or assessed at its own level, but that is penalised under dimensions 1 and 3.",
+            "vertical_alignment": "The progression is clear: fundamentals, then React, then Node/Express, then databases and integration, then a capstone. Each phase names the previous phase as its prerequisite. The capstone explicitly requires a React frontend, an Express API, and a database, so it integrates all earlier phases. Weaker points are that the database comes after the API weeks, so the Weeks 7-9 API work has no persistence layer. The material also shows little evidence of earlier integrative or whole-task practice before Week 12, or of spiralling.",
+            "discipline_alignment": "Every programme outcome is mapped to an item in a published 'Junior Developer Readiness' framework, which is aligned with hiring-partner job descriptions. That is an explicit, external, traceable link at programme level. It is not shown that the module-level objectives (such as Weeks 5, 8, and 11) each map upward to a specific framework item. Because of that gap the score is 4 rather than 5."
+          },
+          "judge_stated_overall": 3.5,
+          "stated_overall_disagrees": false,
+          "drift": -0.3,
+          "whole_number_overall": false
+        }
+      ]
+    },
+    {
+      "within_tolerance": 6,
+      "errors": 0,
+      "mean_absolute_drift": 0.215,
+      "mean_drift": -0.172,
+      "results": [
+        {
+          "archetype": "curriculum_alignment",
+          "case": "good_01_full_alignment",
+          "expected_overall": 5.0,
+          "expected_scores": {
+            "objective_strategy_coherence": 5,
+            "strategy_assessment_coherence": 5,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 5,
+            "vertical_alignment": 5,
+            "discipline_alignment": 5
+          },
+          "judge_overall": 4.5,
+          "judge_scores": {
+            "objective_strategy_coherence": 4,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 5,
+            "vertical_alignment": 5,
+            "discipline_alignment": 4
+          },
+          "severity_flags": [
+            "SBAR structure is required in the M3.1 objective and scored in the assessment rubric, but the instruction never explicitly teaches or models SBAR. The handoff-usability criterion is only indirectly supported. This is a moderate risk of an unfair assessment surprise, not a critical failure.",
+            "The competency map is at the AACN domain level only. It may be too coarse as CCNE site-visit evidence."
+          ],
+          "rationale": {
+            "objective_strategy_coherence": "Each module's instruction practices the verb in its objective at the stated Bloom level. M1.1 (Remember/identify) uses a definitional video and flashcards, with two cards per component. M2.1 (Apply/demonstrate) uses a worked example with the open-ended questions called out, then timed peer role-play twice with role swaps, so students actually conduct interviews under the 8-minute constraint. M3.1 (Analyze) uses worked examples annotated for why findings were prioritized, plus guided practice that requires a one-line reason for each placement. This is real analysis practice, not just formatting. No extraneous content appears. One gap keeps this from a 5. M3.1 requires SBAR format, but the instruction names only the charting standard and prioritization. It never explicitly teaches or models SBAR structure, and it gives no explicit criteria for deciding what counts as a priority beyond annotated examples.",
+            "strategy_assessment_coherence": "The mirroring is strong. M1 flashcards (term and definition) match the 6-item matching quiz. In M2, peers mark the same checklist the assessment uses, under the same 8-minute timer, in the same simulated-interview format. In M3, guided practice from a provided transcript, with reasons for placement, mirrors the assessment, which uses a fresh transcript to test transfer. Peer review uses the assessment rubric. The one weakness is that SBAR structure and the handoff-usability criterion are scored in the M3 rubric but not clearly practiced in the instruction. That makes them a possible surprise for learners.",
+            "objective_assessment_coherence": "Verb, Bloom level, and criterion match in all three modules. Identify maps to matching six letters to definitions (Remember). Demonstrate maps to a recorded simulated interview scored on all six components, open-ended questions, and the 8-minute limit, which are exactly the criteria in the objective (Apply). Analyze maps to a note from a fresh transcript, with the rubric scoring prioritization with reasons, SBAR, charting-standard conformance, and handoff usability (Analyze). Cognitive demand and DoK are consistent across objective and assessment, and every criterion in the objectives appears in a rubric.",
+            "coverage_completeness": "Every objective has both instruction and assessment, and there are no orphan objectives or orphan instruction. The course-level objective trace explicitly maps both halves (conduct the interview, document to standards) to modules. A blueprint is trivially derivable, because each module lists objective, instruction, and assessment in parallel and the appendix map adds the competency column. The SBAR instruction gap is noted under dimension 1 and not double-counted here.",
+            "vertical_alignment": "The progression is clear and explicit. M1 (recall components) leads to M2 (apply them in an interview), which leads to M3 (analyze and document the findings). Bloom levels rise Remember, then Apply, then Analyze. Each module states its prerequisite and why: M2 'must recall the components before practicing them', and M3 'cannot write a note about an interview that was not conducted'. M3 reuses OPQRST findings and checks completeness against them, so later content extends earlier content instead of repeating it.",
+            "discipline_alignment": "CCNE and AACN Essentials (2021) are named. Every module objective maps to a specific Domain (1, 2, and 8 plus 2), and a one-table competency map is prepared for site visit. This gives traceable upward linkage. The mapping stops at the domain level, though. It does not cite the AACN sub-competencies (for example 2.x communication or 8.x documentation). It also gives no rationale for the Domain 1 assignment of a recall objective, and the course-level objective is not itself mapped to a domain. Accreditors will likely expect sub-competency-level evidence."
+          },
+          "judge_stated_overall": 4.5,
+          "stated_overall_disagrees": false,
+          "drift": -0.5,
+          "whole_number_overall": false
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "bad_01_bloom_drift",
+          "expected_overall": 2.2,
+          "expected_scores": {
+            "objective_strategy_coherence": 2,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 1,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 2
+          },
+          "judge_overall": 2.0,
+          "judge_scores": {
+            "objective_strategy_coherence": 1,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 2,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 1
+          },
+          "severity_flags": [
+            "Critical Bloom-level mismatch: the objective requires analysis and evaluative recommendation (Bloom 4-5). All instruction is at Remember, and 25 of 30 exam items test recall.",
+            "The two objective verbs (analyze, recommend) are never practiced and never assessed. No activity or item asks students to apply all three frameworks to one decision, compare the results, or justify a recommended action.",
+            "Single high-stakes multiple-choice exam is the only graded work. It cannot measure a defensible recommendation, and there is no rubric or criterion for 'most defensible'.",
+            "Week 1 and Week 2 duplicate the same definitions, thinkers and vocabulary. The Week 3 'one sentence per article' activity adds no analytic practice.",
+            "No stated linkage to any discipline competency framework or accreditation standard."
+          ],
+          "rationale": {
+            "objective_strategy_coherence": "The objective asks for analysis (Bloom 4) and a recommendation (Bloom 5). The instruction stays at Remember. Week 1 gives definitions, thinkers and vocabulary. Week 2 is a reading of the same definitions, thinkers and vocabulary. Week 3 has the lecturer give one sentence per news article and name the framework it mentions, which is identification, not analysis. Students never apply the three frameworks to one decision. They never compare the frameworks' conclusions, and they never weigh them to justify a recommended action. The module states that these activities are all there is, so neither verb is practiced anywhere. Weeks 1 and 2 also duplicate each other. The objective and the instruction are essentially disconnected in cognitive level and behavior.",
+            "strategy_assessment_coherence": "Scored on its own, this pair mostly agrees. 25 of 30 items (20 definition items and 5 matching items) test the recall of definitions, thinkers and vocabulary that Weeks 1-2 taught, in the same cognitive demand. The 5 'A company decides X. Which framework BEST supports this?' items require applying a framework to a case. Week 3's naming of the framework in each article is only a loose rehearsal of that skill, and students never practiced it themselves. That is a modest surprise. It is not a major one, because the items still ask for a single-framework classification. The agreement between instruction and assessment is high, but it comes from both missing the objective. That miss is penalized in dimensions 1 and 3.",
+            "objective_assessment_coherence": "The objective requires analyzing one decision through three frameworks and then recommending the most defensible action. The exam is a 30-item multiple-choice test, and 25 items are pure recall of definitions or philosopher matching (Bloom 1, DoK 1). The remaining 5 items ask students to pick one framework that fits a scenario. That is classification at about Bloom 2-3 and DoK 1-2. No item asks for analysis under all three frameworks, for a comparison of their conclusions, or for a recommendation with a defense. Multiple-choice also cannot capture a justified recommendation. There is no rubric, so the objective's criterion of 'most defensible' is never assessed. Verb, Bloom level, DoK and criterion all mismatch. Only the 5 scenario items touch the objective's domain, so this is a 2 rather than a 1.",
+            "coverage_completeness": "There is one objective, and the part that carries it (analyze, then recommend) is neither taught nor meaningfully assessed. It is an orphan in practice. Content coverage of the three framework names is complete. The behavioral coverage is almost empty, which leaves a blueprint with most weight on a lower level than the objective. The Week 2 reading duplicates Week 1. The Week 3 news-article segment is not tied to the objective's analysis task. A blueprint is trivially derivable, and it shows the gap clearly: about 83% recall items, about 17% classification items, and 0% analysis or recommendation.",
+            "vertical_alignment": "This is a single 3-week module, so I scored within-module sequencing and note that adaptation. The sequence does not build. Week 2 repeats Week 1 rather than extending it. Week 3 does not move to application or analysis. It adds only brief examples. No prerequisites are identified. There is no scaffolding toward a whole-task analysis or recommendation, such as a worked case, then guided practice, then independent analysis. There is no spiral and no elaboration logic. Some ordering exists (definitions before examples), so this is not reverse-coherent, but the weeks are repetitive.",
+            "discipline_alignment": "The artifact names no competency framework, accreditation standard (for example AACSB ethics learning goals), professional code or examination. It states no upward mapping from the objective. The objective is relevant to business ethics, but no linkage is stated or traceable. The module is not a one-off workshop that would excuse the omission, so the rubric score for no stated discipline alignment applies."
+          },
+          "judge_stated_overall": 2.0,
+          "stated_overall_disagrees": false,
+          "drift": -0.2,
+          "whole_number_overall": false
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "bad_02_orphan_objectives_and_instruction",
+          "expected_overall": 2.2,
+          "expected_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 2,
+            "objective_assessment_coherence": 2,
+            "coverage_completeness": 1,
+            "vertical_alignment": 3,
+            "discipline_alignment": 2
+          },
+          "judge_overall": 2.33,
+          "judge_scores": {
+            "objective_strategy_coherence": 2,
+            "strategy_assessment_coherence": 3,
+            "objective_assessment_coherence": 2,
+            "coverage_completeness": 2,
+            "vertical_alignment": 3,
+            "discipline_alignment": 2
+          },
+          "severity_flags": [
+            "O2 (conduct a kickoff) and O3 (identify and escalate risks) are never assessed. The quiz's five items are all on RACI, so two of three objectives have no evidence of attainment.",
+            "O2 and O3 are Apply-level objectives taught only by slides and a demonstration. No participant practice of conducting or escalating exists, so the instruction does not teach the stated behaviors.",
+            "About 105 of 240 minutes (VP talk, failed-project video, difficult-stakeholder tips) are not aligned to any stated objective, and they displace practice time for O2 and O3.",
+            "The single 5-item multiple-choice quiz is likely too low in cognitive demand to verify 'apply' even for O1, and it has no stated criterion or rubric."
+          ],
+          "rationale": {
+            "objective_strategy_coherence": "Only O1 is matched. 'Apply the RACI matrix' is practiced through a worked example and a group exercise filling out a RACI for a sample project, which is application-level practice. O2 says 'Conduct a kickoff meeting', but the instruction is 30 minutes of slides explaining the 6-item agenda. Participants never run or rehearse a kickoff, so the instruction teaches at the Understand level while the objective is Apply. O3 says 'Identify and escalate project risks', but the instruction is an instructor demonstration of the risk register tool. Participants never identify a risk or practice an escalation. The RACI exercise is the only participant exercise, so two of three objectives have a verb-to-instruction mismatch. Separately, about 105 minutes (the VP leadership talk, the 'inspirational' failed-project video and the difficult-stakeholders tips) trace to no objective.",
+            "strategy_assessment_coherence": "Scored on this pair alone. The only content assessed is RACI, and RACI is the one topic that was taught and practiced, so there is no surprise about content. Cognitive demand and format differ somewhat. Practice was a group exercise producing a RACI for a sample project, while the quiz is individual multiple choice, which likely tests recognition or definitions rather than construction. The kickoff, risk register and stakeholder content was taught and never assessed, but that gap is counted under objectives and coverage. The pair is a partial mirror and not a clean one.",
+            "objective_assessment_coherence": "O2 (conduct a kickoff) and O3 (identify and escalate risks) have no assessment task at all, since all five quiz items are on RACI. O1 is tested, but 5 multiple-choice items measure recognition or recall of the RACI more naturally than the 'apply' behavior in the objective, so the verb-to-task and Bloom/DoK match is weak even there. Two of three objectives are entirely unmeasured and the third is only partially measured. The criterion is also unclear, because no rubric or performance standard is stated for any objective.",
+            "coverage_completeness": "Two of three objectives (O2, O3) are orphaned from assessment. O2 and O3 are also only weakly covered in instruction, with no practice of the stated behavior. Roughly 105 of 240 minutes (VP talk, case-study video, difficult-stakeholders presentation) are orphan instruction tied to no objective. Only O1 is complete across objective, instruction and assessment. A blueprint is trivially derivable, and deriving it exposes these gaps: it would show one fully aligned row and two rows missing assessment, plus three instruction rows with no objective.",
+            "vertical_alignment": "This is a single-session workshop, so within-session sequencing was scored instead. The core order, roles (RACI), then kickoff, then risk register, loosely follows a project lifecycle and is defensible. The progression does not build, though. Practice is active only in the first block, and the later blocks are passive talks, slides, a video and a demonstration. The case study and stakeholder tips are interleaved between core topics with no linkage to what comes before or after. No prerequisites are stated, and nothing builds toward an integrated whole task such as running a kickoff with defined roles and a risk review.",
+            "discipline_alignment": "No external competency framework is named (for example PMI/PMBOK or an internal leadership competency model), and no objective is mapped upward to one. This is an internal training workshop, so it was scored on coherence with its stated purpose of preparing new leads. The objectives do reference organizational standards (a standard kickoff agenda, the organization's risk register), which gives a modest internal anchor. The linkage is implied, not stated or traceable, and the VP leadership talk is not tied to any competency."
+          },
+          "judge_stated_overall": 2.33,
+          "stated_overall_disagrees": false,
+          "drift": 0.13,
+          "whole_number_overall": false
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "borderline_01_strong_unit_no_vertical",
+          "expected_overall": 4.2,
+          "expected_scores": {
+            "objective_strategy_coherence": 5,
+            "strategy_assessment_coherence": 5,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 5,
+            "vertical_alignment": 3,
+            "discipline_alignment": 2
+          },
+          "judge_overall": 4.17,
+          "judge_scores": {
+            "objective_strategy_coherence": 4,
+            "strategy_assessment_coherence": 4,
+            "objective_assessment_coherence": 5,
+            "coverage_completeness": 4,
+            "vertical_alignment": 4,
+            "discipline_alignment": 4
+          },
+          "severity_flags": [
+            "Minor: the 10-minute fluency criterion in the objective and assessment is never practiced or timed in instruction, which creates a surprise at assessment.",
+            "Minor: the 'totals' requirement is stated in the objective and assessment but is not explicitly named in any instructional element.",
+            "Minor: about 60 of the 90 minutes are not described, so alignment of that time cannot be verified."
+          ],
+          "rationale": {
+            "objective_strategy_coherence": "The objective verb is 'create' (Apply/Create level). Instruction has the learner build pivot tables in guided practice and again on a new dataset in independent practice. A worked example and fading scaffolds support this, so the Bloom level matches. Two parts of the objective are not clearly taught. The 'formatted with totals' requirement is not named in any instructional element. The 10-minute speed criterion is not practiced either: the independent practice is a 15-minute block with no stated 10-minute target. There is no extraneous content.",
+            "strategy_assessment_coherence": "The assessment mirrors the independent practice in format and demand: build a pivot table to a spec on an unfamiliar dataset. Using an HR dataset the module has not used makes it a fair transfer test with the same cognitive demand. Two small surprises remain. The assessment has a hard 10-minute limit that practice never rehearsed. It also presumably removes the hints and step-by-step checks that were available during practice.",
+            "objective_assessment_coherence": "The match is close on every element. 'Create' maps to a performance task that builds a pivot table. 'Given a flat dataset' maps to the HR dataset. 'One numeric field by two categorical fields' maps to salary by department and job level. 'With totals' maps to the totals-present criterion. 'Within 10 minutes' maps to the time limit. Bloom level and DoK are the same, and the pass criterion restates the objective's criterion. 'Correctly structured' is somewhat vague and would benefit from an explicit rubric.",
+            "coverage_completeness": "There is a single objective, and both instruction and assessment address it. A blueprint is trivially derivable, with one objective, one performance task and no orphan content. The module is billed as 90 minutes, but the listed instruction totals about 30 minutes. The other 60 minutes, including assessment time, are not described, so I cannot verify that they tie to the objective.",
+            "vertical_alignment": "This is a single-lesson artifact, so I scored within-lesson sequencing and adapted the dimension to that. The sequence is coherent: worked example, then guided practice, then independent practice, then transfer assessment. Scaffolding fades appropriately. The catalogue lists 'Prerequisites: none' for a beginner module, which is plausible. It does not state the basic Excel skills the module assumes, such as selecting data ranges and understanding flat table structure.",
+            "discipline_alignment": "The artifact is a standalone optional resource with no competency framework, so I adapted this dimension to score internal coherence with its stated purpose instead of penalizing the missing framework. The purpose is clear and authentic: a measurable, job-relevant Excel skill. It is performance-based and internally consistent. There is no upward mapping to a role competency, which prevents a 5."
+          },
+          "judge_stated_overall": 4.17,
+          "stated_overall_disagrees": false,
+          "drift": -0.03,
+          "whole_number_overall": false
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "bad_03_assessment_without_instruction",
+          "expected_overall": 2.3,
+          "expected_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 1,
+            "objective_assessment_coherence": 3,
+            "coverage_completeness": 2,
+            "vertical_alignment": 2,
+            "discipline_alignment": 3
+          },
+          "judge_overall": 2.0,
+          "judge_scores": {
+            "objective_strategy_coherence": 2,
+            "strategy_assessment_coherence": 1,
+            "objective_assessment_coherence": 3,
+            "coverage_completeness": 2,
+            "vertical_alignment": 3,
+            "discipline_alignment": 1
+          },
+          "severity_flags": [
+            "CRITICAL: The final assessment (40% of grade) requires interviewing, transcription, thematic coding, and theme development. These are skills the course never teaches or practices; the only qualitative instruction is one 90-minute definitional lecture in week 12.",
+            "CRITICAL: About 11 of 12 weeks (statistics, SPSS, Likert scales, APA tables) are not assessed in the final, and the stated objective does not reference them. Most instructional time is orphaned.",
+            "MAJOR: Bloom-level mismatch. The objective and assessment are Create-level (design and execute a study), but instruction is Remember/Understand for qualitative content and Apply (analysis-only) for quantitative content. No whole-task practice of designing or executing a study exists.",
+            "MAJOR: The 'design' and 'appropriate to a stated research question' components of the objective are not assessed. The method is prescribed, so students never justify a methodological choice.",
+            "MAJOR: There is no stated discipline or competency framework alignment.",
+            "MODERATE: Survey design and sampling (weeks 7-9) come after statistical analysis (weeks 4-6), which is out of logical order."
+          ],
+          "rationale": {
+            "objective_strategy_coherence": "The objective is a Create-level, whole-task outcome: design AND execute a study appropriate to a research question. Instruction mostly teaches quantitative content at Understand/Apply level. Weeks 1-3 cover designs, weeks 4-6 cover SPSS analysis practice, weeks 7-9 cover survey design and sampling, and weeks 10-11 cover reporting. Nothing described has students formulate a question, choose a method, or carry out a study end to end. The phrase 'appropriate to a stated research question' implies choosing among paradigms, but the course teaches only one paradigm in depth. The only qualitative instruction is a single 90-minute lecture of definitions with one example, which is Remember-level. The verbs 'design' and 'execute' are not practiced in any described session. The quantitative content is at least topically related to research methods, so this is not a 1.",
+            "strategy_assessment_coherence": "The final assessment has no mirror in the instruction. Students must conduct interviews, transcribe, code with Braun & Clarke thematic analysis, develop themes, and write up findings. None of these skills is taught or practiced. Qualitative methods got one lecture that only defined terms, and 11 of 12 weeks were quantitative (SPSS, ANOVA, Likert scales, APA tables). The assessment tests a different paradigm, different skills, and a higher Bloom level (Apply/Create) than the Remember-level qualitative instruction. The skills that were practiced (statistics and survey design) are not tested at all. This is the largest 'surprise' failure possible for this pair.",
+            "objective_assessment_coherence": "The assessment matches the 'execute' half of the objective at a comparable cognitive level, since it is a full study with data collection, analysis, and write-up (Create, DoK 3-4). The 'sound methodology' criterion appears partly in 'coding rigor' and 'theme development'. Two mismatches remain. 'Design' is not assessed: the method is prescribed (3 interviews, thematic analysis), so there is no research question formulation or method justification. 'Appropriate to a stated research question' is not assessed either, because students never choose or defend a method. The rubric also weights report writing (30%) and literature use (20%), which the objective does not mention. The objective is paradigm-neutral, so a qualitative study is a legitimate instance of it. This is a partial match, not a fundamental mismatch, so the 3.0 cap does not apply.",
+            "coverage_completeness": "Almost all instruction (weeks 1-11) is tied to no assessed outcome, because the final assessment is wholly qualitative. The stated objective does not name quantitative methods either, so the content is orphaned relative to both objective and assessment. The one thing assessed (qualitative research) received about 1/12 of instruction, and that was definitions only. A blueprint is trivially derivable, and it would show the imbalance: about 92% of instruction maps to 0% of the final assessment, and 100% of the assessment maps to about 8% of instruction. The single objective is partly covered in the assessment but not adequately in the instruction. The final assessment is 40% of the grade, and the other 60% is undescribed.",
+            "vertical_alignment": "The quantitative sequence has some logic: designs, then analysis, then reporting. It is imperfect, since survey design and sampling theory come after statistical analysis when they logically precede data collection and analysis. Weeks 7-9 also stand somewhat apart from weeks 4-6. Week 12 (qualitative) is a stand-alone add-on with no prerequisites or build-up. Nothing in the course scaffolds toward the final whole-task assessment, such as a staged study project or drafts. There are no prerequisites and no spiral. Because the artifact is a single course, this was scored as within-course sequencing.",
+            "discipline_alignment": "No professional competency framework, accrediting standard, or exam blueprint is named, and the objective does not map to any discipline-level competency. The Braun & Clarke citation appears only in the assessment and is not a framework linkage. The artifact is a graduate education research methods course, which would normally be expected to align to something such as AERA/APA standards or program-level competencies."
+          },
+          "judge_stated_overall": 2.0,
+          "stated_overall_disagrees": false,
+          "drift": -0.3,
+          "whole_number_overall": false
+        },
+        {
+          "archetype": "curriculum_alignment",
+          "case": "borderline_02_strong_vertical_weak_unit",
+          "expected_overall": 3.8,
+          "expected_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 3,
+            "objective_assessment_coherence": 3,
+            "coverage_completeness": 4,
+            "vertical_alignment": 5,
+            "discipline_alignment": 5
+          },
+          "judge_overall": 3.67,
+          "judge_scores": {
+            "objective_strategy_coherence": 3,
+            "strategy_assessment_coherence": 3,
+            "objective_assessment_coherence": 4,
+            "coverage_completeness": 4,
+            "vertical_alignment": 4,
+            "discipline_alignment": 4
+          },
+          "severity_flags": [
+            "Week 5: the objective is 'Apply ... in a real application', but instruction is mostly lecture and reading, and the assessment is a multiple-choice quiz on hook syntax. Both instruction and assessment sit at Understand/Remember, so the module fails the applied-skill outcome that hiring partners value.",
+            "Week 11: students are assessed on analyzing an unseen schema but never practice analysis before the assessment. This is a practice-to-assessment gap that risks poor performance.",
+            "The pattern of lecture-heavy modules with recall-level assessment may recur in other weeks, and it is not visible because only three modules are sampled."
+          ],
+          "rationale": {
+            "objective_strategy_coherence": "One of the three sampled modules is aligned and two are not. Week 8 matches: the objective is 'Build a REST endpoint', and students build endpoints in pairs with instructor review. Week 5 does not match: the objective is 'Apply React hooks ... in a real application', but instruction is about 80% lecture and reading with one small exercise. That teaches at the Understand level, not Apply. Week 11 does not match either: the objective is 'Analyze schemas', but students only watch worked examples and never analyze a schema themselves. Two mismatches in the sample puts this at 3.",
+            "strategy_assessment_coherence": "Week 8 mirrors well: students build in class, then build on the assessment. Week 5 is internally consistent: lecture on hook syntax, then a quiz on hook syntax. Week 11 has a major surprise. Students only saw worked examples, then must analyze an unseen schema, a task they never practiced. Because of that Week 11 gap the pair scores 3. Week 5 is not penalised here because its instruction and assessment agree. Its miss is recorded under dimensions 1 and 3.",
+            "objective_assessment_coherence": "Two of the three sampled modules match. Week 8 asks for a build and assesses a build to the same written specification. Week 11 states 'analyze' and assesses analysis on an unseen schema, so verb, Bloom level and DoK all match. Week 5 is a clear mismatch. The objective is 'Apply ... in a real application' (Apply, DoK 2-3), but a multiple-choice quiz on hook syntax tests recall (DoK 1). One mismatch in the sample keeps this above 3. The cap is not triggered.",
+            "coverage_completeness": "Each sampled module has an objective, instruction and assessment, and no sampled instruction is orphaned. A blueprint is trivially derivable for the samples. Gaps: only three modules are shown, so coverage of the other weeks cannot be verified. There is no explicit blueprint or table of specifications. The Week 5 and Week 11 instruction does not actually practice the stated behaviors, so coverage there is nominal.",
+            "vertical_alignment": "The outline builds logically: fundamentals, then React, then Node/Express, then databases and integration, then a capstone that requires all three layers. Each phase lists the previous one as its prerequisite, and the capstone is a whole-task integration. This is close to a 4C/ID-style progression. Evidence is at outline level only. There is no detail on how later modules extend, rather than repeat, earlier content, and no whole-task practice appears before Week 12. Because of that this is a 4 and not a 5.",
+            "discipline_alignment": "Programme outcomes are mapped to the published 'Junior Developer Readiness' framework, which is aligned with hiring partner job descriptions. This is a named external framework with explicit linkage. The mapping shown is at programme-outcome level only. The artifact does not show each unit or lesson objective (such as Weeks 5, 8 and 11) traced up to a framework item, so this is a 4."
+          },
+          "judge_stated_overall": 3.67,
+          "stated_overall_disagrees": false,
+          "drift": -0.13,
+          "whole_number_overall": false
+        }
+      ]
+    }
+  ]
+}
