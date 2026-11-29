@@ -17,9 +17,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 ### Changed
 - `STATUS.md` rows are short and link to the validation log. Rows that mixed finished work with open items are split: the finished part is marked `tested`, and two new `open` rows hold what is left ("Pipeline orchestrator", "Edge cases still to settle").
 - The check that a case does not send the judge the same text twice now runs for every case; it skipped cases with no dimension-level expected scores (archetype 01).
-
-### Known
-- Archetype 10 edge case `bad_01_bloom_drift` still has evaluator-voice lines in its artifact. The new check found them. The case carries a `lint_exempt` note and is listed as open in `STATUS.md`; it is not rewritten here because a rewrite changes what the judge is sent.
+- Archetype 10 edge case `bad_01_bloom_drift`: the artifact is now the module outline alone. The new check had found evaluator-voice lines in it (labels such as "(Remember)", and lines listing what the module lacks). They are in `reviewer_notes`, the facts they carried are stated as the outline states them, and the case no longer carries a `lint_exempt` note. No expected score changed. Archetype 10 re-scored on 2026-11-29 at commit 18baf5e, three rounds on Claude Sonnet 5.5, judge v1.0.3 ([results](self-evaluations/edge_case_run_2026-11-29_archetype_10_bloom_drift_rewrite_sonnet_5_5.json)): 6, 6 and 6 of 6 within tolerance, no errors; mean drift -0.14, -0.14, -0.12; mean absolute drift 0.19, 0.14, 0.17. `bad_01_bloom_drift`: 2.00, 2.00 and 2.33 against 2.20 (1.83 in every round before the rewrite). `bad_03_assessment_without_instruction`: 2.00 in every round against 2.30; it was outside in one round of each of the two runs before. This was the first live run of `--rounds`.
 
 ## [3.6.1] - 2026-11-29
 
