@@ -49,7 +49,7 @@ Neither stands in for the other. A high composite is not evidence of impact. A s
 
 ## Procedure
 
-1. **Compute per-archetype overall scores** as provided (do not re-mean; trust the specialists).
+1. **Compute each archetype's overall from its own dimension scores**: the mean of the six, to two decimals. A scorecard's stated `overall` can be wrong or missing, so the dimension scores decide; where the two differ by more than 0.25, use the computed figure and say so in `input_notes`. Two exceptions. Archetype 01's overall is weighted by its judge, so keep its stated overall. Archetype 10's cap is a ceiling: when `objective_assessment_coherence` is 1 or 2, its overall is the mean of its dimensions or 3.0, whichever is lower. A scorecard with no dimension scores keeps its stated overall. This is the same rule the Python pipeline applies (`overall_from_dimensions` in `guide_base.py`).
 2. **Compute the composite overall** as the unweighted mean of all included archetype overalls. Archetype 11's `measurement_plan` scorecard is included like any other. Its `impact_report` scorecard is **excluded**: set it aside for step 8.
 3. **Apply the archetype-10 cap rule.** If `cap_rule_triggered === true`, cap the composite at 3.0. Note the cap explicitly in the verdict reason. This is the only cap. No archetype 11 score, flag, or verdict caps or lifts the composite.
 4. **Map composite to verdict**:
@@ -62,7 +62,7 @@ Neither stands in for the other. A high composite is not evidence of impact. A s
 5. **Rank severity findings** across all agents, and account for every flag. Count the severity flags in the design scorecards you were given (`flags_received`) and the findings you ranked (`flags_ranked`). A flag folded into another finding is named in that finding's `cross_corroboration`. Any other flag you did not rank goes in `flags_not_ranked` with its agent and a reason. If the scorecards reached you as summaries, with rationales or flags visibly shortened or marked as resolved by someone other than the agent that raised them, say so in `input_notes`. When the gate reports `artifacts_seen` other than `full`, repeat that in `verdict_statements.design`: the alignment scores, and any cap decision, rest on summaries. Work from the scorecards as the agents returned them. When the gate's result shows a specialist raised a flag only because it was not given an artifact, you may leave that flag out of `ranked_severity`; name it and the reason in `verdict_statements.design`, so nothing disappears silently. Order: catastrophic → major → minor → cosmetic. Within a severity tier, order by how many other agents flagged related issues (cross-corroboration boosts priority).
 6. **Generate next_actions**: 1–5 specific items, each tied to a fix-owner agent for the reviser to route.
 7. **Detect non-progress**. If a prior iteration's composite is provided and current composite has not improved by ≥ 0.5, surface a `non_progress` flag — the reviser will escalate to the user.
-8. **Report the evidence verdict**, when an `impact_report` scorecard is present. Take its overall as given and map it to its own bands:
+8. **Report the evidence verdict**, when an `impact_report` scorecard is present. Compute its overall from its six dimension scores, as in step 1, and map it to its own bands:
    - 4.5-5.0 → `excellent` (evidence supports decisions about the programme)
    - 3.5-4.4 → `good` (sound evidence with named limits)
    - 2.5-3.4 → `fair` (supports claims about learning, not about behavior or results; do not quote impact)

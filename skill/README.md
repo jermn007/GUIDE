@@ -2,7 +2,7 @@
 
 This folder packages [GUIDE](../) as a [Claude skill](https://docs.claude.com/en/docs/claude-code/skills) and an installable Claude Code plugin. The skill exposes GUIDE's 11 archetypes and 66 dimensions as reference-driven workflows for **designing** instructional content and **evaluating** existing artifacts. The plugin additionally bundles a **14-agent ADDIE pipeline** that orchestrates those archetypes end-to-end (see [Agent pipeline](#agent-pipeline-plugin)).
 
-Version: **3.6.0** (tracks the GUIDE framework version one-to-one).
+Version: **3.6.1** (tracks the GUIDE framework version one-to-one).
 
 ## Contents
 
@@ -172,7 +172,7 @@ The script replaces everything from "Archetype 01" to "Severity Flagging" with a
 
 ## Versioning
 
-Skill and plugin versions track the GUIDE framework version (currently 3.6.0). When bumping GUIDE:
+Skill and plugin versions track the GUIDE framework version (currently 3.6.1). When bumping GUIDE:
 
 1. Update `GUIDE_VERSION` in `build_skill.py`.
 2. Update `version` in `guide-instructional-design/package.json`. Keep that file to the plain npm fields it has now: the Claude directory refuses a plugin whose `package.json` carries custom fields.

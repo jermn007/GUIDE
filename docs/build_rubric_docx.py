@@ -450,6 +450,9 @@ def stamp_cover(doc) -> None:
 
 
 FRONT_MATTER_SWAPS = {
+    # Editions: every archetype cites Dick, Carey & Carey in the 7th edition (2009), the one that was read.
+    "Dick, Carey & Carey, 2015)": "Dick, Carey & Carey, 2009)",
+    "Dick, Carey & Carey Systematic Design (2015)": "Dick, Carey & Carey Systematic Design (2009)",
     "Configure a LangChain/LangSmith evaluation pipeline using the provided judge prompts":
         "Find the judge prompts and Python runners for each archetype in the GUIDE repository (archetypes/), "
         "for use in an automated evaluation pipeline",
@@ -583,8 +586,37 @@ def fix_calibration_overall(doc) -> None:
                     replace_in_paragraph(para, old, new)
 
 
+# Back-matter entries for editions no archetype cites any more; the editions that were read replace them.
+SUPERSEDED_REFERENCES = (
+    "Dick, W., Carey, L., & Carey, J.O. (2015)",
+    "Kubiszyn, T. & Borich, G.D. (2013)",
+)
+
+# Handoffs whose own reference lists are added to the back-matter list in full. Archetype 11 was written
+# after the hand-written list, so none of its sources were in it.
+REFERENCE_LIST_HANDOFFS = ("handoff_11_summative_evaluation.md",)
+
+
+def handoff_references(name: str) -> list[str]:
+    """The entries of a handoff's own reference list, without the reading notes that follow some of them."""
+    lines = (ARCHETYPES_DIR / name).read_text(encoding="utf-8").splitlines()
+    start = next(i for i, line in enumerate(lines) if line.startswith("#") and "References" in line)
+    refs = []
+    for line in lines[start:]:
+        if not re.match(r"- [A-Z].*\(\d{4}\)\. ", line):
+            continue
+        entry = line[2:].strip()
+        note = re.search(r"\. \([A-Z][a-z]", entry)   # e.g. ". (Chapter 12: ...)" after the publisher
+        if note:
+            entry = entry[:note.start() + 1]
+        refs.append(entry)
+    if not refs:
+        raise SystemExit(f"No reference entries found in {name}")
+    return refs
+
+
 def add_missing_references(doc) -> None:
-    """Insert EXTRA_REFERENCES into the back-matter list, in alphabetical order, once."""
+    """Insert EXTRA_REFERENCES and the listed handoffs' references into the back-matter list, alphabetically, once."""
     start = heading_element(doc, "References")
     entries = []
     el = start.getnext()
@@ -596,7 +628,11 @@ def add_missing_references(doc) -> None:
         el = el.getnext()
     if not entries:
         raise SystemExit("The References section has no entries")
-    for ref in EXTRA_REFERENCES:
+    for para in [e for e in entries if e.text.strip().startswith(SUPERSEDED_REFERENCES)]:
+        para._p.getparent().remove(para._p)
+        entries.remove(para)
+    wanted = EXTRA_REFERENCES + [r for name in REFERENCE_LIST_HANDOFFS for r in handoff_references(name)]
+    for ref in wanted:
         key = ref.split(")")[0].strip().lower()
         if any(e.text.strip().lower().startswith(key) for e in entries):
             continue
