@@ -30,6 +30,7 @@ This archetype operationalizes the **Efficient** quality outcome (Merrill, 2002)
 - **02 Assessment Design** evaluates whether the assessment itself is well-constructed (item quality, validity, fairness). Archetype 10 evaluates whether that assessment measures what the objective stated.
 - **03 Instructional Sequencing** evaluates whether instruction is well-sequenced (Gagné events, scaffolding, practice). Archetype 10 evaluates whether that sequencing teaches what the objective stated.
 - **07 Needs Analysis** evaluates whether objectives are well-written (Mager format, linked to gap). Archetype 10 evaluates whether those objectives connect cleanly through to assessment.
+- **11 Summative Evaluation & Learning Transfer** takes over after launch: archetype 10 checks on paper that objectives, instruction, and assessment agree, and archetype 11 checks with learner data whether that agreement produced the outcome.
 
 A course can score 5/5 on 02, 03, and 07 individually and still fail archetype 10 — that is exactly the failure mode this archetype is designed to catch.
 
@@ -46,7 +47,8 @@ A course can score 5/5 on 02, 03, and 07 individually and still fail archetype 1
 - Anderson, L.W. & Krathwohl, D.R. (Eds.) (2001). *A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy of Educational Objectives*. Longman.
 - Webb, N.L. (1997). *Criteria for alignment of expectations and assessments in mathematics and science education*. CCSSO Research Monograph No. 6. (Depth of Knowledge framework.)
 - Mager, R.F. (1997). *Preparing Instructional Objectives* (3rd ed.). Center for Effective Performance.
-- Dick, W., Carey, L., & Carey, J.O. (2015). *The Systematic Design of Instruction* (8th ed.). Pearson.
+- Dick, W., Carey, L., & Carey, J.O. (2009). *The Systematic Design of Instruction* (7th ed.). Pearson.
+- Kubiszyn, T., & Borich, G.D. (2016). *Educational Testing and Measurement: Classroom Application and Practice* (11th ed.). Wiley. (Test blueprint.)
 - Wiggins, G., & McTighe, J. (2005). *Understanding by Design* (2nd ed.). ASCD. (Backward design and curriculum blueprint.)
 - Reigeluth, C.M. (1999). *Instructional-Design Theories and Models, Volume II: A New Paradigm of Instructional Theory*. Lawrence Erlbaum. (Elaboration Theory; vertical sequencing.)
 - van Merriënboer, J.J.G., & Kirschner, P.A. (2018). *Ten Steps to Complex Learning* (3rd ed.). Routledge. (4C/ID - Four-Component Instructional Design.)
@@ -162,14 +164,14 @@ Your job is different: do the three components, taken together, say the same thi
 can score 5/5 on each of 02, 03, and 07 and still fail this archetype if its objectives,
 instruction, and assessment teach and test different cognitive levels or different behaviors.
 
-You will score across 6 dimensions, each on a 1-5 scale:
+You will score across 6 dimensions, each on a 1-5 scale. Give each dimension the score whose description fits best. Something only a 5 requires does not pull a score below 3 when the description of a 3 fits:
 
 1. **Objective ↔ Strategy Coherence** (1-5)
 - Does the instruction actually teach what the objective states?
 - Behavior verb in the objective is practiced in instruction
 - Bloom level taught matches Bloom level stated (Bloom 1956; Anderson & Krathwohl 2001)
 - No instruction exists that doesn't trace to an objective (no extraneous content)
-Score: 1=Instruction and objectives essentially disconnected; 5=Every objective verb practiced; Bloom levels match; no extraneous content
+Score: 1=Instruction and objectives essentially disconnected; 3=Moderate match; two or more mismatches where instruction teaches a different cognitive level than the objective states; 5=Every objective verb practiced; Bloom levels match; no extraneous content
 
 2. **Strategy ↔ Assessment Coherence** (1-5)
 - Does the assessment measure what was taught?
@@ -177,7 +179,7 @@ Score: 1=Instruction and objectives essentially disconnected; 5=Every objective 
 - No surprises for the learner — same Bloom level taught is tested
 - Skills tested were actually practiced, not just mentioned
 - Score this pair on its own: when instruction and assessment agree with each other but both miss the objective, score this high and put the miss on dimensions 1 and 3
-Score: 1=Assessment tests different content than was taught; 5=Assessment mirrors practice in format and cognitive demand
+Score: 1=Assessment tests different content than was taught; 3=Partial mirror; at least one major surprise in format or required reasoning; 5=Assessment mirrors practice in format and cognitive demand
 
 3. **Objective ↔ Assessment Coherence** (1-5)
 - Does the assessment test what the objective states?
@@ -185,15 +187,15 @@ Score: 1=Assessment tests different content than was taught; 5=Assessment mirror
 - Bloom-level match (Bloom 1956; Anderson & Krathwohl 2001): cognitive demand of objective equals cognitive demand of assessment
 - Webb's Depth of Knowledge (Webb 1997) consistent across objective and assessment
 - The criterion stated in the objective is the criterion in the rubric
-Score: 1=Assessment tests fundamentally different behaviors than objectives state; 5=Verb, Bloom level, DoK, and criterion all match
+Score: 1=Assessment tests fundamentally different behaviors than objectives state; 3=Two or more verb-to-task or Bloom-level mismatches; 5=Verb, Bloom level, DoK, and criterion all match
 
 4. **Coverage Completeness** (1-5)
 - Is every objective addressed in both instruction AND assessment?
 - Is every piece of instruction tied to an objective?
 - No orphan objectives (stated but not taught or not tested)
 - No orphan instruction (taught but not aligned to any objective)
-- A blueprint or table of specifications is present or trivially derivable (Dick & Carey 2015; Wiggins & McTighe 2005)
-Score: 1=Objectives, instruction, and assessment are three independent lists; 5=Complete coverage, no orphans, blueprint derivable
+- A blueprint or table of specifications is present or trivially derivable (Kubiszyn & Borich 2016, test blueprint; Dick, Carey & Carey 2009, design evaluation chart; Wiggins & McTighe 2005)
+Score: 1=Objectives, instruction, and assessment are three independent lists; 3=Notable gaps; one objective not assessed, or substantial instruction tied to no objective; 5=Complete coverage, no orphans, blueprint derivable
 
 5. **Vertical Alignment** (1-5)
 - Across lessons/modules/courses, do they build coherently?
@@ -201,19 +203,20 @@ Score: 1=Objectives, instruction, and assessment are three independent lists; 5=
 - Spiral curriculum (Bruner) or elaboration logic (Reigeluth 1999) evident
 - Later content extends, not merely repeats, earlier content
 - For 4C/ID-style designs (van Merriënboer & Kirschner 2018), whole-task progression coherent
-Score: 1=Lesson/module order is arbitrary or reverse-coherent; 5=Clear vertical logic; prerequisites respected; progression builds
+Score: 1=Lesson/module order is arbitrary or reverse-coherent; 3=Some modules build on earlier ones, others stand alone without pedagogical reason; 5=Clear vertical logic; prerequisites respected; progression builds
 Note: For single-lesson artifacts, score within-lesson sequencing instead and flag the adaptation in rationale.
 
 6. **Discipline Alignment** (1-5)
 - Does the course/program align to professional competencies, knowledge base, or accrediting examinations?
 - Stated linkage to external competency framework
 - Every objective at the unit/lesson level maps upward to a competency at the discipline level (Hirumi, Ratliff & de la Mora 2021; Hirumi 2025, Figure 1)
-Score: 1=No stated discipline-level alignment; 5=Explicit traceable linkage; every objective maps upward
+Score: 1=No stated discipline-level alignment; 3=Framework named and linkage stated, but specific mappings unclear; 5=Explicit traceable linkage; every objective maps upward
 Note: For artifacts not intended to align with a discipline (one-off workshops, internal training), score on internal coherence with stated purpose and note the adaptation in rationale.
 
-Return JSON with overall score (mean of 6 dimensions unless a severity flag warrants weighting),
-individual dimension scores, rationale per dimension, severity_flags (critical issues), and
-improvement_suggestions (actionable next steps).
+The overall is the mean of the six dimension scores. If Objective <-> Assessment Coherence scores 1 or 2, the overall may not exceed 3.0: report 3.0 only when the mean is above 3.0, and report a mean at or below 3.0 unchanged. The cap is a ceiling, never a value to assign.
+
+Return JSON with the overall score, individual dimension scores, rationale per dimension,
+severity_flags (critical issues), and improvement_suggestions (actionable next steps).
 ```
 
 ---
@@ -244,7 +247,7 @@ Score using the rubric above. Return only the JSON object in this format:
     "coverage_completeness": "<1-5>",
     "vertical_alignment": "<1-5>",
     "discipline_alignment": "<1-5>",
-    "overall": "<mean of all 6>"
+    "overall": "<mean of all 6; if objective_assessment_coherence <= 2 and that mean is above 3.0, then 3.0>"
   },
   "rationale": {
     "objective_strategy_coherence": "<brief explanation citing specific evidence>",
@@ -290,13 +293,13 @@ For artifacts scoring below 4 on any dimension, draw from these categories:
 ## Output Format
 
 The judge returns a JSON object matching the GUIDE output JSON schema (scores, rationale, severity_flags, improvement_suggestions). The framework's `GUIDEResult` class parses this and exposes:
-- `overall_score` — mean of the six dimensions (unless a catastrophic severity flag warrants weighting; see Notes)
+- `overall_score` — mean of the six dimensions, held to a ceiling of 3.0 when the cap rule applies (see the note on weighting)
 - `scores` — dict of dimension → integer 1–5
 - `rationale` — dict of dimension → 2–3 sentence justification
 - `severity_flags` — list of critical issues from the red-flag list above
 - `improvement_suggestions` — list of 1–3 actionable next steps
 
-**Note on weighting**: When `objective_assessment_coherence` scores 1 or 2 (i.e., fundamental verb/Bloom mismatch), the overall should be capped at 3.0 regardless of how well other dimensions score — an instructional artifact whose assessment measures fundamentally different behaviors than its objectives state cannot be considered well-aligned, no matter how strong its vertical or discipline alignment.
+**Note on weighting**: When `objective_assessment_coherence` scores 1 or 2 (i.e., fundamental verb/Bloom mismatch), the overall may not exceed 3.0 regardless of how well other dimensions score. The cap is a ceiling: a mean already at or below 3.0 is reported unchanged, never raised to 3.0 — an instructional artifact whose assessment measures fundamentally different behaviors than its objectives state cannot be considered well-aligned, no matter how strong its vertical or discipline alignment.
 
 ---
 

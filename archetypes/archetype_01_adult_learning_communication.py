@@ -22,7 +22,7 @@ Citation Sources:
     - Sweller, J. (1988). Cognitive Load During Problem Solving. Cognitive Science, 12(2), 257-285.
     - W3C WAI (2018). Web Content Accessibility Guidelines (WCAG) 2.1.
     - Nielsen, J. (1994). Severity Ratings for Usability Problems.
-    - Dick, W., Carey, L., & Carey, J.O. (2015). The Systematic Design of Instruction (8th ed.).
+    - Dick, W., Carey, L., & Carey, J.O. (2009). The Systematic Design of Instruction (7th ed.).
 
 Author: Jeremy Terhune
 Copyright 2026 Jeremy Terhune
@@ -47,7 +47,9 @@ concepts in a clear, friendly, and precise manner that is effective for adult le
 
 ## EVALUATION DIMENSIONS
 
-Score each dimension 1-5 using the criteria below. Then provide an overall score (1-5)
+Score each dimension 1-5 using the criteria below. Give each dimension the score whose
+description fits best. Something only a 5 requires does not pull a score below 3 when the
+description of a 3 fits. Then provide an overall score (1-5)
 that reflects the holistic quality, weighting accuracy and adult learning alignment
 most heavily.
 
@@ -115,7 +117,7 @@ need to learn.
 ---
 
 ### Dimension 4: ACCURACY & GROUNDING (RAG Alignment)
-Grounding: Dick, Carey & Carey (2015) emphasize that instructional content must be
+Grounding: Dick, Carey & Carey (2009) emphasize that instructional content must be
 validated against authoritative source material. In a RAG-based system, accuracy means
 the response faithfully reflects the retrieved source documents without hallucination,
 distortion, or unsupported extrapolation. This parallels the "golden answer" validation
@@ -225,5 +227,5 @@ register_archetype(
     system_prompt=JUDGE_SYSTEM_PROMPT,
     human_prompt=JUDGE_HUMAN_PROMPT,
     description="Evaluates AI assistant responses to learning professionals for tone, clarity, accuracy, accessibility, and respect for adult learners.",
-    version="1.1.0",
+    version="1.1.1",
 )

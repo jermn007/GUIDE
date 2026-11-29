@@ -3,14 +3,14 @@ message: "If you use GUIDE in research, teaching, or training, please cite it as
 type: software
 title: "GUIDE: Grounded Universal Instructional Design Evaluator"
 abstract: >-
-  A learning-science framework of 10 archetypes and 60 theory-grounded
+  A learning-science framework of 11 archetypes and 66 theory-grounded
   dimensions, mapped to the ADDIE lifecycle, for designing and evaluating
   instructional content with an LLM-as-a-judge.
 authors:
   - family-names: Terhune
     given-names: Jeremy
-version: 3.5.0
-date-released: 2026-11-13
+version: 3.6.0
+date-released: 2026-11-29
 # Zenodo concept DOI: covers every version and resolves to the latest one.
 doi: 10.5281/zenodo.22949871
 license: Apache-2.0

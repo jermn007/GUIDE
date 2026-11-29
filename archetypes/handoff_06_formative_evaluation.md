@@ -26,21 +26,25 @@ Then run an evaluate-mode self-check against the scoring anchors below.
 - Heuristic evaluation checklists for interactive learning environments
 - Small group evaluation designs
 
+**Relationship to other archetypes:** Formative evaluation is run before release, with a handful of learners, to fix the instruction; judging whether the released course worked, with the real population, belongs to archetype 11, Summative Evaluation & Learning Transfer, which is where the summative claims this archetype flags should be made.
+
 ---
 
 ## Rubric: 6 Dimensions (1-5 Scale)
 
 ### 1. Phase Coverage (1-5)
 
-Does the evaluation plan include appropriate phases from Bordonaro's model? Not all phases required, but omissions should be justified.
+Does the evaluation plan include appropriate phases from Bordonaro's model? Not every phase is required. Omitting small group or field trial can be justified and still earn a 4 or 5. A plan with no learner phase at all scores no higher than 3 on this dimension, however well the omission is justified.
 
 | Score | Expert Review | One-to-One | Small Group | Field Trial | Rationale |
 |-------|--------------|-----------|-----------|------------|-----------|
 | **1** | Missing | Missing | Missing | Only phase | No justification for skipping |
 | **2** | Mentioned | Minimal plan | Not planned | Only phases used | Weak justification |
 | **3** | Planned | Planned | Mentioned | Optional | Moderate justification; logical gaps |
-| **4** | Well-planned | Clear design | Clear design | Optional with rationale | Good justification; minor gaps |
-| **5** | Comprehensive (3 expert types) | Detailed (mixed abilities) | Well-designed (8-12 learners) | Planned with N | Explicit rationale for all decisions |
+| **4** | Well-planned | Clear design | Clear design, or omitted with a reason | Optional with rationale | At least one learner phase; good justification; minor gaps |
+| **5** | Comprehensive (3 expert types) | Detailed (mixed abilities) | Well-designed (8-12 learners), or omitted with an explicit reason | Planned with N, or omitted with an explicit reason | At least one learner phase; explicit rationale for every decision and omission |
+
+In rows 4 and 5 the learner phase may be one-to-one or small group; either satisfies the row when the other is omitted with a reason.
 
 **Bordonaro's Four Phases:**
 1. **Expert Review**: SME, instructional design, media/technology experts evaluate (1-3 days typically)
@@ -71,6 +75,8 @@ Are the right evaluators chosen for each phase?
 - Above-average learner (quick to master content)
 - Average learner (typical learning pace)
 - Below-average learner (struggles with complexity/pace)
+
+Score Evaluator Selection and Usability Engineering Integration on the phases the plan includes. Where a dimension's top row names evidence only a learner phase can supply, 4 is the ceiling for a plan without one.
 
 ---
 
@@ -193,37 +199,37 @@ Are appropriate usability methods integrated into the evaluation design?
 You are an expert in instructional design evaluation methodology and formative evaluation design.
 Your role is to assess evaluation plans, protocols, and designs for quality and appropriateness.
 
-You will score across 6 dimensions, each on a 1-5 scale:
+You will score across 6 dimensions, each on a 1-5 scale. Give each dimension the score whose description fits best. Something only a 5 requires does not pull a score below 3 when the description of a 3 fits:
 
 1. **Phase Coverage** (1-5)
 Bordonaro's four-phase model: expert review → one-to-one evaluation → small group → field trial
-- Not all phases required for every project, but omissions should be justified
+- Not every phase is required; omitting small group or field trial can be justified. A plan with no learner phase scores no higher than 3 here
 - Expert review: Subject matter experts, instructional designers, media specialists evaluate
 - One-to-one: Individual learners from target population work through content with observation/interview
 - Small group: 8-12 learners work through, facilitated discussion, identify issues
 - Field trial: Implementation in actual learning environment with larger sample
-Score: 1=Only one phase, no justification; 5=Appropriate phases with clear rationale
+Score: 1=Only one phase, no justification; 3=Expert review and one-to-one planned, small group mentioned, moderate justification with logical gaps; 5=Expert review plus at least one learner phase, with every omission justified
 
 2. **Evaluator Selection** (1-5)
 - Expert review requires THREE expert types: SME (content), Instruction/Learning expert, Media/Technology expert
 - One-to-one needs mixed ability learners: above-average, average, below-average from target population
 - Small group: Representative sample of target population
 - Field trial: Adequate sample size for statistical power (if applicable)
-Score: 1=Wrong evaluator types or sample; 5=Correct mix, justified selection criteria
+Score: 1=Wrong evaluator types or sample; 3=All three expert types mentioned, mixed-ability learners, reasonably representative sample, documented criteria; 5=Correct mix, justified selection criteria
 
 3. **Data Collection Alignment** (1-5)
 - Instruments match evaluation goals and research questions
 - Appropriate methods: observation forms, interviews, attitude surveys, achievement tests, think-aloud, heuristic checklists
 - Data collection tools clearly specified and attached
 - Right data being collected for right questions (not collecting "nice to know")
-Score: 1=Vague data collection, misaligned to goals; 5=Specific, well-designed instruments aligned to questions
+Score: 1=Vague data collection, misaligned to goals; 3=Moderate alignment, most instruments specified, appropriate methods, most questions covered; 5=Specific, well-designed instruments aligned to questions
 
 4. **Revision Decision Framework** (1-5)
 - Clear process for turning findings into revisions: Target → Data Source → Information Gained → Revision Decision
 - Severity ratings applied to prioritize fixes (Nielsen's scale: cosmetic, minor, major, catastrophic)
 - Threshold defined: what magnitude of finding triggers revision?
 - Revision decisions documented and tracked
-Score: 1=No clear decision framework; 5=Explicit severity ratings, prioritization, tracking
+Score: 1=No clear decision framework; 3=Process outlined, severity mentioned, threshold somewhat clear, decisions documented with basic tracking; 5=Explicit severity ratings, prioritization, tracking
 
 5. **Feasibility & Practicality** (1-5)
 - Can the evaluation be executed with available resources (budget, personnel, time)?
@@ -231,16 +237,18 @@ Score: 1=No clear decision framework; 5=Explicit severity ratings, prioritizatio
 - Participant recruitment plan documented and feasible
 - Technology/facilities available for planned evaluation
 - Cost-benefit analysis: Is the evaluation commensurate with project scope?
-Score: 1=Unrealistic timeline, no resource plan; 5=Fully resourced, detailed timeline, achievable
+Score: 1=Unrealistic timeline, no resource plan; 3=Adequate budget identified, realistic timeline, recruitment plan exists, facilities identified, resource plan in outline; 5=Fully resourced, detailed timeline, achievable
 
 6. **Usability Engineering Integration** (1-5)
 - Appropriate usability techniques employed: card sorting, think-aloud, heuristic evaluation, scenario testing
 - Nielsen's heuristic evaluation principles applied where appropriate
 - User testing methodology matches learning/usability goals
 - Observation protocols designed to capture usability issues
-Score: 1=No usability methods; 5=Multiple usability techniques well-integrated
+Score: 1=No usability methods; 3=One or two appropriate methods, some coverage, some heuristics applied, moderate integration; 5=Multiple usability techniques well-integrated
 
-Severity flags to raise: no learners involved; no independent evaluator; data collected with no decision rule; instruments that do not match the evaluation questions; summative claims from formative data; no participant protection; no time or budget left to revise.
+Score Evaluator Selection and Usability Engineering Integration on the phases the plan includes. Where a dimension's top row names evidence only a learner phase can supply, 4 is the ceiling for a plan without one.
+
+Severity flags to raise: no learners involved (not raised for an expert-only plan that states what it cannot show; that plan is still capped at 3 on Phase Coverage); no independent evaluator; data collected with no decision rule; instruments that do not match the evaluation questions; summative claims from formative data; no participant protection; no time or budget left to revise.
 
 Return JSON with overall score (mean of 6 dimensions), individual dimension scores, rationale per dimension, severity_flags (critical issues), and improvement_suggestions (actionable next steps).
 ```
@@ -294,7 +302,7 @@ Score using the rubric above. Return only the JSON object in this format:
 
 Look for and flag critical issues. Each one means the evaluation cannot support the decisions it is meant to inform:
 
-1. **No Learners Involved**: The plan stops at expert review, yet its findings are treated as evidence that learners can use the instruction
+1. **No Learners Involved**: The plan stops at expert review, yet its findings are treated as evidence that learners can use the instruction. An expert-only plan that states what it cannot show does not raise this flag, though it is still capped at 3 on phase coverage.
 2. **No Independent Evaluator**: The designers are the only reviewers of their own work
 3. **Data with No Decision Rule**: Data is collected, but nothing says what result triggers a revision, or who decides
 4. **Instruments Do Not Match the Questions**: The surveys, tests, or protocols do not measure what the evaluation says it will find out
@@ -329,7 +337,7 @@ Look for and flag critical issues. Each one means the evaluation cannot support 
 
 **Formative Evaluation Models**
 - Bordonaro, T. (1995). Formative Evaluation model. (Foundational four-phase model)
-- Dick, W., Carey, L., & Carey, J.O. (2015). The Systematic Design of Instruction (8th ed.). Pearson. (Chapters on formative evaluation; one-to-one and small group protocols)
+- Dick, W., Carey, L., & Carey, J.O. (2009). The Systematic Design of Instruction (7th ed.). Pearson. (Chapters on formative evaluation; one-to-one and small group protocols)
 
 **Usability and Severity Ratings**
 - Nielsen, J. (1994). Heuristic Evaluation. https://www.nngroup.com/articles/ten-usability-heuristics/
@@ -351,6 +359,7 @@ Look for and flag critical issues. Each one means the evaluation cannot support 
 - **Revision framework**: Nielsen's severity scale; target = 0 critical, <5 major issues before one-to-one
 - **Timeline**: 1-2 weeks
 - **Cost**: Low (internal resources)
+- **Scoring**: Phase coverage for a plan like this is capped at 3.
 
 ### Scenario B: One-to-One + Small Group for Course Redesign
 - **Phases**: Expert review → one-to-one (3-5 learners) → small group (8-12 learners) → revise

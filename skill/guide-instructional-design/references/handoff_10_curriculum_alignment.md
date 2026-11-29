@@ -30,6 +30,7 @@ This archetype operationalizes the **Efficient** quality outcome (Merrill, 2002)
 - **02 Assessment Design** evaluates whether the assessment itself is well-constructed (item quality, validity, fairness). Archetype 10 evaluates whether that assessment measures what the objective stated.
 - **03 Instructional Sequencing** evaluates whether instruction is well-sequenced (Gagné events, scaffolding, practice). Archetype 10 evaluates whether that sequencing teaches what the objective stated.
 - **07 Needs Analysis** evaluates whether objectives are well-written (Mager format, linked to gap). Archetype 10 evaluates whether those objectives connect cleanly through to assessment.
+- **11 Summative Evaluation & Learning Transfer** takes over after launch: archetype 10 checks on paper that objectives, instruction, and assessment agree, and archetype 11 checks with learner data whether that agreement produced the outcome.
 
 A course can score 5/5 on 02, 03, and 07 individually and still fail archetype 10 — that is exactly the failure mode this archetype is designed to catch.
 
@@ -46,7 +47,8 @@ A course can score 5/5 on 02, 03, and 07 individually and still fail archetype 1
 - Anderson, L.W. & Krathwohl, D.R. (Eds.) (2001). *A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy of Educational Objectives*. Longman.
 - Webb, N.L. (1997). *Criteria for alignment of expectations and assessments in mathematics and science education*. CCSSO Research Monograph No. 6. (Depth of Knowledge framework.)
 - Mager, R.F. (1997). *Preparing Instructional Objectives* (3rd ed.). Center for Effective Performance.
-- Dick, W., Carey, L., & Carey, J.O. (2015). *The Systematic Design of Instruction* (8th ed.). Pearson.
+- Dick, W., Carey, L., & Carey, J.O. (2009). *The Systematic Design of Instruction* (7th ed.). Pearson.
+- Kubiszyn, T., & Borich, G.D. (2016). *Educational Testing and Measurement: Classroom Application and Practice* (11th ed.). Wiley. (Test blueprint.)
 - Wiggins, G., & McTighe, J. (2005). *Understanding by Design* (2nd ed.). ASCD. (Backward design and curriculum blueprint.)
 - Reigeluth, C.M. (1999). *Instructional-Design Theories and Models, Volume II: A New Paradigm of Instructional Theory*. Lawrence Erlbaum. (Elaboration Theory; vertical sequencing.)
 - van Merriënboer, J.J.G., & Kirschner, P.A. (2018). *Ten Steps to Complex Learning* (3rd ed.). Routledge. (4C/ID - Four-Component Instructional Design.)
@@ -157,7 +159,7 @@ Return this shape when the user wants machine-readable output (scores are intege
     "coverage_completeness": "<1-5>",
     "vertical_alignment": "<1-5>",
     "discipline_alignment": "<1-5>",
-    "overall": "<mean of all 6>"
+    "overall": "<mean of all 6; if objective_assessment_coherence <= 2 and that mean is above 3.0, then 3.0>"
   },
   "rationale": {
     "objective_strategy_coherence": "<brief explanation citing specific evidence>",
@@ -203,13 +205,13 @@ For artifacts scoring below 4 on any dimension, draw from these categories:
 ## Output Format
 
 The judge returns a JSON object matching the GUIDE output JSON schema (scores, rationale, severity_flags, improvement_suggestions). The framework's `GUIDEResult` class parses this and exposes:
-- `overall_score` — mean of the six dimensions (unless a catastrophic severity flag warrants weighting; see Notes)
+- `overall_score` — mean of the six dimensions, held to a ceiling of 3.0 when the cap rule applies (see the note on weighting)
 - `scores` — dict of dimension → integer 1–5
 - `rationale` — dict of dimension → 2–3 sentence justification
 - `severity_flags` — list of critical issues from the red-flag list above
 - `improvement_suggestions` — list of 1–3 actionable next steps
 
-**Note on weighting**: When `objective_assessment_coherence` scores 1 or 2 (i.e., fundamental verb/Bloom mismatch), the overall should be capped at 3.0 regardless of how well other dimensions score — an instructional artifact whose assessment measures fundamentally different behaviors than its objectives state cannot be considered well-aligned, no matter how strong its vertical or discipline alignment.
+**Note on weighting**: When `objective_assessment_coherence` scores 1 or 2 (i.e., fundamental verb/Bloom mismatch), the overall may not exceed 3.0 regardless of how well other dimensions score. The cap is a ceiling: a mean already at or below 3.0 is reported unchanged, never raised to 3.0 — an instructional artifact whose assessment measures fundamentally different behaviors than its objectives state cannot be considered well-aligned, no matter how strong its vertical or discipline alignment.
 
 ---
 
@@ -237,4 +239,4 @@ The judge returns a JSON object matching the GUIDE output JSON schema (scores, r
 
 ---
 
-*Source: GUIDE - Grounded Universal Instructional Design Evaluator (v3.5.0). Copyright 2026 Jeremy Terhune. Licensed under the Apache License, Version 2.0. Archetype 10 of 10 (the synthesis archetype). Skill edition: the judge prompts and Python-harness notes are omitted; the full model-agnostic handoff is `archetypes/handoff_10_curriculum_alignment.md` in the GUIDE repository.*
+*Source: GUIDE - Grounded Universal Instructional Design Evaluator (v3.6.0). Copyright 2026 Jeremy Terhune. Licensed under the Apache License, Version 2.0. Archetype 10 of 11 (the synthesis archetype). Skill edition: the judge prompts and Python-harness notes are omitted; the full model-agnostic handoff is `archetypes/handoff_10_curriculum_alignment.md` in the GUIDE repository.*

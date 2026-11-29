@@ -26,6 +26,8 @@ Then run an evaluate-mode self-check against the scoring anchors below.
 - Mager-format instructional objectives
 - Stakeholder alignment documentation for training projects
 
+**Relationship to other archetypes:** This archetype defines the performance gap and the measure that shows it; archetype 11, Summative Evaluation & Learning Transfer, checks after launch whether that same gap closed, using that same measure.
+
 ---
 
 ## Rubric: 6 Dimensions (1-5 Scale)
@@ -217,7 +219,7 @@ Return this shape when the user wants machine-readable output (scores are intege
 - Kaufman, R. & Valentine, G. (1999). Operational Processes for Needs Assessment. *Training & Development*, 53(7), 20-27.
 
 **Instructional Design**
-- Dick, W., Carey, L., & Carey, J.O. (2015). *The Systematic Design of Instruction* (8th ed.). Pearson.
+- Dick, W., Carey, L., & Carey, J.O. (2009). *The Systematic Design of Instruction* (7th ed.). Pearson.
 - Mager, R.F. (1997). *Preparing Instructional Objectives* (3rd ed.). Center for Effective Performance.
 
 **Learning Transfer**
@@ -248,4 +250,4 @@ Return this shape when the user wants machine-readable output (scores are intege
 
 ---
 
-*Source: GUIDE - Grounded Universal Instructional Design Evaluator (v3.5.0). Copyright 2026 Jeremy Terhune. Licensed under the Apache License, Version 2.0. Archetype 07 of 10. Skill edition: the judge prompts and Python-harness notes are omitted; the full model-agnostic handoff is `archetypes/handoff_07_needs_analysis.md` in the GUIDE repository.*
+*Source: GUIDE - Grounded Universal Instructional Design Evaluator (v3.6.0). Copyright 2026 Jeremy Terhune. Licensed under the Apache License, Version 2.0. Archetype 07 of 11. Skill edition: the judge prompts and Python-harness notes are omitted; the full model-agnostic handoff is `archetypes/handoff_07_needs_analysis.md` in the GUIDE repository.*

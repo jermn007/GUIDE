@@ -24,6 +24,8 @@ Then run an evaluate-mode self-check against the scoring anchors below.
 - Learning pathway design review
 - Curriculum mapping against Gagné's Nine Events
 
+**Relationship to other archetypes:** Transfer & Retention Design scores what the instruction itself does for transfer (practice in varied contexts and spaced review inside the course); the workplace conditions outside the instruction (the manager's role, the opportunity to use the skill, follow-up after the last session) and whether transfer was measured are scored by archetype 11, Summative Evaluation & Learning Transfer.
+
 ---
 
 ## Evaluation Dimensions
@@ -78,6 +80,8 @@ Events may be reordered; score on whether each one is present, not on strict Gag
 - **3**: Sequence attempts progression but some items out of order; prerequisite analysis partial.
 - **2**: Sequence unclear; several items illogically placed.
 - **1**: Disorganized; no apparent sequence; major prerequisite violations.
+
+Pacing counts here in one respect only: whether the time allotted to each segment is plausible for what it asks of learners. Implausible timing lowers this score by at most one row. How long attention can be held belongs to archetype 09.
 
 ### Scaffolding & Gradual Release
 - **5**: Clear three-phase plan: initial support, guided practice, independent practice. Worked examples precede independent problems (Merrill).
@@ -162,7 +166,7 @@ When scoring < 4 on any dimension:
 
 ## References
 
-- Dick, W., Carey, L., & Carey, J.O. (2015). *The Systematic Design of Instruction* (8th ed.). Pearson.
+- Dick, W., Carey, L., & Carey, J.O. (2009). *The Systematic Design of Instruction* (7th ed.). Pearson.
 - Gagné, R.M., Wager, W.W., Golas, K.C., & Keller, J.M. (2005). *Principles of Instructional Design* (5th ed.). Wadsworth/Thomson Learning.
 - Keller, J.M. (1987). Development and Use of the ARCS Model of Instructional Design. *Journal of Instructional Development*, 10(3), 2-10.
 - Keller, J.M. (2010). *Motivational Design for Learning and Performance: The ARCS Model Approach*. Springer.
@@ -171,4 +175,4 @@ When scoring < 4 on any dimension:
 
 ---
 
-*Source: GUIDE - Grounded Universal Instructional Design Evaluator (v3.5.0). Copyright 2026 Jeremy Terhune. Licensed under the Apache License, Version 2.0. Archetype 03 of 10. Skill edition: the judge prompts and Python-harness notes are omitted; the full model-agnostic handoff is `archetypes/handoff_03_instructional_sequencing.md` in the GUIDE repository.*
+*Source: GUIDE - Grounded Universal Instructional Design Evaluator (v3.6.0). Copyright 2026 Jeremy Terhune. Licensed under the Apache License, Version 2.0. Archetype 03 of 11. Skill edition: the judge prompts and Python-harness notes are omitted; the full model-agnostic handoff is `archetypes/handoff_03_instructional_sequencing.md` in the GUIDE repository.*

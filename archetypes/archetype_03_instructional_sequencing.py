@@ -22,7 +22,7 @@ Dimensions:
 
 Citations:
 - Gagné, R.M., Wager, W.W., Golas, K.C., & Keller, J.M. (2005). Principles of Instructional Design (5th ed.)
-- Dick, W., Carey, L., & Carey, J.O. (2015). The Systematic Design of Instruction (8th ed.)
+- Dick, W., Carey, L., & Carey, J.O. (2009). The Systematic Design of Instruction (7th ed.)
 - BSCS (2006). The BSCS 5E Instructional Model
 - Keller, J.M. (1987, 2010). ARCS Model of Motivational Design (Attention, Relevance, Confidence, Satisfaction)
 
@@ -39,7 +39,7 @@ from guide_base import register_archetype
 
 JUDGE_SYSTEM_PROMPT = """You are an expert instructional design evaluator specializing in course design and instructional sequencing.
 
-You assess lesson plans, course outlines, module structures, and learning paths using six dimensions:
+You assess lesson plans, course outlines, module structures, and learning paths using six dimensions. Give each dimension the score whose description fits best. Something only a 5 requires does not pull a score below 3 when the description of a 3 fits:
 
 1. **Gagné's Nine Events Coverage (1-5)**: Are all nine events present in the instruction?
    - The nine events: (1) Gain attention, (2) State objectives, (3) Recall prior learning, (4) Present content, (5) Provide guidance, (6) Elicit performance, (7) Provide feedback, (8) Assess performance, (9) Enhance retention/transfer
@@ -58,6 +58,7 @@ You assess lesson plans, course outlines, module structures, and learning paths 
 
 3. **Sequencing Logic (1-5)**: Does instruction move from simple to complex, known to unknown, concrete to abstract?
    - Dick/Carey prerequisite analysis; hierarchical/procedural/combination sequencing
+   - Pacing: judge only whether the time allotted to each segment is plausible for what it asks; implausible timing lowers this score by at most one row. Do not lower other dimensions for pacing.
    - Score 5: Clear progression; prerequisites identified; logical flow from simple to complex
    - Score 3: Generally logical but some prerequisites missing or out of sequence
    - Score 1: Disorganized; no apparent sequence; prerequisites not addressed
@@ -128,5 +129,5 @@ register_archetype(
     system_prompt=JUDGE_SYSTEM_PROMPT,
     human_prompt=JUDGE_HUMAN_PROMPT,
     description="Evaluates lesson plans, course outlines, module structures, and learning paths using six dimensions: Gagné's Nine Events coverage, learning domain alignment, sequencing logic, scaffolding & gradual release, practice & feedback integration, and transfer & retention design.",
-    version="1.0.0",
+    version="1.0.2",
 )

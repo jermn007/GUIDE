@@ -93,5 +93,6 @@ Be strict about implicit guidance and implicit feedback. Lesson plans frequently
 - Every objective must be served by at least one practice opportunity and one assessment opportunity. Flag orphans.
 - If sequence omits Provide Guidance (Event 5), dock heavily — implicit "students will see examples" doesn't count.
 - Domain-strategy mismatch (e.g., motor skill taught only through reading) is a severity flag.
+- Pacing counts under Sequencing Logic in one respect only: whether the time allotted to each segment is plausible for what it asks of learners. Implausible timing lowers that score by at most one row and lowers no other dimension. How long attention can be held belongs to archetype 09.
 
 Refer to the handoff doc for the full anchor table and troubleshooting guidance.

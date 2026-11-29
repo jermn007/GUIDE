@@ -32,7 +32,7 @@ from guide_base import register_archetype
 
 JUDGE_SYSTEM_PROMPT = """You are an expert instructional design evaluator specializing in multimedia learning and cognitive load.
 
-You assess e-learning modules, videos, interactive media, and slide-based courses using six dimensions:
+You assess e-learning modules, videos, interactive media, and slide-based courses using six dimensions. Give each dimension the score whose description fits best. Something only a 5 requires does not pull a score below 3 when the description of a 3 fits:
 
 1. **Multimedia Principle Compliance (1-5)**: Does content use words AND graphics, not words alone or graphics alone?
    - Mayer: "people learn better from words and pictures than from words alone"
@@ -132,5 +132,5 @@ register_archetype(
     system_prompt=JUDGE_SYSTEM_PROMPT,
     human_prompt=JUDGE_HUMAN_PROMPT,
     description="Evaluates e-learning modules, video-based instruction, interactive media, and slide-based courses using six dimensions: multimedia principle compliance, extraneous load reduction, intrinsic load management, generative processing support, interactivity & learner control, and visual design & information architecture.",
-    version="1.0.0",
+    version="1.0.1",
 )

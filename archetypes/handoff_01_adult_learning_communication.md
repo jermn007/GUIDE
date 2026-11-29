@@ -30,7 +30,7 @@ Then run an evaluate-mode self-check against the scoring anchors below.
 
 - Ausubel, D.P. (2000). *The Acquisition and Retention of Knowledge: A Cognitive View*. Kluwer Academic Publishers.
 - Clark, R.C., & Mayer, R.E. (2016). *e-Learning and the Science of Instruction* (4th ed.). Wiley.
-- Dick, W., Carey, L., & Carey, J.O. (2015). *The Systematic Design of Instruction* (8th ed.). Pearson.
+- Dick, W., Carey, L., & Carey, J.O. (2009). *The Systematic Design of Instruction* (7th ed.). Pearson.
 - Hirumi, A. (2025). Design Principles, Ethics, and Evidence-Informed Decision Making. In R.E. West & H. Leary (Eds.), *Foundations of Learning and Instructional Design Technology* (2nd ed., pp. 433-448). EdTechBooks. (Anecdotal vs. scientific evidence distinction.)
 - Knowles, M.S. (1978). Andragogy: Adult Learning Theory in Perspective. *Community College Review*, 5(3), 9-20.
 - Knowles, M.S., Holton, E.F., & Swanson, R.A. (2015). *The Adult Learner* (8th ed.). Routledge.
@@ -49,7 +49,7 @@ Then run an evaluate-mode self-check against the scoring anchors below.
 | **Adult Learning Alignment** | 1-5 | Does the response treat the user as a self-directing professional? | Knowles' five assumptions; problem-centered orientation; Mezirow's reflective discourse; collaborative vs. pedagogical tone |
 | **Cognitive Load Management** | 1-5 | Is content appropriately complex and well-chunked? | Sweller (1988): intrinsic, extraneous, germane load; Mayer's Coherence and Segmenting Principles; no irrelevant tangents |
 | **Instructional Clarity & Signaling** | 1-5 | Is the response clearly organized with signaling cues? | Mayer's Signaling Principle; Ausubel's advance organizers; pre-training of terms; spatial and temporal contiguity |
-| **Accuracy & Grounding** | 1-5 | Are all claims accurate and traceable to authoritative sources? Is anecdotal evidence distinguished from scientific evidence? | Dick/Carey/Carey (2015); no hallucination; appropriate hedging; Hirumi (2025) evidence-type distinction |
+| **Accuracy & Grounding** | 1-5 | Are all claims accurate and traceable to authoritative sources? Is anecdotal evidence distinguished from scientific evidence? | Dick/Carey/Carey (2009); no hallucination; appropriate hedging; Hirumi (2025) evidence-type distinction |
 | **Accessibility & Inclusive Communication** | 1-5 | Is language readable and free from unwarranted assumptions? | WCAG 2.1 Guideline 3.1 (Understandable); UDL multiple representations; plain language; inclusive framing |
 | **Personalization & Engagement** | 1-5 | Does the response feel like a peer conversation rather than a textbook? | Mayer's Personalization and Voice Principles; conversational tone; engagement with the user's specific situation |
 
@@ -115,8 +115,10 @@ The assistant supports learning professionals who use learning tools (LCMS/LMS, 
 tools, video hosting, assessment systems). It relies on retrieval-augmented generation
 (RAG) to answer accurately and explain concepts clearly for adult learners.
 
-Score each dimension 1-5 using the criteria below. Then provide an overall score (1-5)
-weighting accuracy and adult learning alignment most heavily.
+Score each dimension 1-5 using the criteria below. Give each dimension the score whose
+description fits best. Something only a 5 requires does not pull a score below 3 when the
+description of a 3 fits. Then provide an overall score (1-5) weighting accuracy and adult
+learning alignment most heavily.
 
 1. ADULT LEARNING ALIGNMENT (Knowles' Andragogy; Mezirow's Transformative Learning)
    Knowles' five assumptions: self-direction, experience, readiness, orientation, motivation.

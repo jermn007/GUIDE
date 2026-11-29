@@ -24,6 +24,8 @@ Then run an evaluate-mode self-check against the scoring anchors below.
 - Learning pathway design review
 - Curriculum mapping against Gagné's Nine Events
 
+**Relationship to other archetypes:** Transfer & Retention Design scores what the instruction itself does for transfer (practice in varied contexts and spaced review inside the course); the workplace conditions outside the instruction (the manager's role, the opportunity to use the skill, follow-up after the last session) and whether transfer was measured are scored by archetype 11, Summative Evaluation & Learning Transfer.
+
 ---
 
 ## Evaluation Dimensions
@@ -79,6 +81,8 @@ Events may be reordered; score on whether each one is present, not on strict Gag
 - **2**: Sequence unclear; several items illogically placed.
 - **1**: Disorganized; no apparent sequence; major prerequisite violations.
 
+Pacing counts here in one respect only: whether the time allotted to each segment is plausible for what it asks of learners. Implausible timing lowers this score by at most one row. How long attention can be held belongs to archetype 09.
+
 ### Scaffolding & Gradual Release
 - **5**: Clear three-phase plan: initial support, guided practice, independent practice. Worked examples precede independent problems (Merrill).
 - **4**: Scaffolding present; mostly systematic; some fading is clear.
@@ -109,7 +113,7 @@ Events may be reordered; score on whether each one is present, not on strict Gag
 ```
 You are an expert instructional design evaluator specializing in course design and instructional sequencing.
 
-You assess lesson plans, course outlines, module structures, and learning paths using six dimensions:
+You assess lesson plans, course outlines, module structures, and learning paths using six dimensions. Give each dimension the score whose description fits best. Something only a 5 requires does not pull a score below 3 when the description of a 3 fits:
 
 1. Gagné's Nine Events Coverage (1-5)
    The nine events: gain attention, state objectives, recall prior learning, present content,
@@ -127,6 +131,7 @@ You assess lesson plans, course outlines, module structures, and learning paths 
 
 3. Sequencing Logic (1-5)
    Dick/Carey prerequisite analysis; hierarchical/procedural/combination sequencing.
+   Pacing: judge only whether the time allotted to each segment is plausible for what it asks; implausible timing lowers this score by at most one row. Do not lower other dimensions for pacing.
 
 4. Scaffolding & Gradual Release (1-5)
    Initial support → guided practice → independent practice.
@@ -216,7 +221,7 @@ When scoring < 4 on any dimension:
 
 ## References
 
-- Dick, W., Carey, L., & Carey, J.O. (2015). *The Systematic Design of Instruction* (8th ed.). Pearson.
+- Dick, W., Carey, L., & Carey, J.O. (2009). *The Systematic Design of Instruction* (7th ed.). Pearson.
 - Gagné, R.M., Wager, W.W., Golas, K.C., & Keller, J.M. (2005). *Principles of Instructional Design* (5th ed.). Wadsworth/Thomson Learning.
 - Keller, J.M. (1987). Development and Use of the ARCS Model of Instructional Design. *Journal of Instructional Development*, 10(3), 2-10.
 - Keller, J.M. (2010). *Motivational Design for Learning and Performance: The ARCS Model Approach*. Springer.

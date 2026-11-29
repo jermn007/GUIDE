@@ -54,19 +54,17 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
 import guide_registry  # noqa: E402,F401  (importing registers the archetypes)
-from guide_base import GUIDEResult, _REGISTRY, evaluate_standalone, get_archetype  # noqa: E402
+from guide_base import (  # noqa: E402
+    GUIDEResult, WEIGHTED_ARCHETYPES, _REGISTRY, evaluate_standalone, get_archetype, overall_from_dimensions,
+)
 from test_judge_schemas import dimension_keys  # noqa: E402
 
 ARCHETYPES_DIR = os.path.join(HERE, "archetypes")
 DEFAULT_MODEL = "claude-sonnet-5-5"
 # How far a stated overall may sit from the mean of its own dimension scores.
 OVERALL_SLACK = 0.25
-# Archetype 10 caps the overall at 3.0 when this dimension scores 1 or 2.
-CAP_ARCHETYPE = "curriculum_alignment"
-CAP_DIMENSION = "objective_assessment_coherence"
-CAP_VALUE = 3.0
-# Archetype 01's overall is weighted, not a plain mean, so its stated overalls are not checked.
-WEIGHTED_ARCHETYPES = {"adult_learning_communication"}
+# Archetype 10's cap and archetype 01's weighted overall are defined once, in guide_base
+# (overall_from_dimensions). Archetype 01's stated overalls are not checked against a mean.
 NON_SCORE_KEYS = {"overall", "rationale", "severity_flags"}
 
 
@@ -105,9 +103,7 @@ def expected_overall(archetype: str, case: dict) -> float | None:
     dims = expected_dimensions(case)
     if not dims:
         return None
-    mean = sum(dims.values()) / len(dims)
-    if archetype == CAP_ARCHETYPE and dims.get(CAP_DIMENSION, 5) <= 2:
-        mean = min(mean, CAP_VALUE)
+    mean = overall_from_dimensions(archetype, dims)
     return round(mean, 2)
 
 
@@ -142,19 +138,32 @@ def check_file(path: str) -> list[str]:
             problems.append(f"{fname} {cid}: scores must be whole numbers 1-5, got {bad}")
             continue
         stated = (case.get("expected_scores") or {}).get("overall")
+        user_input, output, _, _ = case_text(case)
+        if not output.strip():
+            problems.append(f"{fname} {cid}: no artifact to send (artifact, output, or description)")
+        elif user_input.strip() == output.strip():
+            problems.append(f"{fname} {cid}: the judge would be sent the same text as input and as output")
         if stated is not None and archetype not in WEIGHTED_ARCHETYPES:
-            mean = sum(dims.values()) / len(dims)
-            if archetype == CAP_ARCHETYPE and dims.get(CAP_DIMENSION, 5) <= 2:
-                mean = min(mean, CAP_VALUE)
+            mean = overall_from_dimensions(archetype, dims)
             if abs(mean - float(stated)) > OVERALL_SLACK:
                 problems.append(f"{fname} {cid}: stated overall {stated} is not the mean of its dimensions ({mean:.2f})")
     return problems
 
 
+# What the judge is given as the input when a case holds only an artifact.
+ARTIFACT_ONLY_INPUT = "N/A. The artifact to evaluate is given below, under OUTPUT / RESPONSE TO EVALUATE."
+
+
 def case_text(case: dict) -> tuple[str, str, str, str]:
-    """Return (input, output, context, reference) for the judge from any case shape."""
-    user_input = case.get("input") or case.get("description") or case.get("title") or ""
+    """Return (input, output, context, reference) for the judge from any case shape.
+
+    A case holds its artifact in "artifact" or "output", with the request in "input"; there,
+    "description" is a summary for maintainers and is not sent. The cases of archetypes 05 to 09
+    hold the artifact in "description" and have no request, so the artifact is sent once, as the
+    output, with a neutral input. A case's "title" is never sent: titles state the verdict.
+    """
     output = case.get("artifact") or case.get("output") or case.get("description") or ""
+    user_input = case.get("input") or ARTIFACT_ONLY_INPUT
     context = case.get("context") or "N/A"
     if not isinstance(context, str):
         context = json.dumps(context, ensure_ascii=False)
@@ -198,11 +207,13 @@ def score_case(archetype: str, case: dict, model: str, backend: str) -> dict:
         row["error"] = str(exc)
         return row
     scores = {k: v for k, v in result.scores.items() if k != "overall" and isinstance(v, (int, float))}
-    got = result.scores.get("overall")
-    if not isinstance(got, (int, float)):
-        got = sum(scores.values()) / max(len(scores), 1)
+    stated = result.scores.get("overall")
+    got = overall_from_dimensions(archetype, scores, stated)
     row.update(judge_overall=round(float(got), 2), judge_scores=scores, severity_flags=result.severity_flags,
                rationale=result.rationale)
+    if isinstance(stated, (int, float)):
+        row["judge_stated_overall"] = round(float(stated), 2)
+        row["stated_overall_disagrees"] = abs(float(stated) - float(got)) > OVERALL_SLACK
     if want is not None:
         row["drift"] = round(float(got) - want, 2)
         # A case that expects only a whole-number overall (no dimension scores) cannot be matched
@@ -235,7 +246,8 @@ def run_live(paths: list[str], model: str, tolerance: float, backend: str, jobs:
             else:
                 verdict = "ok   " if within(row, tolerance) else "DRIFT"
                 print(f"  {verdict} {cid}: expected {row['expected_overall']:.2f}, "
-                      f"judge {row['judge_overall']:.2f} ({row['drift']:+.2f})")
+                      f"judge {row['judge_overall']:.2f} ({row['drift']:+.2f})"
+                      + (f"  [judge stated {row['judge_stated_overall']:.2f}]" if row.get("stated_overall_disagrees") else ""))
                 for key, exp in row["expected_scores"].items():
                     act = row["judge_scores"].get(key)
                     if isinstance(act, (int, float)) and abs(act - exp) >= 2:

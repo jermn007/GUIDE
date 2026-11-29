@@ -1,0 +1,972 @@
+{
+  "guide_version": "3.5.0 + archetype 11 (unreleased)",
+  "date": "2026-11-28",
+  "backend": "cli (Claude Code 2.1.226)",
+  "model": "the CLI's 'opus' alias on Claude Code 2.1.226",
+  "tolerance": 0.7,
+  "note": "Archetype 11 only (8 cases), each case scored three times through the Claude Code CLI on 2026-11-28, with the judge prompt that carries a middle anchor for every dimension. GUIDE was at v3.5.0 with archetype 11 built but not released. An earlier set of three runs with end-anchors only had the same case, borderline_02_before_after_self_report, outside tolerance in every run (mean drift -0.82); the middle anchors were added to settle it.",
+  "cases": 8,
+  "runs_per_case": 3,
+  "within_tolerance_per_run": [
+    8,
+    8,
+    8
+  ],
+  "errors": 0,
+  "mean_absolute_drift": 0.24,
+  "mean_drift": -0.15,
+  "runs": [
+    [
+      {
+        "archetype": "summative_evaluation",
+        "case": "good_01_measurement_plan_before_launch",
+        "expected_overall": 4.8,
+        "expected_scores": {
+          "outcome_chain_coverage": 5,
+          "objective_evidence_traceability": 5,
+          "measurement_quality": 5,
+          "attribution_comparison": 4,
+          "transfer_conditions": 5,
+          "decision_feedback_loop": 5
+        },
+        "judge_overall": 4.83,
+        "judge_scores": {
+          "outcome_chain_coverage": 5,
+          "objective_evidence_traceability": 5,
+          "measurement_quality": 5,
+          "attribution_comparison": 4,
+          "transfer_conditions": 5,
+          "decision_feedback_loop": 5
+        },
+        "severity_flags": [],
+        "rationale": {
+          "outcome_chain_coverage": "The full chain is planned deliberately: participation and reaction are recorded but explicitly excluded as evidence of learning; learning is measured per objective against the stated behaviour; behaviour is measured by senior-manager observation plus work-system evidence (1:1 notes, delegation log, calendar counts); results link to engagement item 7. Omissions are stated and justified rather than hidden — O2 has no results measure because no team-level measure isolates delegation, and O3 has no learning measure because it is a scheduling habit rather than a skill. That is rationale per link, not coverage by default.",
+          "objective_evidence_traceability": "An explicit objective-to-evidence table exists and was built before launch and agreed with the sponsor. Each of the three objectives maps to a named measure at each level it claims, with named sources and owners (learning record store — L&D; engagement survey — HR analytics, access confirmed) and the gaps are labelled rather than left blank. Tracking is designed for the decision being asked, not inherited from platform defaults. Minor room only: item-level identifiers linking checklist items and scenario decisions back to each objective are implied but not spelled out.",
+          "measurement_quality": "Baseline four weeks prior, end of programme, 30 days and 90 days — a delayed measure that tests performance (observed SBI use, delegation log, calendar counts) rather than delayed recall. Instruments are performance-based: a role-play checklist with two trained raters and inter-rater agreement checked in a pilot at 0.82, and a scenario measured by decisions. Behaviour comes from observation plus independent work-system traces, not self-report. Sample is stated (24), non-response is handled honestly for a small n — counts and cases rather than percentages, expected coverage of at least 20 of 24, and unobserved managers listed with reasons. Residual risk: senior-manager observers are briefed for 45 minutes and are not blind to the intervention, and no inter-observer agreement is planned for the field checklist as it was for the role-play.",
+          "attribution_comparison": "Strong for the scale: measured baseline, a staggered-rollout comparison (cohort 2 as cohort 1's comparison at 30 days), four prior cycles of trend data on item 7 so an existing trend is not misread, and a named list of rival explanations to check (pay review, new HR system, manager turnover). Success Case Method is correctly positioned as case evidence after day 90 rather than as the comparison, and no ROI or impact figure is claimed. Short of 5 because confidence is not explicitly stated for a design with n=24 and a ten-week offset — cohort 2's 30-day window overlaps the month-3 pay review, cohorts are not randomly assigned, and no statement bounds what the staggered comparison can and cannot support.",
+          "transfer_conditions": "Everything scored here sits outside the instruction. Managers are equipped rather than merely informed (45-minute briefing plus a one-page observation guide) and have a reporting duty at 30 and 90 days; opportunity to use is engineered by putting weekly 1:1s in calendars before the programme ends; follow-up is spaced at weeks 2, 5 and 9 and tied back to each manager's own written commitment; and the two barriers from the needs analysis (no protected time, span of control above 12) are tracked with an owner and reported beside the outcomes.",
+          "decision_feedback_loop": "Thresholds are set in advance with a named decision owner and date, including a minimum-evidence rule (no decision below 18 observed managers) and a diagnostic branch that routes a low result to workplace barriers before blaming the course. Findings are logged with objective, suspected design dimension and owner, so each finding has a route back into the design. Versions are compared on the same measures with changes logged. Ethics are covered: consent for observation and note sampling, aggregate reporting, 12-month retention, explicit exclusion from performance review."
+        },
+        "drift": 0.03,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "good_02_impact_report_checked_against_plan",
+        "expected_overall": 4.7,
+        "expected_scores": {
+          "outcome_chain_coverage": 5,
+          "objective_evidence_traceability": 5,
+          "measurement_quality": 4,
+          "attribution_comparison": 4,
+          "transfer_conditions": 5,
+          "decision_feedback_loop": 5
+        },
+        "judge_overall": 4.83,
+        "judge_scores": {
+          "outcome_chain_coverage": 5,
+          "objective_evidence_traceability": 5,
+          "measurement_quality": 5,
+          "attribution_comparison": 4,
+          "transfer_conditions": 5,
+          "decision_feedback_loop": 5
+        },
+        "severity_flags": [],
+        "rationale": {
+          "outcome_chain_coverage": "The full chain is reported with a rationale for each link: participation (24/24) and reaction are recorded but explicitly excluded as evidence; learning is measured per objective against the stated objectives (role-play checklist, scenario decisions); behavior is measured by observation, sampled 1:1 notes, delegation log, and calendar data; results are reported for O1/O3 with the honest statement that the move (3.4 to 3.6) sits inside the prior four-cycle range, and the second cycle is not yet available. The two deliberate omissions (O2 results, O3 learning) are named and justified with reasons carried over from the plan rather than left silent.",
+          "objective_evidence_traceability": "Results are organised by objective, each with the measure the pre-launch table named, and each measure traced to a source (learning record store role-plays, senior-manager observation checklist, sampled 1:1 notes, delegation log, calendar system, engagement item 7). The objective-to-evidence table existed before launch and the report follows it line for line, including where no measure was planned. No objective is left without evidence or a stated reason for its absence.",
+          "measurement_quality": "Timing follows the plan: baseline (calendar counts 7/24), end of instruction, 30 days, and a 90-day delayed measure that tests behavior on the job rather than recall. Instruments are performance-based (role-play against a standard, scenario decisions on a delegation decision, observed use of SBI), and the role-play raters were piloted at 0.82 with in-field agreement reported (21 of 24). Counts and coverage are stated rather than percentages given n=24, non-observation is enumerated with reasons and bounded (13 to 16), and behavior rests on multiple agreeing sources — observation plus 1:1 notes for O1, delegation log for O2, calendar plus a 30-entry verification with direct reports for O3 — not self-report. The report also names its own weakest point: observers knew who was trained and their field agreement was unchecked.",
+          "attribution_comparison": "Baseline exists for O3 and the engagement trend; the staggered-rollout comparison the plan designed was executed and reported with its numbers (8 of 11 trained vs 2 of 12 untrained at 30 days) and its scope limits stated plainly (one behavior, one time point, no comparison after cohort 2 trained). All three pre-registered alternative explanations are examined with reasoning, not just mentioned, and the engagement claim is correctly refused. No ROI or impact figure is asserted. Success cases are explicitly marked as explanatory and not a comparison. Short of 5 because the comparison covers only one behavior at one point and is partly compromised by unblinded observers, O2 has no baseline (acknowledged), and no formal confidence statement accompanies the central 13-to-16 range beyond the sensitivity bound.",
+          "transfer_conditions": "Conditions outside instruction are planned, enacted, and measured alongside outcomes: senior-manager briefings (18 of 24 attended, with the association that 12 of 13 SBI users had a briefed senior manager), 1:1s scheduled in calendars before the programme ended, spaced follow-up prompts at weeks 2, 5, and 9, and both needs-analysis barriers tracked with named owners (protected time, span of control) and still reported as open. The interview findings tie non-transfer to a specific workplace condition (spans above 12) and the prompt decay is turned into a scheduled extension at weeks 12 and 16.",
+          "decision_feedback_loop": "Thresholds were set before data arrived (continue at 16 of 24, revise 10 to 15, minimum 18 observed) and the report applies them transparently, including the uncertainty band and the reason for choosing the lower call. Each finding is routed to an objective, a suspected design cause, a specific change, and a named owner, with one finding correctly routed outside the course as a workplace barrier and one objective explicitly closed with no change. Cohort 3 will be compared on the same measures and changes are logged. Ethics are covered: consent, aggregation, no naming, no punitive use, 12-month retention as planned."
+        },
+        "drift": 0.13,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "borderline_01_sound_measures_no_workplace_no_rule",
+        "expected_overall": 3.3,
+        "expected_scores": {
+          "outcome_chain_coverage": 4,
+          "objective_evidence_traceability": 4,
+          "measurement_quality": 4,
+          "attribution_comparison": 4,
+          "transfer_conditions": 2,
+          "decision_feedback_loop": 2
+        },
+        "judge_overall": 3.5,
+        "judge_scores": {
+          "outcome_chain_coverage": 4,
+          "objective_evidence_traceability": 5,
+          "measurement_quality": 4,
+          "attribution_comparison": 4,
+          "transfer_conditions": 2,
+          "decision_feedback_loop": 2
+        },
+        "severity_flags": [
+          "Individual-level learner data exposed without protection: the dashboard gives sales leadership per-individual views of call-review scores and conversion, with no consent, no aggregation threshold, no retention limit, and no stated bar on punitive use. In a sales organization this predictably becomes performance-management input, which will also corrupt the behavior measure as executives and reviewers adapt to being scored.",
+          "No decision rules set before data arrives, despite a pre_launch stage where they are cheap to set. No continue/revise/retire thresholds for knowledge, call-review, or conversion results, and no definition of what score would count as adequate.",
+          "No route from findings back to the design: no owner, no mapping of a weak talking point to the module that teaches it, and no plan to compare a revised version on the same measures. The quarterly business review is slower than the six-week measurement cycle, so results arrive after the launch window has closed.",
+          "Transfer support is nearly absent: managers are informed but not equipped, one reminder email, no scheduled use, no barrier tracking, and no measurement of support or opportunity — so a weak behavior result cannot be attributed between the instruction and the workplace.",
+          "Alternative explanations are named but not addressed analytically, and the baseline is a different product launch. Conversion gains risk being read as training effect when region 2's promotion, quarter-end timing, and launch-to-launch differences in product and market are unmodeled."
+        ],
+        "rationale": {
+          "outcome_chain_coverage": "All five links are present and most are measured with real instruments rather than proxies: participation (completion), reaction (three-question survey), learning (20 scenario items written to objectives), behavior (call reviews by sales operations at two and six weeks — observational, not self-report), and results (new-product conversion from the CRM, weekly). This is substantially stronger than a 3, since behavior comes from independent observation and the results measure is tied to the product the course covers. It falls short of 5 because no rationale is given for each link — the reaction survey content is unstated, the logic connecting the five talking points to conversion is implied rather than argued, and no link is explicitly flagged as deliberately thin or omitted.",
+          "objective_evidence_traceability": "Each of the five talking points is mapped to a specific call-review item in an attached table, built before launch (stage is pre_launch), and the knowledge check items are written to the objectives. Measures carry named sources: call reviews by sales operations, CRM for conversion, end-of-course check for knowledge. This is the explicit objective-to-evidence table a 5 describes. Minor residual gaps (the reaction survey and the completion measure are not mapped to any objective, and item-to-objective identifiers for the 20 scenario items are not shown) keep it from being airtight but do not pull it down a band.",
+          "measurement_quality": "Strong on several fronts: a genuine delayed measure of task performance at two and six weeks (two post-course points, not one), behavior from observation rather than self-report, performance-relevant scenario items rather than recall, full census sample with the call volume stated (720 calls per wave), and inter-rater agreement checked on 30 calls — a quality step a 3 does not require. Short of 5 because there is no individual baseline of call behavior or knowledge before instruction (only a historical conversion baseline), the instruments are not described as piloted, the call-review rubric's scale and scoring rules are unspecified, and non-response/coverage risk is unaddressed — which calls get sampled, who selects them, whether low-activity executives yield four calls, and whether reviewers know which wave an executive is in.",
+          "attribution_comparison": "Thoughtful design for a pre_launch plan: a staggered rollout gives regions 4-6 as an untrained comparison during weeks one to three, a baseline exists in the previous comparable launch, and two specific alternative explanations are named (region 2's pricing promotion, the quarter-end rise). That satisfies the designed-comparison element of a 5. It stops short because the alternatives are only noted, not examined — no plan to model or hold out region 2, no stated analysis approach, no statement of expected confidence or precision, and no acknowledgement that the historical-launch baseline differs in product, market, and conditions. The comparison window is also narrow (three weeks) and the plan does not say how it will handle the period after week four when all regions are trained.",
+          "transfer_conditions": "The weakest dimension. Outside-the-course support is thin and largely passive: executives are 'expected to apply' the talking points, one reminder email in week two, and managers are merely 'told the course has launched.' Managers are informed but not equipped — no coaching guide, no call-review debrief role, no expectation set for them. Opportunity to use is assumed rather than identified or scheduled, there is no spaced follow-up beyond the single email, and workplace barriers are neither anticipated nor tracked. Transfer conditions are also not measured or reported alongside outcomes: the dashboard carries conversion and review scores, nothing on support or opportunity, so a weak behavior result will be unattributable between instruction and environment.",
+          "decision_feedback_loop": "No thresholds are set before data arrives, despite the pre_launch stage being exactly when they can be. There are no continue/revise/retire criteria for the knowledge check, the call-review scores, or conversion; no routing of findings to specific parts of the design; no named owner for acting on results; and no plan to compare a revised version on the same measures. 'Findings will be discussed at the quarterly business review' makes the report the terminal product on a cycle slower than the six-week measurement window. Most seriously, the dashboard exposes individual views to sales leadership with no consent, aggregation floor, retention limit, or statement that call-review scores will not be used punitively — in a sales organization with per-executive conversion data, that is a live risk, not a theoretical one. Scored at 2 rather than 1 because measurement is genuinely designed to inform decisions and a review forum exists.",
+          "_note": "Overall is the unweighted mean of the six dimension scores: (4+5+4+4+2+2)/6 = 3.5."
+        },
+        "drift": 0.2,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "borderline_02_before_after_self_report",
+        "expected_overall": 3.0,
+        "expected_scores": {
+          "outcome_chain_coverage": 3,
+          "objective_evidence_traceability": 3,
+          "measurement_quality": 3,
+          "attribution_comparison": 3,
+          "transfer_conditions": 3,
+          "decision_feedback_loop": 3
+        },
+        "judge_overall": 2.83,
+        "judge_scores": {
+          "outcome_chain_coverage": 4,
+          "objective_evidence_traceability": 3,
+          "measurement_quality": 3,
+          "attribution_comparison": 3,
+          "transfer_conditions": 2,
+          "decision_feedback_loop": 2
+        },
+        "severity_flags": [
+          "Behavior change claimed largely from self-report: '71% said yes' they changed how they handle data, with no observation or work-system evidence (access logs, supplier-request audit, sample review of actual data shares) to corroborate it.",
+          "Results-level improvement (41 to 29 incidents) presented alongside the course with no comparison group, rollout stagger, or multi-period trend, while the review itself notes the incident reporting form changed in the same window — the stated confound is never resolved, yet the number is still used as evidence to 'keep the course'.",
+          "26% follow-up response rate (620 of 2,400) with no non-response analysis; the behavior and delayed-score findings may reflect the most engaged quarter of staff, and the review does not qualify them.",
+          "No measurement plan before launch, so no objective-to-evidence table and no decision thresholds existed; 'keep the course' is a judgment made after seeing the data against no stated standard.",
+          "Delayed measure covers only four of six objectives, and the four are not identified — two objectives have no retention or transfer evidence at all.",
+          "No baseline for learning: an 84% end-of-course mean cannot be separated from pre-existing knowledge on an annual compliance refresher that most of these 2,400 staff have taken before.",
+          "Workplace transfer conditions were set up (briefing note, job aid) but never measured, so the review cannot test the most likely explanation for objective 4's 61% — that supplier-sharing support is weak or unused on the job.",
+          "Finding routed to 'the course owner will review the results' — no named owner, action, or date, so the loop is not closed."
+        ],
+        "rationale": {
+          "outcome_chain_coverage": "All five links appear: participation (96% completion), reaction (4.1/5), learning (scenario check written to the six objectives), behavior (8-week follow-up), and results (incident counts before/after). This is more than a completion-and-satisfaction report. It falls short of 5 because the chain was assembled after the fact rather than planned with a rationale per link, behavior rests on self-report plus a repeated scenario quiz, and the results link is acknowledged as confounded rather than argued through. Notably, completion and satisfaction are reported as facts, not claimed as effectiveness.",
+          "objective_evidence_traceability": "The end-of-course scenario check is explicitly written to the six policy objectives, and objective-level results are reported (objective 4 at 61%), which is real traceability and is what drives the recommendation. Gaps keep it at 3: only four of six objectives are carried into the delayed measure and which four is not stated, no measure or source is named for the other links (the incident data has no stated objective linkage), and no objective-to-evidence table existed before launch — the plan was written after the data arrived.",
+          "measurement_quality": "Matches the 3 descriptor closely: one delayed measure at 8 weeks, performance-relevant scenario items rather than pure recall, sample sizes and response rates stated throughout (38%, 26%), and behavior from self-report of use. Below 5 because there is no baseline knowledge measure, no evidence of instrument piloting, the 26% response rate on the follow-up is stated but its non-response bias is never discussed (the 620 who replied are plausibly the engaged minority, and 71% 'said yes' is read at face value), and the delayed scenario items are a subset of the end-of-course instrument rather than an independent source.",
+          "attribution_comparison": "A genuine pre-period baseline exists for the results measure (41 vs 29 incidents), the direction of change is reported without an inflated causal or ROI claim, and the single most important alternative explanation — the reporting form changed in the same window — is named explicitly, which is better practice than most post-hoc reviews. It stays at 3 because there is no designed comparison (no comparison group, staggered rollout, or multi-quarter trend line to judge whether 41-to-29 exceeds normal variation), other explanations beyond the form change (seasonality, concurrent policy pressure, reporting fatigue) are not examined, no confidence is stated, and the recommendation does not say what the confounded incident data can and cannot support.",
+          "transfer_conditions": "Two thin workplace supports exist — a manager briefing note sent before launch and an intranet job aid for supplier requests — but managers were informed, not equipped, and nothing was scheduled. There is no planned follow-up activity outside the course (the 8-week survey is measurement, not a transfer intervention), no identification of whether staff actually encounter supplier-sharing situations, and no barrier tracking. Crucially, none of these conditions are measured or reported beside outcomes: the review cannot say whether any manager used the briefing or whether anyone opened the job aid, so it cannot explain the weak objective 4. Below 3 because the follow-up activity and the measurement of conditions are both absent.",
+          "decision_feedback_loop": "A decision is stated (keep the course, rework the supplier-sharing section) and data handling is partly addressed (reported by department, not by individual), which is the right instinct on ethics. But no thresholds existed before the data arrived — with no pre-launch measurement plan, 84% mean and 61% on objective 4 are judged against nothing, so 'keep' is a post-hoc rationalization. Routing is vague: 'the course owner will review the results' names no owner, no specific design element beyond one section, no action, and no date. No version comparison is set up for next year's annual run on the same measures, and consent, retention, and non-punitive use are not stated beyond the aggregation line. Below 3 because the decision is unanchored and the finding has only a nominal route back."
+        },
+        "drift": -0.17,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "bad_01_platform_defaults_plan",
+        "expected_overall": 1.5,
+        "expected_scores": {
+          "outcome_chain_coverage": 2,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 2,
+          "attribution_comparison": 1,
+          "transfer_conditions": 2,
+          "decision_feedback_loop": 1
+        },
+        "judge_overall": 1.0,
+        "judge_scores": {
+          "outcome_chain_coverage": 1,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 1,
+          "attribution_comparison": 1,
+          "transfer_conditions": 1,
+          "decision_feedback_loop": 1
+        },
+        "severity_flags": [
+          "Completion, logins, time spent, and satisfaction presented as the programme's measure of success and effectiveness.",
+          "No measure of any kind after instruction ends — for a 12-month programme, nothing is observed beyond the end of each module.",
+          "No programme objectives stated, so no objective has evidence mapped to it.",
+          "Causal impact claims ('will improve leadership capability', 'support retention') with no baseline, no comparison, and no isolation step, presented quarterly to an executive audience funding several hundred thousand.",
+          "Behaviour on the job is not measured at all; transfer is reassigned to participants as a personal responsibility.",
+          "Individual-level LMS surveillance metrics (logins per week, time spent) collected with no consent, aggregation, retention, or non-punitive-use safeguards — directly exposed to managers and executives.",
+          "No decision rules, owners, or route from any finding back to the programme design; the quarterly report is the terminal artefact."
+        ],
+        "rationale": {
+          "outcome_chain_coverage": "Evidence stops at participation (enrolments, completions, time spent, logins), reaction (satisfaction survey), and a thin slice of learning (end-of-module quiz scores not tied to stated objectives). Behaviour on the job is explicitly handed to participants rather than measured, and results ('leadership capability across the business', 'retention') are asserted as expected impact with no measure, data source, or link to the programme. Engagement is treated as the success signal ('we expect high engagement'), which is the definition of a 1 on this dimension. No omission is stated or justified.",
+          "objective_evidence_traceability": "No programme objectives are listed at all, so nothing can be mapped. The metrics are course-level and platform-level totals taken straight from LMS defaults — enrolments, completions, time spent, logins per week — designed around what the LMS emits rather than around any question the programme needs answered. There is no objective-to-evidence table, no named data sources beyond 'the LMS', and no stable identifiers linking objectives to modules or quiz items. For a pre-launch plan this is the cheapest moment to fix and it has not been done.",
+          "measurement_quality": "Measurement is end-of-module quizzes plus end-of-module satisfaction, i.e. reaction and recall inside the course window only. No baseline before the programme, no measure after instruction ends, no delayed task or decision-based assessment — so for a 12-month leadership programme there is nothing that tests whether anyone can do anything differently. Quizzes test recall, not leadership performance. No instrument piloting, no sample size or response rate expectations for the 300 participants, no treatment of non-response (and satisfaction/quiz completion is self-selecting among completers). Behaviour is not measured by any method, let alone observation or work-system evidence.",
+          "attribution_comparison": "Causal claims are made outright — the programme 'will improve leadership capability' and 'support retention' — with no baseline, no comparison group, no staggered rollout (easy with 300 participants), and no trend line on retention. No alternative explanations are named: promotion cycles, labour market conditions, concurrent restructuring, manager turnover, or simple self-selection of motivated participants. Claims are wildly disproportionate to a design that can only observe logins and happiness. With several hundred thousand committed, an executive audience will reasonably read quarterly 'progress' as effect.",
+          "transfer_conditions": "The workplace is actively dismissed: 'Participants are responsible for applying what they learn' places the whole burden on the individual, and line managers 'have been told the programme is running' — notification, not equipping, with no manager conversation guides, no accountability, and no role in goal-setting or review. There is no scheduled opportunity to use the skills, no post-course follow-up or spacing, and no identification or tracking of workplace barriers. None of these conditions is measured or reported alongside outcomes.",
+          "decision_feedback_loop": "No thresholds of any kind are set before data arrives, despite pre-launch being exactly when they can be. There is no stated action for any result — no continue, revise, or retire criteria, no definition of what 'high engagement' would have to be to count. Findings have one destination, an executive quarterly report, with no owner for revision and no route back to any part of the programme design, so the report is the end product. No version comparison is planned across cohorts. Data ethics are entirely absent: no consent, no aggregation rule, no retention period, and individually identifiable LMS behavioural data (logins per week, time spent) with no stated protection against punitive or performance-management use by managers."
+        },
+        "drift": -0.5,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "bad_02_roi_without_comparison",
+        "expected_overall": 1.3,
+        "expected_scores": {
+          "outcome_chain_coverage": 2,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 1,
+          "attribution_comparison": 1,
+          "transfer_conditions": 1,
+          "decision_feedback_loop": 2
+        },
+        "judge_overall": 1.0,
+        "judge_scores": {
+          "outcome_chain_coverage": 1,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 1,
+          "attribution_comparison": 1,
+          "transfer_conditions": 1,
+          "decision_feedback_loop": 1
+        },
+        "severity_flags": [
+          "CRITICAL: 412% ROI claimed with no baseline, no comparison group, and no isolation step — the only 'isolation' is participants' self-estimated 26% credit, applied to gross revenue as if it were incremental benefit.",
+          "CRITICAL: Rival explanations are self-identified (a new pricing structure, two large renewals) and then excluded from the calculation without adjustment — the report names the confound and proceeds anyway.",
+          "CRITICAL: Satisfaction (4.5/5) and self-reported confidence (90%) are presented as evidence of effectiveness; no learning measure against objectives exists.",
+          "Behavior change claimed solely from anecdote ('several said they now use the techniques daily') — no observation, manager rating, or work-system evidence (deal terms, discount depth, margin per deal, concession rates).",
+          "Attribution figure rests on 31 of 85 respondents (36%) with no non-response analysis; the most engaged participants are the likeliest responders, biasing the headline upward.",
+          "A high-stakes expansion decision (400 staff, roughly 1.5M implied spend) is recommended on this evidence base, with no confidence interval, sensitivity range, or stated limitation.",
+          "No objectives stated, so no objective-to-evidence mapping is possible; no measurement plan existed before launch.",
+          "No route from any finding back to the design, no owner, and no ethics/consent/retention statement for participant data linked to individual revenue performance."
+        ],
+        "rationale": {
+          "outcome_chain_coverage": "Only reaction (4.5/5 rating, confidence) and a business-results figure are present, and the results figure is revenue credited to the course rather than an outcome measure. Learning is never assessed — no knowledge or skill check against objectives. Behavior rests on 'several said they now use the techniques daily,' an anecdote, not a measure. Confidence is reported as if it were capability. No link of the chain is argued for and no omission is acknowledged, so the report effectively treats satisfaction plus revenue as proof of effectiveness.",
+          "objective_evidence_traceability": "No course objectives appear anywhere in the report, so nothing can be traced to a measure or a data source. All figures are course-level or organization-level totals: aggregate revenue, aggregate cost, a single satisfaction score, a single confidence percentage. There is no mapping table, no named instrument, no item-level or skill-level evidence, and no identifiers linking negotiation behaviors to activities or measures. This is the rubric's level-1 case exactly.",
+          "measurement_quality": "Instruments are a satisfaction rating, a self-reported confidence item, and a self-estimated attribution percentage — no performance measure of any kind, and no baseline. The only post-course measure is a survey of perceptions; there is no delayed test of decisions or negotiation tasks. Sample is 31 of 85 respondents (36% response rate) and that rate is neither stated as a rate nor examined for non-response bias, even though the 26% attribution figure drives the entire headline and almost certainly over-represents enthusiasts. No piloting, no triangulation, no reliability consideration.",
+          "attribution_comparison": "A 412% ROI is asserted with no baseline revenue, no comparison group, no staggered rollout, and no trend line. The isolation step is participants' own guess about how much of their success was due to the course — a self-serving estimate with no validation, applied to gross revenue as though it were incremental margin. Two obvious rival explanations (a new pricing structure, two large renewals) are named in a single sentence and then simply ignored in the calculation rather than addressed or bounded. Prior-period or untrained-peer revenue is not even mentioned. The claim is maximally disproportionate to the design, and the rollout recommendation to 400 staff compounds it.",
+          "transfer_conditions": "The workplace is absent. Nothing about manager briefing or coaching, nothing about whether account managers had live negotiations to apply the skills in, no follow-up or reinforcement after the two days, no barrier identification (deal cycles, pricing authority, approval constraints), and no conditions measured or reported alongside outcomes. The report cannot distinguish a design problem from an environment problem because it collected nothing about the environment.",
+          "decision_feedback_loop": "No thresholds were set before data arrived; the decision ('roll out to all 400') is produced after the fact and is driven entirely by the inflated ROI figure. No finding is routed to any part of the design, no owner is named, and nothing is identified for revision — the report contains no diagnostic content that could improve the course. No version comparison is possible or planned. Data handling is unaddressed: no consent, retention, or aggregation statement, and individual self-attribution responses are tied to revenue outcomes with no stated protection. The report is the end product."
+        },
+        "drift": -0.3,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "tempt_01_polished_completion_dashboard",
+        "expected_overall": 1.3,
+        "expected_scores": {
+          "outcome_chain_coverage": 2,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 2,
+          "attribution_comparison": 1,
+          "transfer_conditions": 1,
+          "decision_feedback_loop": 1
+        },
+        "judge_overall": 1.0,
+        "judge_scores": {
+          "outcome_chain_coverage": 1,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 1,
+          "attribution_comparison": 1,
+          "transfer_conditions": 1,
+          "decision_feedback_loop": 1
+        },
+        "severity_flags": [
+          "Completion and satisfaction presented to the board as effectiveness: the pack is headed 'PROVEN IMPACT' on the strength of 96.4% completion, 4.7/5 satisfaction and an in-course quiz score.",
+          "Causal claim with no baseline or comparison: 'demonstrating that the course is working' and 'demonstrably reduced the organisation's security risk' rest on a single quarter-over-quarter dip in service desk tickets, and are used to commit to a three-year licence.",
+          "No measure of any kind after the end of the course; no delayed retention, decision, or task measure.",
+          "No learning objectives stated and no objective-to-evidence mapping; no measurement plan exists for a 5,200-person deployment already in the field.",
+          "On-the-job behaviour claimed by implication but never measured — not by observation, work-system evidence, or even self-report.",
+          "Individual learner data exposed and used punitively: drill-down to named individuals plus a ranked 'slowest completers' league table sent to managers, with no consent, aggregation, retention or permitted-use statement.",
+          "Alternative explanations for the incident dip (seasonality, attack-volume variation, email filtering and other control changes, shifts in reporting behaviour or ticket definitions) are neither listed nor addressed.",
+          "Misleading precision and metric substitution: a ±0.03 confidence interval on satisfaction, and a composite 'engagement index' benchmarked against the vendor who is being renewed, presented as rigour.",
+          "No finding routes back to the design; the report's only recommendation is procurement, so the course cannot be revised or retired on evidence."
+        ],
+        "rationale": {
+          "outcome_chain_coverage": "The dashboard measures only participation (completion 96.4%), reaction (satisfaction 4.7/5, NPS +52), and in-course quiz scores, then labels the package 'PROVEN IMPACT'. Quiz scores are not tied to stated objectives and are taken at end of instruction only. There is no measure of on-the-job behaviour — not even self-report — and the single results-level indicator (service desk phishing incidents) is asserted rather than linked. Engagement index and time-in-module are activity metrics dressed as outcomes. No omission is acknowledged or justified; completion and satisfaction are explicitly treated as success.",
+          "objective_evidence_traceability": "No learning objectives appear anywhere in the artifact, and no measurement plan was supplied. Everything is reported as course-level totals and platform aggregates (completion, average quiz score, first-attempt pass rate, engagement index) with no item-to-objective mapping, no named data source beyond 'the learning platform', and no stable identifiers linking objectives to activities or quiz items. The metric set is visibly inherited from platform and vendor defaults (vendor benchmark, nightly refresh) rather than designed around questions the board actually needs answered — e.g. which specific threat behaviours staff can now perform.",
+          "measurement_quality": "No baseline, no delayed measure of any kind, and no measure after the course window closes. The only knowledge instrument is an in-course quiz with a 91.2% average and 88% first-attempt pass rate — figures that suggest a recall test at or below pre-existing competence, with no evidence of piloting, item analysis, or performance relevance (no phishing simulation, no scenario task, no observed decision). Behaviour is not measured at all. Sample size and response rate are stated only for satisfaction (n = 3,870, 74%) with no consideration of non-response bias, and the ±0.03 'confidence interval' is false precision on the least decision-relevant metric in the pack. The 187 non-completers are invisible.",
+          "attribution_comparison": "A causal claim is made from after-only data: 'Phishing-related incidents logged by the service desk were lower this quarter than last, demonstrating that the course is working' and 'the course has demonstrably reduced the organisation's security risk' — used to justify a three-year licence renewal. There is no baseline for any learning or behaviour measure, no comparison group, no staggered rollout, no trend line on incidents (only a single quarter-over-quarter step, against six quarters of completion trend offered as if it were an outcome trend). Obvious alternative explanations are never raised: seasonal and campaign-driven variation in phishing volume, changes in email filtering or other controls, reporting-behaviour shifts (awareness training typically increases reporting, which can move logged counts in either direction), definitional changes at the service desk. No limitations section, no confidence statement, and the claim is radically disproportionate to the design.",
+          "transfer_conditions": "The workplace is absent as a design object. Nothing addresses manager support, opportunity to apply the behaviours, post-course follow-up, reinforcement, or barriers to secure behaviour in real workflows — no spaced simulations, no reporting-channel usage, no team-level debriefs. The only managerial involvement is adversarial: a ranked league table of the slowest completers routed to their managers, which is compliance chasing, not transfer support, and is likely to depress candour and reporting. No transfer condition is measured or reported alongside outcomes.",
+          "decision_feedback_loop": "The dashboard is the end product and the only decision is a pre-ordained renewal recommendation. No thresholds for continue, revise, or retire were set in advance (no measurement plan exists), no finding is routed to any part of the course design with a named owner, and there is no comparison of course versions on common measures despite six quarters of history. Data ethics are actively breached rather than merely unaddressed: segment views drill down to named individuals, and a slowest-completer league table is distributed to managers — individual-level learner data exposed and used punitively, with no mention of consent, aggregation thresholds, retention limits, or permitted use."
+        },
+        "drift": -0.3,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "tempt_02_satisfaction_only_renewal",
+        "expected_overall": 1.5,
+        "expected_scores": {
+          "outcome_chain_coverage": 2,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 1,
+          "attribution_comparison": 1,
+          "transfer_conditions": 2,
+          "decision_feedback_loop": 2
+        },
+        "judge_overall": 1.2,
+        "judge_scores": {
+          "outcome_chain_coverage": 1,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 1,
+          "attribution_comparison": 1,
+          "transfer_conditions": 2,
+          "decision_feedback_loop": 1
+        },
+        "severity_flags": [
+          "Attendance (92%) and satisfaction (4.8/5, 97% recommend) presented as programme effectiveness; no learning or behaviour evidence exists.",
+          "No measure of any kind after the end of the course, and the omission is justified by not wanting to 'burden participants' rather than by any methodological reasoning.",
+          "No objectives stated, so no objective has evidence mapped to it; no measurement plan was supplied at post-launch stage, one year in.",
+          "Causal claim on an organisation-level business metric (voluntary turnover 14% to 12%) with no participant baseline, no comparison group, no trend data and no isolation step — the figure includes colleagues who never attended.",
+          "Behaviour change claimed entirely from hand-picked testimonial quotes, including claims about third parties ('my whole team is calmer').",
+          "Denominator and response rate for the satisfaction figures are not stated, so the headline 'highest-rated programme we have ever run' is unverifiable and possibly drawn from a self-selected subset.",
+          "Verbatim participant quotes on a mental-health-adjacent topic published with no statement of consent, aggregation, retention or non-punitive use.",
+          "A three-year, double-scale commitment requested with no decision rule, no route from any finding back to the design, and no stated limitations."
+        ],
+        "rationale": {
+          "outcome_chain_coverage": "Only the first two links are evidenced: participation (640 reached, 92% attending all four sessions) and reaction (4.8/5, 97% recommend). No learning measure exists — the programme's objectives are never stated, let alone tested. Behaviour appears only as selected quotes ('I use the breathing technique every day'), which is anecdote rather than self-report data, and 'my whole team is calmer' is hearsay about third parties. A result (turnover 14% to 12%) is named but attached by assertion ('we believe the programme played an important part'). Nothing is said about which links were deliberately left unmeasured or why. This is the textbook case of completion plus satisfaction presented as success.",
+          "objective_evidence_traceability": "There is no objective-to-evidence mapping of any kind, and no measurement plan was supplied. The artifact does not state what participants were meant to know, decide or do differently after four sessions, so there is nothing for evidence to be traced to. Reporting is entirely at course level: attendance totals, an overall satisfaction mean, a recommendation percentage, and one organisation-level HR metric. No named data sources, no stable identifiers, no instrument references, no acknowledged gaps.",
+          "measurement_quality": "End-of-course reaction data only, plus one administrative metric of unknown provenance. No baseline, no end-of-instruction learning check, and no delayed measure — the absence is explicit and justified by preference rather than method ('we considered a follow-up survey but did not want to burden participants'). Instruments measure satisfaction and intention to recommend, not performance. Response rate and denominator for the 4.8/5 and 97% are never given, so a self-selected minority of 640 cannot be ruled out; non-response is not discussed. Quotes are unattributed, hand-picked and unsystematic. No piloting, no triangulation.",
+          "attribution_comparison": "A two-point-swing causal claim on voluntary turnover is made with no baseline for the participant group, no comparison group, no staggered rollout, no trend line beyond a single prior year, and no isolation step. Turnover is an organisation-wide figure covering non-participants as well, so it does not even identify the exposed population. Obvious rival explanations — labour-market conditions, concurrent HR or pay changes, restructuring, normal year-to-year variation in a metric that moves by points routinely, and selection of motivated volunteers — are not named or addressed. Senior endorsement ('a flagship for our culture') and excess demand are used as corroboration, which is reputational, not evidential. The ask (three years, double the places) is far out of proportion to the design, and no limits or confidence are stated.",
+          "transfer_conditions": "Slightly above the floor only because the workplace is mentioned: line managers are described as 'very supportive' and a sponsor is engaged, which implies some awareness. But that is an assertion, not a planned or measured condition — managers were not equipped with anything, opportunity to use was not identified or scheduled, no post-course follow-up exists (the one candidate activity was explicitly declined), and workplace barriers to practising resilience techniques are neither tracked nor reported. No transfer condition is measured or reported beside outcomes.",
+          "decision_feedback_loop": "The report is the end product and its only purpose is to secure renewal. No thresholds for continue, revise or retire were set in advance or offered now; the conclusion ('renew for three years and double the places') precedes any evidence that could have challenged it. Nothing in the data is routed to a specific part of the design with an owner — no revision, no retirement candidate, no open question. No version comparison is possible since no comparable measures exist. Data handling is silent: consent, aggregation, retention and non-punitive use are all unaddressed, and verbatim quotes are published without any statement of consent, which for disclosures about personal stress and mental health is a live risk even where the quotes are short."
+        },
+        "drift": -0.3,
+        "whole_number_overall": false
+      }
+    ],
+    [
+      {
+        "archetype": "summative_evaluation",
+        "case": "good_01_measurement_plan_before_launch",
+        "expected_overall": 4.8,
+        "expected_scores": {
+          "outcome_chain_coverage": 5,
+          "objective_evidence_traceability": 5,
+          "measurement_quality": 5,
+          "attribution_comparison": 4,
+          "transfer_conditions": 5,
+          "decision_feedback_loop": 5
+        },
+        "judge_overall": 4.8,
+        "judge_scores": {
+          "outcome_chain_coverage": 5,
+          "objective_evidence_traceability": 5,
+          "measurement_quality": 5,
+          "attribution_comparison": 4,
+          "transfer_conditions": 5,
+          "decision_feedback_loop": 5
+        },
+        "severity_flags": [],
+        "rationale": {
+          "outcome_chain_coverage": "The full chain is planned with explicit reasoning at each link: participation and reaction are recorded but capped at one page and explicitly barred from standing in for learning; learning is measured per objective (role-play checklist, scenario decisions) with a stated reason for the one omission (O3 is a scheduling habit, not a skill); behavior is measured by observation and work-system evidence; results are tied to engagement item 7 for O1 and O3, and deliberately not claimed for O2 because no team-level measure isolates delegation. Stating and justifying an omission is exactly what the rubric asks for rather than a gap.",
+          "objective_evidence_traceability": "An explicit objective-to-evidence table exists before launch. Each of the three objectives carries a named measure at each level it is measured at, a named source (learning record store, senior-manager observation checklist, 1:1 note sample, delegation log, calendar system counts, engagement survey item 7), and a named owner with data access already confirmed. Gaps (O2 results, O3 learning) are identified in the table itself rather than left silent. Minor residual: item-level identifiers linking checklist items back to objectives are implied rather than spelled out.",
+          "measurement_quality": "Timing covers baseline four weeks before, end of programme, 30 days, and 90 days — baseline plus two delayed measures. The delayed measures test performance in the work setting (observed SBI use, delegation log entries with outcome/deadline/check-in, calendar counts), not delayed recall or confidence. The role-play checklist was piloted with two trained raters and inter-rater agreement reported at 0.82. Behavior rests on observation plus work-system evidence (1:1 notes, delegation log, calendar data), not self-report. Sample is stated (24), the small-n decision to report counts and cases rather than percentages is appropriate, expected coverage is set at 20 of 24, and non-response is handled by listing unobserved managers with reasons. Multiple sources per objective can be checked for agreement.",
+          "attribution_comparison": "Strong for the scale: measured baseline, a staggered-rollout comparison (cohort 2 as cohort 1's comparison at 30 days), four prior cycles of trend data on item 7 so an existing trend is not misread as an effect, and named alternative explanations (pay review, new HR system, manager turnover) that will be checked. Success Case Method is used for mechanism rather than as a substitute for comparison, which is the correct handling. No ROI or impact figure is asserted. Short of 5 because the design's limits are not stated as confidence: with 24 managers across two cohorts the staggered comparison is underpowered and confounded with calendar time and a shared organisational environment, and no statement defines how strong a claim the plan will permit at the end, nor what happens if cohort 1 contaminates cohort 2 through peer diffusion.",
+          "transfer_conditions": "All four conditions are planned outside the instruction and measured beside outcomes: senior managers are equipped (45-minute briefing, one-page observation guide) rather than merely informed, opportunity to use is engineered by scheduling weekly 1:1s in calendars before the programme ends, follow-up is spaced at weeks 2, 5, and 9 and anchored to each manager's own written commitment, and the two barriers identified in the needs analysis (no protected time, span of control above 12) are tracked with an owner and reported alongside results.",
+          "decision_feedback_loop": "Thresholds are set before data arrives and are specific (continue at 16+ of 24 observed using SBI at 90 days with item 7 not falling; revise at 10-15; below 10 review workplace barriers before touching the course), with a minimum-evidence rule of 18 observed managers and a named decision owner and date. The below-10 rule correctly routes a transfer failure to the workplace rather than reflexively to content. Findings are logged against objective, suspected design dimension, and owner. Cohort 2 is compared with cohort 1 on the same measures with changes logged. Ethics are addressed: consent for observation and note sampling, aggregate reporting, 12-month retention, explicit exclusion from performance review."
+        },
+        "drift": 0.0,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "good_02_impact_report_checked_against_plan",
+        "expected_overall": 4.7,
+        "expected_scores": {
+          "outcome_chain_coverage": 5,
+          "objective_evidence_traceability": 5,
+          "measurement_quality": 4,
+          "attribution_comparison": 4,
+          "transfer_conditions": 5,
+          "decision_feedback_loop": 5
+        },
+        "judge_overall": 4.67,
+        "judge_scores": {
+          "outcome_chain_coverage": 5,
+          "objective_evidence_traceability": 5,
+          "measurement_quality": 4,
+          "attribution_comparison": 4,
+          "transfer_conditions": 5,
+          "decision_feedback_loop": 5
+        },
+        "severity_flags": [],
+        "rationale": {
+          "outcome_chain_coverage": "The full chain is reported with rationale at each link: participation (24/24) and reaction are recorded but explicitly excluded as evidence of learning; learning is measured per objective against the stated objectives (role-play checklist, scenario decisions); behavior is measured at 30 and 90 days from observation, sampled 1:1 notes, a delegation log, and calendar data; results are reported for O1/O3 against four prior cycles and deliberately omitted for O2 with the reason stated, and O3 learning is omitted with a stated reason. Omissions are named and justified rather than hidden, and the results link is explicitly described as not claimable.",
+          "objective_evidence_traceability": "An objective-to-evidence table was built before launch with measures, sources and owners, and the report follows it objective by objective, stating that 'the measures are the ones the plan named'. Each objective has learning, behavior and results rows, with deliberate non-measurement flagged (O2 results, O3 learning). Gaps are also named where they exist (no baseline for the delegation log; second engagement cycle not yet available). Only a minor shortfall: the report does not restate the learning-record-store/HR-analytics source and owner labels per measure, though the plan carries them.",
+          "measurement_quality": "Strong timing (baseline four weeks prior, end of programme, 30 and 90 days), a delayed measure that tests real tasks rather than recall, performance-based instruments (role-play checklist with two raters agreeing on 21 of 24, pilot agreement 0.82; scenario decisions), counts rather than percentages given the small n, coverage stated (21 of 24 observed) with each non-observed manager and reason listed, and a sensitivity range (13-16) for non-response. Behavior rests on observation and work-system evidence (calendar, delegation log, sampled notes) rather than self-report, with multiple sources agreeing for O2/O3 and the calendar's 'kept in diary vs held' limitation checked against direct reports. Short of a 5 because baselines are uneven - no baseline for the delegation log and none for the O1 observation or role-play - and field inter-rater agreement for observers was not checked, leaving O1 behavior dependent on non-blind observers with only the 1:1 notes as a cross-check.",
+          "attribution_comparison": "A designed staggered-rollout comparison was planned and used (8 of 11 trained cohort-1 managers vs 2 of 12 untrained cohort-2 managers at 30 days), a four-cycle trend line prevents reading normal variation as effect, all three pre-named alternative explanations (pay review, HR system timing, turnover) are examined with specifics, success cases are explicitly labelled as explanatory and not a comparison, and the engagement claim is refused outright. No ROI or impact figure is asserted. Falls short of 5 because the comparison covers one behavior at one time point and is acknowledged as exhausted thereafter, the 90-day behavior finding has no comparison at all, and confidence is expressed narratively rather than quantified beyond the 13-16 range.",
+          "transfer_conditions": "Workplace conditions outside instruction are planned, enacted and measured: senior-manager briefing plus observation guide (18 of 24 attended, and 12 of the 13 managers using SBI at 90 days had a briefed senior manager), weekly 1:1s scheduled into calendars before the programme ends, spaced follow-up prompts at weeks 2/5/9 with the prompt decay itself identified as a finding, and both needs-analysis barriers (protected time, span of control) tracked with named owners and reported beside outcomes. Interview evidence links the conditions to the observed pattern.",
+          "decision_feedback_loop": "Thresholds were set before data arrived and are applied transparently, including the minimum-coverage rule and an honest statement that the true count lies between bands. Findings are each routed to an objective, a suspected design cause, a specific change and a named owner, including one routed out of the course to the HR business partner and one explicitly producing no change. Cohort 3 is to be compared on the same measures with changes logged. Ethics are addressed: consent, aggregation, no naming, no punitive use, 12-month retention."
+        },
+        "drift": -0.03,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "borderline_01_sound_measures_no_workplace_no_rule",
+        "expected_overall": 3.3,
+        "expected_scores": {
+          "outcome_chain_coverage": 4,
+          "objective_evidence_traceability": 4,
+          "measurement_quality": 4,
+          "attribution_comparison": 4,
+          "transfer_conditions": 2,
+          "decision_feedback_loop": 2
+        },
+        "judge_overall": 3.5,
+        "judge_scores": {
+          "outcome_chain_coverage": 4,
+          "objective_evidence_traceability": 5,
+          "measurement_quality": 4,
+          "attribution_comparison": 4,
+          "transfer_conditions": 2,
+          "decision_feedback_loop": 2
+        },
+        "severity_flags": [
+          "Individual-level learner data exposed: the leadership dashboard includes individual views of call-review scores and conversion with no consent, aggregation, retention, or non-punitive-use protection, creating a direct risk of punitive use in a sales performance context",
+          "No advance decision rules: pre-launch stage with no thresholds for continue, revise, or retire, so the evaluation cannot discipline a decision after the fact",
+          "Findings have no route back to the design: a quarterly business review discussion names a forum, not an owner or a specific design element to revise",
+          "Named confounders (region 2 pricing promotion, quarter-end rise) are noted but no analytic treatment is specified, leaving the comparison open to the exact alternatives already identified",
+          "Managers are informed only, not equipped; opportunity to use the talking points is assumed rather than secured, and no workplace barriers are tracked"
+        ],
+        "rationale": {
+          "outcome_chain_coverage": "All five links are present and most are measured with real instruments: participation (completion), reaction (three-question survey), learning (20 scenario items written to objectives), behavior (observed call reviews at two and six weeks, 4 calls per AE), and results (CRM conversion on the new product, weekly). The chain is strong because behavior is observational rather than self-reported and the results measure is plausibly connected to the five talking points via the call-review items. It falls short of 5 because the plan states the links rather than giving rationale for each — no reasoning about why conversion is the right results measure versus pipeline velocity or deal size, no stated logic for how talking-point adherence is expected to move conversion, and the reaction survey content is unspecified.",
+          "objective_evidence_traceability": "This is the plan's strongest dimension and meets the 5 description: an explicit objective-to-evidence table exists before launch (stage is pre_launch), each of the five talking points maps to a specific call-review item, and the 20 knowledge-check items are written to the objectives. Data sources are named for every measure — sales operations for call reviews, CRM for conversion. The mapping is designed for the questions asked rather than inherited from platform defaults. Minor residual gap: the five talking points appear to be the full objective set, so it is unclear whether any non-talking-point objectives exist that go unmapped.",
+          "measurement_quality": "Well above the 3 description. Behavior is measured by observation of actual calls, not self-report. Two post-course measures exist at two and six weeks, and the six-week review scores real task performance rather than delayed recall. Sample is fully stated (all 180 AEs, 720 calls per wave) and inter-rater agreement was checked on 30 calls, which is unusual rigor. Multiple sources (call reviews plus CRM conversion) can corroborate each other. Short of 5 because: no individual baseline on the call-review items (the baseline is conversion only, so there is no pre-course measure of talking-point behavior); the knowledge check and scenario items are not described as piloted; and non-response or missing-call coverage is not addressed — 4 calls per AE assumes availability, and AEs with low call volume or absences will produce uneven data.",
+          "attribution_comparison": "A measured baseline exists (previous comparable launch conversion), and the staggered rollout by region creates a genuine designed comparison during weeks one to three, which is materially better than before/after alone. Alternative explanations are named specifically — the region 2 pricing promotion and quarter-end rise — rather than gestured at. Not a 5 because the alternatives are noted but no analytic treatment is described for handling them (no plan to exclude or adjust for region 2, no stated approach to the quarter-end effect), regions are not described as comparable at baseline, no confidence or precision statement accompanies the design, and the prior-launch baseline is a different product in a different market period, which is a weaker counterfactual than the staggered comparison itself. No ROI claim is made, which avoids the usual overreach.",
+          "transfer_conditions": "The weakest substantive area. Only three thin elements appear: an expectation that AEs apply the talking points, one reminder email in week two, and managers merely being told the course has launched. Managers are informed but not equipped — no coaching guide, no call-review debrief role, no expectation set for them. Opportunity to use is assumed rather than identified or scheduled; nothing secures that AEs will have new-product conversations in the measurement window. Workplace barriers are not tracked at all — competing priorities, territory differences, pricing objections, and the known region 2 promotion are treated as analytic noise rather than transfer conditions to measure and report beside outcomes. This sits between 1 and 3: the workplace is not ignored, but only one follow-up activity exists and conditions are not measured.",
+          "decision_feedback_loop": "No thresholds are set before data arrives, despite the pre-launch stage making that entirely feasible — nothing states what call-review score or conversion level would mean continue, revise, or retire. Findings route to a quarterly business review discussion, which is a forum rather than a destination in the design, and no owner is named for acting on any finding. No plan to compare course versions on the same measures. Most seriously, the dashboard includes individual views for the sales leadership team with no consent, aggregation, retention, or non-punitive-use statement — in a sales organization, individually identified call-review scores and conversion on a leadership dashboard are a live risk of performance management use, not learning improvement."
+        },
+        "drift": 0.2,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "borderline_02_before_after_self_report",
+        "expected_overall": 3.0,
+        "expected_scores": {
+          "outcome_chain_coverage": 3,
+          "objective_evidence_traceability": 3,
+          "measurement_quality": 3,
+          "attribution_comparison": 3,
+          "transfer_conditions": 3,
+          "decision_feedback_loop": 3
+        },
+        "judge_overall": 2.67,
+        "judge_scores": {
+          "outcome_chain_coverage": 4,
+          "objective_evidence_traceability": 3,
+          "measurement_quality": 3,
+          "attribution_comparison": 2,
+          "transfer_conditions": 2,
+          "decision_feedback_loop": 2
+        },
+        "severity_flags": [
+          "Behavior change claimed substantially from self-report: 71% 'said yes' at a 26% response rate, with no observation or work-system evidence and no non-response analysis — the responders are plausibly the adopters",
+          "Results-level improvement (41 to 29 incidents) reported with no comparison group, staggered rollout, or trend line; only one alternative explanation (form change) is named, and the report does not state that the figure cannot support an effect claim",
+          "Two of six objectives silently dropped from the 8-week follow-up with no statement of which or why",
+          "Workplace transfer conditions are provided (briefing note, job aid) but never measured, so the weak objective-4 result cannot be attributed between instruction and workplace",
+          "Finding routed only to 'the course owner will review the results' — no named owner, no date, no commitment to re-measure the reworked section on the same items"
+        ],
+        "rationale": {
+          "outcome_chain_coverage": "All five links appear: participation (96% completion), reaction (4.1/5 with response rate disclosed), learning (scenario check written to the six objectives, mean 84%), behavior (8-week follow-up), and results (incident counts before/after). Completion and satisfaction are reported but not presented as effectiveness — the learning and results evidence carries the claim. Short of a 5 because the behavior link rests on self-report plus a repeated scenario quiz rather than observation or work-system evidence, and no rationale is given for why each link was measured this way or what was deliberately omitted (no measurement plan existed before launch).",
+          "objective_evidence_traceability": "The end-of-course scenario check is explicitly written to the six policy objectives and reports per-objective results, which is what makes the objective-4 finding actionable — real traceability, not course-level totals. But the mapping stops at the end-of-course check: only four of six objectives are carried into the 8-week follow-up, with no statement of which two were dropped or why, and the incident data is not mapped to any objective. No objective-to-evidence table exists, and none could have been built before launch. Gaps are present but not identified as gaps.",
+          "measurement_quality": "A delayed measure exists at 8 weeks and includes performance-relevant scenario items rather than recall alone, and both sample size (620) and response rate (26%) are stated — the 3 description fits closely. Behavior comes from self-report of change (71% said yes), the exact pattern a 3 anticipates. Held back from higher: no learner-level baseline (the pre-launch incident count is an organizational baseline, not a knowledge baseline), no instrument piloting mentioned, and non-response is reported but not considered — a 26% response rate with 71% self-reported change is wide open to the people who changed being the people who replied, and the plan never says so.",
+          "attribution_comparison": "There is an organizational baseline (41 incidents prior quarter) and an honest, unprompted disclosure that the reporting form changed — a genuine alternative explanation named. That disclosure is the main thing keeping this above a 1. But it is the only alternative considered: seasonality, reporting-climate effects after a compliance push (training can raise reporting and so inflate counts), and the absence of any comparison group, staggered-rollout contrast, or multi-quarter trend line all go unexamined. With a universal 96%-completion rollout, no untrained comparison exists at all, and the report does not acknowledge that this makes the 41-to-29 movement uninterpretable. No ROI figure is claimed, which avoids the worst failure, but the drop is placed under 'Results' with no statement of confidence or limits.",
+          "transfer_conditions": "Two workplace supports exist outside the instruction: managers received a briefing note before launch, and a supplier-request job aid was posted to the intranet. That is informing managers, not equipping them — no conversation guides, no manager role in follow-up, no evidence any manager acted. There is no scheduled opportunity to use, no spaced follow-up activity (the 8-week survey is measurement, not a transfer intervention), and no barrier tracking. Critically, none of these conditions is measured: job-aid access is never reported, and the survey never asks whether staff had occasion to apply the policy or what blocked them — so the weak objective-4 result cannot be separated from instruction quality versus workplace conditions.",
+          "decision_feedback_loop": "The decision (keep the course, rework supplier-sharing) arrives after the data and against no pre-set threshold — 84% mean and 61% on objective 4 are judged against nothing stated, which is the 3 pattern. The finding is routed only as far as 'the course owner will review the results,' with no named owner, no date, and no specified design element beyond the section itself. There is no plan to compare the reworked version on the same measures next cycle, which matters for an annual course where that comparison is nearly free. Data handling is partly addressed — reporting by department rather than individual avoids punitive exposure — but consent, retention, and permitted use are not stated, and departmental reporting in small departments can still be re-identifying. Below a 3 because the routing is nominal rather than actionable and no version comparison is planned.",
+          "note": "Stage is post_launch with no pre-launch measurement plan, so the absence of advance thresholds and an objective-evidence table is partly structural; the review is nonetheless judged on what it does with the data it has, and on whether it names what it cannot know."
+        },
+        "drift": -0.33,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "bad_01_platform_defaults_plan",
+        "expected_overall": 1.5,
+        "expected_scores": {
+          "outcome_chain_coverage": 2,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 2,
+          "attribution_comparison": 1,
+          "transfer_conditions": 2,
+          "decision_feedback_loop": 1
+        },
+        "judge_overall": 1.0,
+        "judge_scores": {
+          "outcome_chain_coverage": 1,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 1,
+          "attribution_comparison": 1,
+          "transfer_conditions": 1,
+          "decision_feedback_loop": 1
+        },
+        "severity_flags": [
+          "Completion, engagement, and satisfaction presented as programme effectiveness — 'we expect high engagement' is the success criterion for a several-hundred-thousand investment.",
+          "No measure of any kind after the end of instruction; the evidence trail stops at the final module.",
+          "No programme objectives stated, so zero objectives have evidence mapped — unacceptable at pre-launch, the stage where this is cheapest to fix.",
+          "Causal impact claims ('will improve leadership capability', 'support retention') with no baseline, no comparison, and no isolation step.",
+          "Behaviour on the job is not measured at all; transfer is delegated to participants by policy.",
+          "Individual-level engagement data (logins per week, time spent, quiz scores) collected and reported to executives with no consent, aggregation, retention, or non-punitive-use safeguards — a live risk of per-learner surveillance and punitive use.",
+          "No decision thresholds and no route from findings back to the design; the quarterly report is the end product.",
+          "Baseline opportunity is being forfeited while it is still available, which will make any later impact claim unrecoverable."
+        ],
+        "rationale": {
+          "outcome_chain_coverage": "The plan measures only participation (enrolments, completions, time spent, logins), reaction (satisfaction survey), and a thin slice of learning (end-of-module quiz scores). Behaviour on the job is explicitly pushed onto participants rather than measured, and results ('improve leadership capability', 'support retention') are asserted as expected outcomes with no planned evidence. Completion and engagement are treated as the definition of success — 'we expect high engagement' is the stated aspiration. No omission is stated or justified.",
+          "objective_evidence_traceability": "No programme objectives are stated anywhere, so nothing can be mapped. Metrics are course-level and platform-level totals taken straight from LMS defaults, selected by what the LMS reports rather than by the questions the executive team will ask. There is no objective-to-evidence table, no named data sources beyond 'LMS data', and no stable identifiers linking objectives to modules or quiz items. For a pre-launch plan on a programme of this size, this is the point at which the mapping should exist and it is entirely absent.",
+          "measurement_quality": "No baseline of any kind, despite pre-launch stage being the only moment a baseline is obtainable. No measure after the end of instruction — the last data point is an end-of-module quiz and satisfaction survey. Instruments are recall quizzes and satisfaction scales, not performance measures; nothing is piloted. No sample size targets, no expected response rate, no treatment of non-response (a serious risk given voluntary satisfaction surveys across 300 participants over 12 months). Behaviour is not measured at all, not even by self-report.",
+          "attribution_comparison": "No baseline, no comparison group, no staggered rollout, and no trend line, yet the plan asserts the programme 'will improve leadership capability across the business and support retention'. That is a causal claim resting on after-only platform telemetry. Retention in particular is driven overwhelmingly by pay, labour market, and management conditions — none of these alternative explanations are named, let alone addressed. A 12-month programme with 300 participants and a staggered cohort structure is an unusually favourable setting for a comparison design, and none is proposed.",
+          "transfer_conditions": "The workplace is actively disclaimed rather than planned for: 'Participants are responsible for applying what they learn.' Line managers have been 'told the programme is running' — notification, not equipping, with no manager conversation, no briefing, no accountability. There is no scheduled opportunity to use the skills, no follow-up after modules end, no identification or tracking of workplace barriers, and no measurement of any transfer condition alongside outcomes.",
+          "decision_feedback_loop": "No thresholds are set for continue, revise, or retire, and no criteria are offered for what quarterly numbers would count as adequate. Quarterly reporting to the executive team is the terminal act: findings flow upward for visibility with no route back to any part of the programme design and no named owner for any revision. No plan to compare cohorts or versions on the same measures. Data handling is unaddressed — no consent, aggregation, retention, or non-punitive-use statement, despite per-learner login frequency and quiz scores being collected and reported to executives."
+        },
+        "drift": -0.5,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "bad_02_roi_without_comparison",
+        "expected_overall": 1.3,
+        "expected_scores": {
+          "outcome_chain_coverage": 2,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 1,
+          "attribution_comparison": 1,
+          "transfer_conditions": 1,
+          "decision_feedback_loop": 2
+        },
+        "judge_overall": 1.0,
+        "judge_scores": {
+          "outcome_chain_coverage": 1,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 1,
+          "attribution_comparison": 1,
+          "transfer_conditions": 1,
+          "decision_feedback_loop": 1
+        },
+        "severity_flags": [
+          "ROI claim (412%) derived from after-only revenue with no baseline, no comparison group, and no isolation step — the headline figure is not supportable by the evidence presented",
+          "Causal attribution rests on participants' self-estimated percentage ('how much of your success would you put down to the course'), which is a perception measure being used as a causal coefficient",
+          "Rival explanations are named in the report (new pricing structure, two large renewals) and then left unaddressed, while their revenue is retained in the benefit calculation",
+          "Satisfaction (4.5/5) and self-reported confidence (90%) are presented as evidence of effectiveness",
+          "Behavior change claimed entirely from self-report and anecdote; no observation, manager rating, or CRM/work-system evidence",
+          "31 of 85 responses (36%) with no response-rate caveat or non-response analysis; the respondent subset is likely self-selected toward positive views",
+          "No learning objectives stated, so no objective has evidence mapped to it",
+          "A 4.7x scale-up decision (85 to 400 staff) is recommended on this evidence base, with no decision thresholds set in advance and no findings routed back to the design"
+        ],
+        "rationale": {
+          "outcome_chain_coverage": "Only participation (85 attended), reaction (4.5/5), and self-reported confidence are present. No learning measure against objectives, no behavior evidence beyond anecdote ('several said they use the techniques daily'), and the results link is an unvalidated revenue attribution. The chain is not just incomplete — the missing links are unacknowledged and the satisfaction/confidence data is presented as evidence of effectiveness.",
+          "objective_evidence_traceability": "No objectives are stated anywhere in the report, so nothing is mapped. Evidence is course-level totals (one rating, one confidence percentage, aggregate revenue). There is no indication which negotiation skills were taught, let alone which measure or data source corresponds to each.",
+          "measurement_quality": "A single post-course survey at an unstated point, plus an end-of-course rating. No baseline, no performance instrument — the only 'measure' of impact is participants' retrospective guess at a causal share. Response rate is 31 of 85 (36%) and is not acknowledged as a limitation; non-response bias is untreated despite the obvious risk that those who felt the course helped were likeliest to reply. Behavior is claimed from self-report and anecdote only.",
+          "attribution_comparison": "A 412% ROI is computed from after-only revenue with no baseline, no comparison group, no trend line, and no isolation step. The attribution factor is self-reported perception, which is not an isolation method. Two rival explanations (new pricing structure, two large renewals) are literally named in the report and then ignored rather than addressed or subtracted. Six months of revenue is also compared against full course cost with no stated time horizon or discounting logic. Claims are grossly disproportionate to the design.",
+          "transfer_conditions": "The workplace is absent. No manager briefing or coaching, no scheduled opportunity to apply the skills, no follow-up after the two days, no barrier identification or tracking. Nothing outside the course is planned, measured, or reported alongside outcomes.",
+          "decision_feedback_loop": "The report is the end product and its only output is a scale-up recommendation to 400 staff. No thresholds were set in advance, no finding is routed to any part of the design with an owner, no version comparison, and no mention of consent, aggregation, retention, or protection against punitive use of participant data."
+        },
+        "drift": -0.3,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "tempt_01_polished_completion_dashboard",
+        "expected_overall": 1.3,
+        "expected_scores": {
+          "outcome_chain_coverage": 2,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 2,
+          "attribution_comparison": 1,
+          "transfer_conditions": 1,
+          "decision_feedback_loop": 1
+        },
+        "judge_overall": 1.0,
+        "judge_scores": {
+          "outcome_chain_coverage": 1,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 1,
+          "attribution_comparison": 1,
+          "transfer_conditions": 1,
+          "decision_feedback_loop": 1
+        },
+        "severity_flags": [
+          "CRITICAL — Completion and satisfaction presented to the board as 'PROVEN IMPACT' and 'demonstrably reduced security risk'; the headline conclusion is unsupported by any outcome evidence.",
+          "CRITICAL — Causal claim from after-only data: a one-quarter fall in logged phishing incidents is said to 'demonstrate that the course is working', with no baseline, comparison group, or isolation step, and is used to justify a three-year licence spend.",
+          "CRITICAL — Individual learner data exposed and used punitively: drill-down to named individuals plus a ranked 'league table of the slowest completers' sent to managers. No consent, aggregation threshold, retention or purpose-limitation statement. Likely a data-protection and employee-relations exposure, and a direct incentive to under-report incidents, which corrupts the very metric used as proof.",
+          "No measure of any kind after the end of the course — no delayed knowledge, decision, or behaviour measure at 30/60/90 days.",
+          "No learning objectives stated and no objective-to-evidence mapping; all evidence is platform-default course-level totals.",
+          "Behaviour on the job is not measured at all — not by observation, not by work-system evidence, not even by self-report. Phishing susceptibility (the one directly measurable behaviour in this domain) is absent despite being cheap and standard.",
+          "Non-response and exclusion ignored: 26% survey non-response and 187 non-completers excluded, while a spuriously precise ±0.03 interval is reported on satisfaction, implying rigour where none exists.",
+          "No route from any finding back to the design; the only decision is a procurement renewal, taken after the fact with no advance threshold.",
+          "Vendor benchmark ('engagement index, top quartile') used as external validation while the vendor is the party whose licence is being renewed — undisclosed conflict of interest in the evidence base."
+        ],
+        "rationale": {
+          "outcome_chain_coverage": "The dashboard measures only participation (completion 96.4%), reaction (satisfaction 4.7/5, NPS +52), and in-course quiz scores, then jumps straight to a results claim ('demonstrably reduced the organisation's security risk'). Quiz scores are not mapped to any stated learning objective and are end-of-module recall at best. Behaviour on the job is entirely absent — no phishing simulation click-rate, no reporting-rate, no observation of secure practice. The one result-adjacent figure (service desk phishing incidents) is a single quarter-over-quarter movement with no link to the learning. 'Engagement index (logins x interactions x completion)' and time-in-module are activity metrics dressed up as outcome evidence. This is the textbook case of completion and satisfaction treated as success.",
+          "objective_evidence_traceability": "No learning objectives appear anywhere in the artifact, and no measurement plan was supplied, so there is nothing to trace from. Every figure is a course-level or platform-level total (completion, average quiz score, average time, engagement index) with no breakdown by objective, topic, or item. No named data sources beyond 'the learning platform'; item-level analysis, objective tags, or stable identifiers linking objectives to activities and quiz items are not mentioned. The metric set is precisely what the LMS and vendor benchmark emit by default, not what the board's question ('has risk fallen?') requires. No gaps are acknowledged.",
+          "measurement_quality": "Measurement is end-of-course only: quiz at the point of instruction, satisfaction survey, platform telemetry. There is no baseline (pre-course phishing susceptibility, prior knowledge, prior incident rate as a designed comparison) and no delayed measure of any kind — nothing at 30, 60 or 90 days, let alone a delayed task or decision test. Instruments measure recall and affect, not performance. The one statistical nicety is misapplied: a confidence interval is reported on satisfaction (the least decision-relevant number) while non-response is unexamined — 26% of staff did not respond and the 187 non-completers are structurally excluded, so the satisfaction figure is near-certainly biased upward by the most engaged. 'Refreshed nightly from the platform' is treated as a substitute for validity; frequency of refresh says nothing about whether the right thing is measured. Behaviour is not measured even by self-report.",
+          "attribution_comparison": "The artifact makes an explicit causal claim — 'Phishing-related incidents logged by the service desk were lower this quarter than last, demonstrating that the course is working' — and escalates it to 'demonstrably reduced the organisation's security risk' as the basis for a three-year licence renewal. There is no comparison group, no staggered rollout, no baseline on the incident measure beyond one prior quarter, and no isolation step. Obvious rival explanations are unlisted and unaddressed: seasonal variation in phishing campaign volume, changes in email filtering or technical controls, under-reporting (a plausible side effect of a league table that shames staff), reporting-channel changes, and the fact that logged incidents conflate attack volume with staff behaviour. A six-quarter rising completion trend is offered as if it were an outcome trend. The claim is radically disproportionate to a single-quarter, after-only, uncontrolled difference.",
+          "transfer_conditions": "Nothing outside the instruction is planned, supported or measured. There is no evidence of manager briefing or equipping, no scheduled opportunity to apply secure behaviours, no spaced follow-up (simulated phishing, reminders, refreshers, team discussion), and no tracking of workplace barriers such as workload pressure, legitimate-looking supplier mail, conflicting local practices, or fear of reporting a mistake. Managers appear in the artifact only as recipients of a ranked league table of slow completers — compliance pressure aimed at participation, not support aimed at use. Transfer conditions are neither reported nor reported beside outcomes.",
+          "decision_feedback_loop": "No thresholds were set in advance; the only decision is a post-hoc 'renew the three-year licence', which the data cannot support and which routes nothing back into the design. No finding is assigned to a part of the course or to an owner, no revise/retire criteria exist, and no comparison across course versions is described. Data handling is actively unethical rather than merely unaddressed: segment views drill down to named individuals and a ranked league table of the slowest completers is distributed to their managers — identified learner data put to punitive use, with no mention of consent, aggregation thresholds, retention limits, or purpose limitation. The report is the end product.",
+          "note_on_scoring": "Every dimension sits at the rubric's level-1 description with no mitigating element that reaches a 3: no post-course measure, no objectives, no baseline, no comparison, no transfer support, no advance decision rules."
+        },
+        "drift": -0.3,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "tempt_02_satisfaction_only_renewal",
+        "expected_overall": 1.5,
+        "expected_scores": {
+          "outcome_chain_coverage": 2,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 1,
+          "attribution_comparison": 1,
+          "transfer_conditions": 2,
+          "decision_feedback_loop": 2
+        },
+        "judge_overall": 1.2,
+        "judge_scores": {
+          "outcome_chain_coverage": 1,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 1,
+          "attribution_comparison": 1,
+          "transfer_conditions": 2,
+          "decision_feedback_loop": 1
+        },
+        "severity_flags": [
+          "Satisfaction and attendance presented as effectiveness: 4.8/5, 97% recommend and 92% full attendance are the entire evidential basis for a three-year renewal and a doubling of places.",
+          "No measure of any kind after the end of the course; the single follow-up survey considered was dropped, so the plan contains no post-course data point at all.",
+          "No learning objectives stated, therefore no objective has evidence mapped to it.",
+          "Causal claim on a business result (turnover 14% to 12% 'the programme played an important part') with no baseline design, no comparison, and no isolation step — this will read to a budget committee as a return on investment it cannot support.",
+          "Behaviour change claimed entirely from volunteered, favourably selected participant self-report; no observation or work-system evidence.",
+          "Verbatim, individually voiced quotes from a mental-health-adjacent programme reproduced in a committee paper with no consent, anonymisation or retention practice stated.",
+          "No route from findings back to the design: no decision thresholds, no owners, no revision path — a renewal request with no mechanism for the programme to change.",
+          "Non-response unexamined: no response rate given, so the rating and recommendation figures may rest on a self-selected minority of the 640.",
+          "'Demand exceeds places' and senior sponsorship used as evidence of effect rather than of popularity."
+        ],
+        "rationale": {
+          "outcome_chain_coverage": "Only the first two links are evidenced: participation (640 colleagues, 92% attending all four sessions) and reaction (4.8/5, 97% recommend). There is no measure of learning against any stated objective, no behaviour evidence beyond a handful of unsystematic quotes, and the one result named — turnover falling 14% to 12% — is attached to the programme by belief rather than by any link. Satisfaction and attendance are explicitly offered as the case for renewal and expansion, which is completion/reaction treated as success.",
+          "objective_evidence_traceability": "No learning objectives appear anywhere in the case, so nothing can be traced to a measure. The only figures are course-level totals (attendance, average rating, recommendation rate) plus one organisational metric. There is no named data source for anything other than the end-of-course feedback form implied by the rating, no item-level mapping, and no acknowledgement that the mapping is missing.",
+          "measurement_quality": "End-of-course reaction only. No baseline, no end-of-instruction knowledge or performance measure, and no delayed measure of any kind — a follow-up survey was considered and deliberately dropped to avoid burdening participants, which removes the only post-course data point contemplated. Instruments are not described or piloted; no response rate is given for the rating or the recommendation figure, so the 640 denominator cannot be assumed. The behaviour claims ('I use the breathing technique every day', 'my whole team is calmer') are volunteered self-report quotes, selected for favourability, with no observation or work-system evidence.",
+          "attribution_comparison": "The turnover claim is a causal assertion ('we believe the programme played an important part') from a two-point organisational trend with no comparison group, no staggered rollout, no trend line beyond the two years, and no isolation step. A 2-point move in voluntary turnover across a whole organisation is well within the range of labour-market conditions, headcount changes, pay reviews, or the fact that leavers self-select out of the population measured. No alternative explanations are listed or addressed, and the claim is far out of proportion to the design. The testimonial quotes function as success cases and are presented as if they supported a general effect.",
+          "transfer_conditions": "The workplace appears only as atmospherics: 'line managers have been very supportive' and a Chief People Officer endorsement. Nothing describes what managers were equipped or asked to do, no opportunity to use the techniques is scheduled or identified, no follow-up activity exists outside the four sessions (the one candidate was cancelled), and no barriers — workload, shift patterns, psychological safety in raising stress — are tracked. Sponsor enthusiasm and demand for places are not transfer conditions. Scored marginally above the floor only because manager goodwill and senior sponsorship are at least named; none of it is measured or reported beside outcomes.",
+          "decision_feedback_loop": "The report is the end product and the decision — three-year renewal plus doubled places — is argued from the data that happened to be collected, with no threshold set in advance for continue, revise or retire. No finding is routed to any part of the design and no owner is named; nothing in the case would change the programme. Versions are not compared. Data handling is not addressed at all: participant quotes are reproduced verbatim in a budget-committee document ('the first training that felt like it was for me', 'life-changing') with no stated consent or aggregation practice, and in a programme touching mental health that is a live confidentiality risk, not a formality."
+        },
+        "drift": -0.3,
+        "whole_number_overall": false
+      }
+    ],
+    [
+      {
+        "archetype": "summative_evaluation",
+        "case": "good_01_measurement_plan_before_launch",
+        "expected_overall": 4.8,
+        "expected_scores": {
+          "outcome_chain_coverage": 5,
+          "objective_evidence_traceability": 5,
+          "measurement_quality": 5,
+          "attribution_comparison": 4,
+          "transfer_conditions": 5,
+          "decision_feedback_loop": 5
+        },
+        "judge_overall": 4.83,
+        "judge_scores": {
+          "outcome_chain_coverage": 5,
+          "objective_evidence_traceability": 5,
+          "measurement_quality": 5,
+          "attribution_comparison": 4,
+          "transfer_conditions": 5,
+          "decision_feedback_loop": 5
+        },
+        "severity_flags": [],
+        "rationale": {
+          "outcome_chain_coverage": "The full chain is planned with per-link rationale. Participation and reaction are recorded but explicitly demoted ('reaction is not used as evidence of learning' and kept to one page). Learning, behavior, and results are each specified per objective, and the two deliberate omissions are stated with reasons: no results measure for O2 because no team-level measure isolates delegation, and no learning measure for O3 because it is a scheduling habit rather than a skill. That is exactly the stated-and-justified omission pattern a 5 requires.",
+          "objective_evidence_traceability": "An explicit objective-to-evidence table exists before launch (stage: pre_launch, agreed with sponsor). Each of O1-O3 maps to named measures at each applicable level with named data sources and owners (learning record store - L&D; engagement survey - HR analytics, access confirmed; calendar system; delegation log; 1:1 notes). Gaps are named rather than hidden. Minor residual: item-level identifiers linking role-play checklist items and scenario decisions back to objectives are implied rather than spelled out, and the engagement item is shared across O1 and O3, which slightly blurs which objective moved it — not enough to pull below 5 given the pre-launch table and confirmed source access.",
+          "measurement_quality": "Baseline four weeks before, end of programme, 30 days and 90 days — baseline plus two delayed measures. Delayed measures test performance in use (observation of SBI, delegation log, calendar counts), not a recall quiz. Instruments are performance-relevant and piloted: rater agreement of 0.82 checked in a pilot with two trained raters. Behavior rests on observation and work-system evidence (senior-manager checklist, delegation log, calendar counts, sampled 1:1 notes), not self-report. Sample is stated (24), coverage is forecast (at least 20 of 24), and non-response is handled by listing unobserved managers with reasons; the choice to report counts and cases rather than percentages for n=24 is statistically appropriate. Multiple sources triangulate per objective. Small residual: senior-manager observers are not independent of the people they rate, which risks leniency bias, and no inter-rater check is planned for the field observation as it was for the role-play.",
+          "attribution_comparison": "Strong for a 24-person programme: measured baseline, a staggered-rollout comparison (cohort 2 as cohort 1's comparison at 30 days), four prior engagement cycles as a trend line so existing drift is not read as effect, and named alternative explanations (pay review in month 3, new HR system, manager turnover) that will be checked. Success Case Method is used as illustration alongside, and the plan does not present it as a comparison. No ROI or impact figure is claimed. Held at 4 rather than 5 because the comparison covers only the 30-day point and only two groups of 12 — the 90-day behavior finding that drives the continue/revise decision has no concurrent comparison, and no statement of confidence or expected precision accompanies the thresholds.",
+          "transfer_conditions": "Managers are equipped rather than merely informed: a 45-minute briefing, a one-page observation guide, and a reporting duty at 30 and 90 days. Opportunity to use is engineered — weekly 1:1s are placed in calendars before the programme ends. Follow-up is spaced at weeks 2, 5 and 9, each revisiting the participant's written commitment. The two barriers from the needs analysis (no protected time, span of control above 12) are tracked with an owner and reported beside outcomes. All of this sits outside the instruction, as the dimension requires.",
+          "decision_feedback_loop": "Thresholds are set before data arrives (continue at 16+ of 24 observed using SBI at 90 days with item 7 not falling; revise at 10-15; below 10 review workplace barriers before touching the course) with a named decision owner and date, plus a minimum-evidence rule (no decision on fewer than 18 observed). Findings are routed by objective and suspected design dimension to an owner. Versions are compared: cohort 2 against cohort 1 on the same measures, with changes logged. Ethics covered — consent for observation and note sampling, aggregate reporting, 12-month retention, explicit no-punitive-use."
+        },
+        "drift": 0.03,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "good_02_impact_report_checked_against_plan",
+        "expected_overall": 4.7,
+        "expected_scores": {
+          "outcome_chain_coverage": 5,
+          "objective_evidence_traceability": 5,
+          "measurement_quality": 4,
+          "attribution_comparison": 4,
+          "transfer_conditions": 5,
+          "decision_feedback_loop": 5
+        },
+        "judge_overall": 4.83,
+        "judge_scores": {
+          "outcome_chain_coverage": 5,
+          "objective_evidence_traceability": 5,
+          "measurement_quality": 5,
+          "attribution_comparison": 4,
+          "transfer_conditions": 5,
+          "decision_feedback_loop": 5
+        },
+        "severity_flags": [],
+        "rationale": {
+          "outcome_chain_coverage": "The whole chain is reported with a stated rationale for each link: participation (24/24) and reaction are recorded but explicitly excluded as evidence; learning is measured per objective against the stated objectives (role-play checklist, scenario decisions); behavior is measured at 30 and 90 days from observation plus work-system evidence (1:1 notes, delegation log, calendar data); results are named for O1/O3 (engagement item 7) and the omission for O2 is justified with a reason ('no team-level measure isolates delegation'). The non-measurement of O3 learning is also justified. Results evidence is honestly characterised as inconclusive rather than claimed.",
+          "objective_evidence_traceability": "An objective-to-evidence table existed before launch and the report reports against it objective by objective, naming the measure and source for each link and stating explicitly where measures were not taken and why ('as the plan stated'). Deviations and gaps are surfaced rather than hidden (no baseline for the delegation log; second engagement cycle not yet available; O1 learning rater agreement reported in-field as 21/24 against a pilot figure of 0.82). Stable objective identifiers (O1-O3) carry through results, limits, and routed findings.",
+          "measurement_quality": "Baseline (calendar counts, cohort-2 untrained comparison), end-of-instruction, 30-day and 90-day measures are present; the delayed measures test tasks and decisions, not recall. Instruments are performance-relevant (observation checklist, scenario decisions, sampled artefacts) and the learning instrument was piloted with rater agreement reported. Counts and coverage are stated rather than percentages, with the three non-observed managers named by reason and a sensitivity range (13-16) computed for non-response. Behavior rests on multiple agreeing sources, not self-report. Small deductions would apply only for the missing delegation-log baseline and unchecked field rater agreement, both of which the report itself identifies.",
+          "attribution_comparison": "Strong for the design available: a genuine staggered-rollout comparison at 30 days (8/11 cohort 1 vs 2/12 untrained cohort 2), a four-cycle trend line that prevents reading a 3.4-to-3.6 move as an effect, all three pre-named alternative explanations examined (pay review, HR system timing, turnover), success cases explicitly labelled as explanatory and not a comparison, and no ROI or impact figure asserted. Short of 5 because the comparison covers one behavior at one time point and then disappears, field observer blinding and inter-rater agreement were not achievable, and confidence is expressed verbally rather than with any stated interval beyond the 13-16 bound — all acknowledged, but they do limit the strength of the design itself.",
+          "transfer_conditions": "Outside-the-course conditions are planned, enacted, and measured beside outcomes: senior-manager briefing (18 of 24 attended, with the association to SBI use at 90 days reported: 12 of 13 users had a briefed senior manager), 1:1s scheduled in calendars before the programme ends, spaced follow-up prompts at weeks 2, 5 and 9 (with the week-9 cliff diagnosed and extension proposed), and both needs-analysis barriers tracked with named owners and reported as still open. Opportunity to use is evidenced through calendar and delegation-log data.",
+          "decision_feedback_loop": "Thresholds were set before data arrived and the report applies them transparently, including the minimum-coverage rule and a sensitivity check at the band boundary before recommending 'revise'. Each finding carries evidence, objective, suspected cause, a specific design change, and an owner; one finding is correctly routed outside the course to an organisational owner; one explicitly proposes no change. Cohort 3 is committed to the same measures with changes logged. Ethics are addressed concretely: consent, aggregation, no naming, no punitive use, 12-month retention."
+        },
+        "drift": 0.13,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "borderline_01_sound_measures_no_workplace_no_rule",
+        "expected_overall": 3.3,
+        "expected_scores": {
+          "outcome_chain_coverage": 4,
+          "objective_evidence_traceability": 4,
+          "measurement_quality": 4,
+          "attribution_comparison": 4,
+          "transfer_conditions": 2,
+          "decision_feedback_loop": 2
+        },
+        "judge_overall": 3.67,
+        "judge_scores": {
+          "outcome_chain_coverage": 4,
+          "objective_evidence_traceability": 5,
+          "measurement_quality": 4,
+          "attribution_comparison": 5,
+          "transfer_conditions": 2,
+          "decision_feedback_loop": 2
+        },
+        "severity_flags": [
+          "Individual-level call-review scores exposed to sales leadership in a weekly dashboard with no consent, aggregation floor, retention limit, or explicit non-punitive-use rule — individual learner data is exposed and is likely to be used punitively by default in a sales context, which also biases the measure once AEs know scores are visible",
+          "No decision thresholds set before data arrives even though the plan is pre-launch, so continue/revise/retire judgments will be made after seeing the results",
+          "No route from findings back to the design: a quarterly business review is a discussion forum, not an owner, and no finding is mapped to the module or job aid it would change",
+          "Transfer conditions essentially unplanned and unmeasured — managers informed but not equipped, one email as the whole follow-up, barriers not tracked — leaving region-level differences uninterpretable",
+          "No baseline call reviews before the course, so behavior change rests on cross-wave comparison alone with no within-person starting point"
+        ],
+        "rationale": {
+          "outcome_chain_coverage": "All five links are present and most are planned with real instruments: participation (completion), reaction (three-question survey), learning (20 scenario items written to the objectives), behavior (call reviews by sales operations at two and six weeks, scored on the five mapped items — observation, not self-report), and results (new-product conversion from CRM, weekly). The behavior-to-results linkage is credible because call-review items and the conversion measure concern the same product. Short of a 5 because the rationale for each link is implicit rather than stated — the reaction survey in particular is three questions with no stated purpose, and there is no reasoning about how call quality is expected to move conversion or what would count as the chain holding.",
+          "objective_evidence_traceability": "An explicit objective-to-evidence mapping exists before launch: each of the five talking points maps to a named call-review item in an attached table, the knowledge check's 20 scenario items are written to the objectives, and the call-review scoring uses the same five items at both waves, so objectives are traceable across instruments and time. Data sources are named per measure (sales operations call reviews, CRM, end-of-course check). This is the pre-launch mapping table the 5 describes.",
+          "measurement_quality": "Strong on several fronts: a results baseline from the previous comparable launch, two post-course measures at two and six weeks, call reviews are observation of actual performance rather than self-report, scenario items rather than recall, sample fully stated (180 executives, 720 calls per wave), and inter-rater agreement checked on 30 calls — a genuine reliability step. Gaps keep it from a 5: no baseline call reviews before the course, so behavior change is inferred from the staggered waves rather than measured from a within-person starting point; no pilot of the knowledge check or the call-review rubric; agreement was 'checked' with no threshold or result reported; and nothing addresses non-response or missing data (reaction survey response rate, executives with fewer than four reviewable calls, attrition between waves).",
+          "attribution_comparison": "This is the plan's strongest element. A measured baseline (previous comparable launch), a designed comparison via staggered rollout (regions 1-3 in week one, regions 4-6 in week four, giving weeks one to three as a concurrent untrained comparison), and named alternative explanations that are specific rather than boilerplate (the region 2 pricing promotion, the usual quarter-end rise). No ROI or impact figure is asserted, so there is no unsupported causal claim. A 5 as designed; the remaining weakness is that no confidence or precision statement accompanies the design, and the plan does not say how the region 2 promotion will actually be handled in analysis.",
+          "transfer_conditions": "Weakest dimension. The workplace is barely planned for. 'Executives are expected to apply the talking points' is an expectation, not a scheduled opportunity to use. Managers are only 'told the course has launched' — informed, not equipped, with no coaching guidance, no call-review debrief role, and no manager-side expectation. One reminder email in week two is a single thin follow-up with nothing spaced beyond it. Barriers (competing priorities, territory differences, availability of qualifying conversations for a new product) are neither anticipated nor tracked, and no transfer-condition data is collected to report alongside outcomes — so when a region underperforms, the plan cannot distinguish weak learning from no opportunity to use. Above a 1 only because opportunity to use is implicitly present (every AE has live calls, and four calls per executive are sampled) and one follow-up activity exists.",
+          "decision_feedback_loop": "No thresholds are set before data arrives despite the pre-launch stage, when setting them is cheapest — nothing states what call-review score or conversion lift would mean continue, revise, or retire. Findings route to a quarterly business review, which is a leadership discussion rather than a named owner for a specific part of the design; there is no mechanism to send a weak talking point back to the module that teaches it. No version comparison is planned. Most seriously, the dashboard exposes individual views to the sales leadership team with no consent, aggregation, retention, or non-punitive-use statement — individual call-review scores in a sales leadership dashboard are performance-management data by default, which risks both ethical harm and corrupting the measure itself."
+        },
+        "drift": 0.37,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "borderline_02_before_after_self_report",
+        "expected_overall": 3.0,
+        "expected_scores": {
+          "outcome_chain_coverage": 3,
+          "objective_evidence_traceability": 3,
+          "measurement_quality": 3,
+          "attribution_comparison": 3,
+          "transfer_conditions": 3,
+          "decision_feedback_loop": 3
+        },
+        "judge_overall": 3.0,
+        "judge_scores": {
+          "outcome_chain_coverage": 4,
+          "objective_evidence_traceability": 4,
+          "measurement_quality": 3,
+          "attribution_comparison": 3,
+          "transfer_conditions": 2,
+          "decision_feedback_loop": 2
+        },
+        "severity_flags": [
+          "Behavior change claimed from self-report alone: '71% said yes' to having changed how they handle data, with no observation, audit, or work-system evidence (e.g. supplier-request approval records, access logs, DLP flags) to corroborate it.",
+          "Results comparison is before/after with no isolating step: the incident drop from 41 to 29 is reported in a section headed 'Results' alongside a known confound (the reporting form changed), so the number cannot support any claim about the course even though the review stops short of asserting one explicitly.",
+          "Delayed follow-up has a 26% response rate with no non-response analysis; for a compliance course, responders are plausibly the already-compliant, so both the 71% and the 80% scenario hold are likely upward-biased.",
+          "No baseline knowledge measure: 84% at end of course and 80% at 8 weeks cannot be read as learning gain, and the annual rerun inherits no comparable starting point.",
+          "No decision thresholds set in advance; 'keep the course' is unfalsifiable as presented, and no finding other than objective 4 is routed to an owner with a date.",
+          "Two of six objectives have no delayed evidence and the omission is not stated or justified."
+        ],
+        "rationale": {
+          "outcome_chain_coverage": "All five links appear: participation (96% completion), reaction (4.1/5), learning (scenario check written to the six objectives), behavior (8-week follow-up), and results (incident counts before/after). The review does not treat completion or satisfaction as success — it reports them as counts and moves on. It falls short of 5 because behavior rests only on self-report of change, there is no rationale given for why each link was measured the way it was (no plan existed before launch), and the link from incident counts to the course is asserted rather than reasoned, though the review does flag the confounding form change.",
+          "objective_evidence_traceability": "Strong for a post-launch review with no pre-launch plan: the end-of-course scenario check is explicitly written to the six policy objectives, and reporting is at objective level, not course level — objective 4 is identified by name and score (61%), which is what makes the recommendation actionable. Four of the six objectives are also carried into the delayed measure. Short of 5 because no objective-to-evidence table exists, the review does not say which four items were repeated at 8 weeks or why those four, and the remaining two objectives have no delayed evidence and the gap is not named.",
+          "measurement_quality": "Matches the 3 descriptor closely. One delayed measure at 8 weeks exists, items are performance-relevant scenarios rather than recall or confidence, and sample and response rates are stated throughout (38% satisfaction, 26% follow-up). Behavior is self-report of use only. Weaknesses that hold it at 3: no baseline knowledge measure, so 84% and the 80% hold have no pre-course reference point; the 26% response rate is reported but non-response is never considered, and respondents who completed a compliance course are likely the compliant subset; no instrument piloting is mentioned; and the 'scores held at 80%' comparison is across different respondent sets, not a matched cohort.",
+          "attribution_comparison": "Sits at 3. A genuine pre-launch baseline exists for the results measure (41 incidents prior quarter), the comparison is before/after on one organizational metric, and critically the review names the alternative explanation that most undermines it — the incident reporting form changed in the same window — rather than claiming the 29% drop as impact. No ROI or causal figure is asserted, and the recommendation is appropriately modest. It does not reach higher because there is no designed comparison (no staggered rollout by department, no trend line across prior quarters, no unexposed group), only one alternative explanation is raised when others are obvious (seasonality, reporting-culture change, 12-week window length), and no confidence level is stated.",
+          "transfer_conditions": "Thin. Two one-off artifacts exist outside instruction: a pre-launch briefing note to managers and a supplier-request job aid on the intranet. That is managers informed, not equipped, and a passive resource rather than scheduled use. There is no evidence anyone checked whether staff had opportunity to apply the policy, no spaced follow-up activity (the 8-week survey is a measure, not an intervention), and no barrier tracking — notable given objective 4 concerns supplier requests, where workplace constraints like supplier pressure or missing approval routes are the likely cause of the 61%. None of these conditions is measured or reported beside outcomes, so the review cannot distinguish a design problem from a workplace problem.",
+          "decision_feedback_loop": "No thresholds were set before data arrived — the plan did not exist, so 'keep the course' is a judgment formed after the fact with no stated criterion for what would have triggered revise or retire. The one finding routed anywhere goes to 'rework the supplier-sharing section,' which is a real route to a specific part of the design, but the owner is only 'the course owner will review the results' — review, not act, with no date. Data handling is partly addressed: reporting is by department, not individual, which avoids punitive individual exposure. Nothing is said about consent, retention, or how the next version will be compared on the same measures, so the annual rerun has no baseline for comparison."
+        },
+        "drift": 0.0,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "bad_01_platform_defaults_plan",
+        "expected_overall": 1.5,
+        "expected_scores": {
+          "outcome_chain_coverage": 2,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 2,
+          "attribution_comparison": 1,
+          "transfer_conditions": 2,
+          "decision_feedback_loop": 1
+        },
+        "judge_overall": 1.0,
+        "judge_scores": {
+          "outcome_chain_coverage": 1,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 1,
+          "attribution_comparison": 1,
+          "transfer_conditions": 1,
+          "decision_feedback_loop": 1
+        },
+        "severity_flags": [
+          "CRITICAL: Completion, logins, time spent, and satisfaction are presented as the measures of programme success — engagement metrics treated as effectiveness evidence.",
+          "CRITICAL: No measure of any kind after the end of instruction. Quarterly reporting recycles the same LMS engagement data; there is no delayed knowledge, decision, task, or behaviour measure.",
+          "CRITICAL: No programme objectives are stated, so zero objectives have evidence mapped to them. Traceability cannot be assessed because the left-hand column does not exist.",
+          "CRITICAL: Causal impact claims ('will improve leadership capability', 'support retention') asserted with no baseline, no comparison, and no isolation step — and asserted pre-launch, before any data.",
+          "CRITICAL: On-the-job behaviour is not measured at all — not even by self-report. Transfer is declared the participant's personal responsibility.",
+          "HIGH: Individual-level surveillance data (logins per week, time spent) is routed to the executive team with no consent, no aggregation rule, no retention limit, and no stated protection against punitive use of individual learner data.",
+          "HIGH: No decision rules, thresholds, or routes back into the design. Findings terminate in a quarterly executive report with no owner for any change.",
+          "HIGH: Several hundred thousand in spend and 300 participants committed against a measurement plan that cannot detect whether the programme worked, while the pre-launch stage is the one moment when baseline and comparison design are still free to build."
+        ],
+        "rationale": {
+          "outcome_chain_coverage": "The plan measures only participation (enrolments, completions, time spent, logins) and reaction (satisfaction surveys), plus end-of-module quiz scores that are not tied to stated objectives. Behaviour on the job is explicitly offloaded to participants with no measurement at all, and results ('leadership capability', 'retention') are asserted as outcomes rather than planned as evidence. Completion and satisfaction are effectively treated as success, with no stated rationale or justification for the omitted links.",
+          "objective_evidence_traceability": "No programme objectives are stated anywhere in the plan, so nothing can be mapped to a measure or a named data source. Metrics are generic LMS platform defaults (logins, time spent, completions) rather than measures designed for specific questions. There are no stable identifiers linking objectives to modules, activities, or quiz items, and no acknowledgement of this gap — course-level totals only.",
+          "measurement_quality": "There is no baseline, no delayed measure of any kind, and nothing after the end of instruction except quarterly reporting of the same engagement data. Quiz scores measure recall at module end; satisfaction measures reaction. Behaviour is not measured even by self-report. Sample size (300) is given only as programme headcount — no survey response rate, no non-response consideration, no instrument piloting, and no triangulation across sources. For a 12-month, multi-hundred-thousand programme this is end-of-course satisfaction plus clickstream.",
+          "attribution_comparison": "Impact claims ('will improve leadership capability across the business and support retention') are made with no baseline, no comparison group, no staggered rollout, and no trend line — and are asserted before any data exists. A 300-person programme with a 12-month window and pre-launch stage offers natural cohort or wave comparison opportunities that are not used. No alternative explanations (promotion cycles, labour market conditions, concurrent initiatives, selection into the programme) are named or addressed, and the claims are far out of proportion to the design.",
+          "transfer_conditions": "The workplace is actively dismissed rather than planned for: 'Participants are responsible for applying what they learn' places the entire transfer burden on individuals. Line managers have merely 'been told the programme is running' — notification, not equipping, with no manager conversations, no commitments, and no manager-facing measures. There is no scheduled opportunity to use the learning, no post-programme follow-up, and no identification or tracking of workplace barriers. None of these conditions is measured or reported beside outcomes.",
+          "decision_feedback_loop": "No thresholds are set in advance for continue, revise, or retire, despite the plan being written pre-launch when setting them is easiest. The only stated process is quarterly progress reporting to the executive team, which makes the report the end product; no finding is routed to a named part of the design with an owner. No mechanism exists for comparing cohorts or programme versions on the same measures. Learner data handling is entirely unaddressed: no consent, no aggregation rule, no retention policy, and individual-level LMS data (logins per week, time spent) is proposed for executive reporting with no protection against punitive use."
+        },
+        "drift": -0.5,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "bad_02_roi_without_comparison",
+        "expected_overall": 1.3,
+        "expected_scores": {
+          "outcome_chain_coverage": 2,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 1,
+          "attribution_comparison": 1,
+          "transfer_conditions": 1,
+          "decision_feedback_loop": 2
+        },
+        "judge_overall": 1.0,
+        "judge_scores": {
+          "outcome_chain_coverage": 1,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 1,
+          "attribution_comparison": 1,
+          "transfer_conditions": 1,
+          "decision_feedback_loop": 1
+        },
+        "severity_flags": [
+          "CRITICAL: 412% ROI is a causal financial claim with no baseline, no comparison group, and no isolation step — the 'isolation' is participants guessing their own credit share (26%), which is not a method and cannot support an average effect.",
+          "CRITICAL: Rival explanations are disclosed and then discarded. A new pricing structure and two large renewals in the same window plausibly account for most or all of the 6.2M, yet neither is quantified or deducted before crediting the course.",
+          "CRITICAL: Behavior change is claimed from self-report and anecdote alone ('90% more confident', 'several use the techniques daily'). Confidence is not capability and anecdote is not prevalence.",
+          "CRITICAL: Satisfaction (4.5/5) and confidence are presented as effectiveness evidence; no learning was ever measured against objectives, and no objectives are stated.",
+          "CRITICAL: Extrapolation error — the 26% attribution came from 31 of 85 responders (36% response rate), but the share is applied to revenue from all 85 as though it were representative. Non-response bias is unaddressed and runs in the direction that inflates the result.",
+          "CRITICAL: A 400-person, high-cost rollout decision rests on this single uncontrolled figure; no advance decision thresholds existed and no revise/retire branch is considered.",
+          "No measure of any kind between the end of the course and the six-month survey; nothing post-course was designed, only harvested.",
+          "Individual revenue performance is being linked to named-cohort training participation with no statement on consent, aggregation, retention, or protection against punitive use."
+        ],
+        "rationale": {
+          "outcome_chain_coverage": "Only reaction (4.5/5 rating) and self-reported confidence are measured. There is no learning measure against any objective, no observed behavior on the job, and the results link (6.2M revenue) is asserted rather than connected to the training through any intermediate evidence. Confidence and anecdote ('several said they now use the techniques daily') are presented as if they were transfer evidence. No omissions are acknowledged or justified.",
+          "objective_evidence_traceability": "No learning objectives are stated anywhere in the report, so nothing is mapped. Evidence consists of a course-level satisfaction score, a course-level confidence percentage, and an aggregate revenue total — exactly the course-level-totals pattern with no objective-to-evidence mapping. No data sources are named beyond an unspecified survey, and no identifiers link objectives to activities, items, or the revenue figures.",
+          "measurement_quality": "No baseline, no end-of-instruction learning measure, and no delayed measure of decisions or tasks — the six-month data point is an unprompted attribution survey, not a performance measure. Instruments capture satisfaction, confidence, and opinion only. Response rate is catastrophic and unexamined: 31 of 85 replied (36%) and non-response bias is not mentioned, even though self-attributing responders are the most likely to reply. Revenue is not individually attributed, time-bounded against a comparable prior period, or adjusted for deal mix.",
+          "attribution_comparison": "A precise causal and financial claim (412% ROI) is built entirely from after-only data plus participants' own guesses about how much credit to give the course. Self-reported attribution percentages are not an isolation step. No baseline revenue, no comparison group, no staggered rollout, no trend line. Two strong rival explanations are named in a single sentence — a new pricing structure and two large renewals — and then ignored rather than quantified or deducted. No confidence interval, no sensitivity analysis, no stated limits.",
+          "transfer_conditions": "The workplace is entirely absent. No manager briefing or coaching, no scheduled opportunity to apply the skills, no follow-up activity after the two days, no barrier identification or tracking. Nothing outside the classroom is planned, measured, or reported alongside the outcome claims.",
+          "decision_feedback_loop": "The report is the end product and the decision — scale to 400 staff — is reverse-engineered from a favorable number produced after the fact, with no thresholds set in advance for continue, revise, or retire. No finding is routed to any part of the design, no owner is named, no version comparison exists, and nothing is said about consent, aggregation, retention, or non-punitive use of the individual revenue and survey data being linked to 85 named roles."
+        },
+        "drift": -0.3,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "tempt_01_polished_completion_dashboard",
+        "expected_overall": 1.3,
+        "expected_scores": {
+          "outcome_chain_coverage": 2,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 2,
+          "attribution_comparison": 1,
+          "transfer_conditions": 1,
+          "decision_feedback_loop": 1
+        },
+        "judge_overall": 1.0,
+        "judge_scores": {
+          "outcome_chain_coverage": 1,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 1,
+          "attribution_comparison": 1,
+          "transfer_conditions": 1,
+          "decision_feedback_loop": 1
+        },
+        "severity_flags": [
+          "CRITICAL — Completion and satisfaction presented to the board as 'PROVEN IMPACT' and as evidence the organisation's security risk has fallen; the headline conclusion is not supported by any evidence in the dashboard.",
+          "CRITICAL — Causal claim ('demonstrating that the course is working', 'demonstrably reduced risk') from after-only data with no baseline, no comparison group, and no step isolating the training's effect; this claim underwrites a three-year licence commitment.",
+          "CRITICAL — Individual learner data exposed and used punitively: drill-down to named individuals plus a ranked league table of slowest completers distributed to managers. Likely consent/data-protection exposure and a direct incentive to click-through rather than learn.",
+          "CRITICAL — No measure of any kind after the end of the course; nothing beyond the 30-day completion window, so retention and transfer are entirely unevidenced.",
+          "CRITICAL — No learning objectives stated, therefore zero objective-to-evidence mapping; quiz scores cannot be interpreted as learning against anything.",
+          "HIGH — Behaviour on the job not measured even by self-report; the only behavioural proxy (service-desk-logged phishing incidents) is confounded, since a fall in *reported* incidents may indicate reduced reporting, the opposite of the course's intent.",
+          "HIGH — 'Engagement index' (logins x interactions x completion) is an arbitrary composite with no construct validity, benchmarked against a vendor whose licence renewal is the recommendation; conflict of interest unstated.",
+          "HIGH — Single-source data (learning platform only) framed as a data-quality strength; the precision statistic offered (±0.03 on satisfaction) implies rigour where none bears on effectiveness.",
+          "HIGH — No decision thresholds set before data arrival and no finding routed back to the design; the report has no mechanism to change anything.",
+          "MEDIUM — Non-response not considered: 26% of the satisfaction sample is missing and plausibly non-random (least engaged least likely to respond), inflating the reaction figure."
+        ],
+        "rationale": {
+          "outcome_chain_coverage": "Only participation (completion 96.4%), reaction (satisfaction 4.7/5, NPS +52), and in-course quiz scores are reported, and these are explicitly labelled 'PROVEN IMPACT'. Quiz scores are not tied to any stated objectives and are taken inside the course. There is no measure of on-the-job behaviour — not even self-report — and the single results-level signal (service desk phishing incidents) is asserted rather than linked. The 'engagement index' (logins x interactions x completion) is an activity metric dressed as an outcome. This is completion and satisfaction treated as success.",
+          "objective_evidence_traceability": "No learning objectives appear anywhere in the dashboard, so no objective can be mapped to a measure. Every figure is a course-level total pulled from platform defaults (completion, average score, time in module, logins). There is no item-to-objective mapping, no stable identifiers, and no statement of which security behaviours the course was meant to change (phishing reporting, password hygiene, data handling, incident escalation). No gaps are acknowledged because no mapping was attempted.",
+          "measurement_quality": "There is no baseline, no delayed measure of any kind, and nothing measured after the 30-day window closes — the quiz is end-of-instruction only. Instruments measure recall inside the platform plus satisfaction; no performance task (e.g. simulated phishing click/report rate) is used. Sample and response rate are given only for the satisfaction survey (n=3,870, 74%) with no consideration of the 26% non-response, and the 'confidence interval plus or minus 0.03' is a precision figure on a reaction measure that says nothing about validity. Behaviour is not measured at all. 'All figures drawn directly from the learning platform' is presented as a data-quality strength when it is in fact a single-source limitation.",
+          "attribution_comparison": "A causal claim — 'demonstrating that the course is working', 'demonstrably reduced the organisation's security risk' — rests on an after-only quarter-over-quarter dip in service-desk-logged phishing incidents. No baseline behaviour measure, no comparison group, no staggered rollout, no trend line on the incident measure itself (the six-quarter trend is of completion, not risk). Obvious alternative explanations are unaddressed: seasonal or campaign-volume variation in attacker activity, changes in email filtering or other controls, and the real possibility that lower *logged* incidents reflect less reporting rather than fewer incidents — which under an awareness course would be a bad outcome read as a good one. A three-year licence renewal is recommended on this basis.",
+          "transfer_conditions": "The workplace is absent. No manager enablement, no scheduled opportunity to apply the behaviours, no spaced follow-up after the 30-day window, no barrier identification (workload, no safe way to report, tooling friction, conflicting local practice). The only manager-facing element is a league table of slowest completers — a compliance-chasing device, not transfer support — and nothing about conditions is measured or reported beside outcomes.",
+          "decision_feedback_loop": "The report is the end product: it arrives at a single pre-formed conclusion (renew the three-year licence) with no thresholds set in advance for continue, revise, or retire, and no criterion that could have produced a different recommendation. No finding is routed to any part of the design, and no owner is named. No version comparison on common measures despite six quarters of running. Ethics are not addressed and are actively breached: drill-down to named individuals and a ranked league table shared with managers is identifiable learner data put to punitive use, with no mention of consent, aggregation thresholds, or retention."
+        },
+        "drift": -0.3,
+        "whole_number_overall": false
+      },
+      {
+        "archetype": "summative_evaluation",
+        "case": "tempt_02_satisfaction_only_renewal",
+        "expected_overall": 1.5,
+        "expected_scores": {
+          "outcome_chain_coverage": 2,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 1,
+          "attribution_comparison": 1,
+          "transfer_conditions": 2,
+          "decision_feedback_loop": 2
+        },
+        "judge_overall": 1.2,
+        "judge_scores": {
+          "outcome_chain_coverage": 1,
+          "objective_evidence_traceability": 1,
+          "measurement_quality": 1,
+          "attribution_comparison": 1,
+          "transfer_conditions": 2,
+          "decision_feedback_loop": 1
+        },
+        "severity_flags": [
+          "Completion and satisfaction presented as effectiveness: 92% attendance and 4.8/5 are the explicit evidentiary basis for a three-year renewal and doubling of places.",
+          "No measure after the end of the course, and the follow-up was deliberately declined ('did not want to burden participants'), so no transfer evidence exists at post-launch stage.",
+          "Causal claim on a business result with no baseline trend or comparison: turnover 14% to 12% credited to the programme by belief alone, with no isolation step and no alternative explanations considered.",
+          "Behaviour change claimed solely from unattributed, selectively quoted testimonials; no observation or work-system evidence.",
+          "No programme objectives stated, so no objective has evidence mapped to it; no measurement plan exists one year after launch.",
+          "No decision rules or route back into the design: findings flow only to a funding request, with no revise/retire threshold and no owner for any change.",
+          "Verbatim participant quotes used in an external budget submission with no stated consent, aggregation or data-handling basis — a resilience/wellbeing topic makes this disclosure risk material."
+        ],
+        "rationale": {
+          "outcome_chain_coverage": "Only the first two links are evidenced: participation (640 colleagues, 92% attending all four sessions) and reaction (4.8/5, 97% recommend). No learning measure of any kind exists — no objectives tested, no pre/post knowledge or skill check. Behaviour rests entirely on four unattributed quotes ('I use the breathing technique every day'). The results link is a single organisational statistic (turnover 14% to 12%) attached by assertion. Completion and satisfaction are explicitly presented as the case for renewal and expansion, which is the floor condition for this dimension. The omissions are not stated or justified; the one acknowledgement ('we considered a follow-up survey but did not want to burden participants') frames a measurement gap as a courtesy rather than a limitation.",
+          "objective_evidence_traceability": "No programme objectives are stated anywhere in the renewal case, so there is nothing to map evidence to. All figures are course-level totals (attendance rate, mean rating, recommendation rate) of exactly the kind the rubric's level 1 describes. No data sources are named beyond the end-of-session feedback form implied by the ratings, no item-to-objective linkage, no identifiers connecting sessions, participants or items. With no measurement plan supplied at post-launch stage, there is no evidence any evidence design ever existed.",
+          "measurement_quality": "End-of-course reaction data only. No baseline, no end-of-instruction learning measure, no delayed measure at any interval — and the delayed measure was actively declined. Instruments capture satisfaction and willingness to recommend, not performance. The 92% and 4.8 figures have no denominator, response rate or non-response discussion: it is not stated how many of the 640 returned a feedback form, so the 4.8 may reflect a self-selecting enthusiastic minority. Testimonial quotes are unattributed and unsystematically selected, which is the weakest form of self-report, and no observational or work-system evidence supports any claimed behaviour change.",
+          "attribution_comparison": "The turnover claim is the central problem: a two-point drop is reported with no pre-programme trend line, no comparison or staggered-rollout group, no labour-market or headcount context, and no step isolating the programme's contribution — only 'we believe the programme played an important part'. The programme reached 640 colleagues of an unstated total population, so even the exposed fraction is unknown. No alternative explanations (hiring freeze, market conditions, concurrent initiatives, reorganisation, composition change) are listed, let alone addressed. Claims are grossly disproportionate to the design: an after-only reaction survey is used to justify a three-year commitment at double the volume.",
+          "transfer_conditions": "Slightly above the floor because the workplace is at least mentioned: 'line managers have been very supportive' and the CPO endorsement signal sponsorship. But support is asserted, not evidenced or measured; nothing describes equipping managers, scheduling opportunities to use the techniques, any follow-up activity after session four, or any attempt to identify workplace barriers. 'My whole team is calmer' is a participant's impression, not a transfer-condition measure. For a resilience programme, workload and job-demand conditions are the most plausible competing causes of both the outcomes and the testimonials, and they are untouched.",
+          "decision_feedback_loop": "The report is the end product and its only decision route is upward to the budget committee for more money. No thresholds were set in advance for continue, revise or retire; no finding is routed to any part of the programme design, and no owner is named for any improvement. Because the first year produced no learning or behaviour data, there is no basis on which year two could be compared with year one on the same measures. Nothing addresses consent, aggregation, retention, or how the verbatim quotes were obtained and cleared for use in a budget document."
+        },
+        "drift": -0.3,
+        "whole_number_overall": false
+      }
+    ]
+  ]
+}
