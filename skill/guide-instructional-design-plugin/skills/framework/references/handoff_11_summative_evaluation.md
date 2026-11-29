@@ -258,9 +258,8 @@ Bibliographic details were checked on 2026-11-27: journal articles against Cross
 - Phillips, P.P., & Phillips, J.J. (2019). ROI Basics (2nd ed.). ATD Press.
 - Brinkerhoff, R.O. (2005). The Success Case Method: A strategic evaluation approach to increasing the value and effect of training. Advances in Developing Human Resources, 7(1), 86-101. https://doi.org/10.1177/1523422304272172
 - Thalheimer, W. (2018). The Learning-Transfer Evaluation Model: Sending Messages to Enable Learning Effectiveness. Work-Learning Research.
-- Kaufman, R., & Keller, J.M. (1994). Levels of evaluation: Beyond Kirkpatrick. Human Resource Development Quarterly, 5(4), 371-380. https://doi.org/10.1002/hrdq.3920050408
 - Kaufman, R. (2003). Value, value: Where is the value? Performance Improvement, 42(2), 36-38. https://doi.org/10.1002/pfi.4930420214
-- Dick, W., Carey, L., & Carey, J.O. (2015). The Systematic Design of Instruction (8th ed.). Pearson. (Chapter: Designing and Conducting Summative Evaluations)
+- Dick, W., Carey, L., & Carey, J.O. (2009). The Systematic Design of Instruction (7th ed.). Pearson. (Chapter: Designing and Conducting Summative Evaluations)
 - Scriven, M. (1967). The methodology of evaluation. In R.W. Tyler, R.M. Gagné, & M. Scriven (Eds.), Perspectives of Curriculum Evaluation. Rand McNally. (Formative and summative distinction) Read in the Social Science Education Consortium edition (ERIC ED014001).
 
 **Critiques and Evidence**
@@ -296,7 +295,7 @@ Bibliographic details were checked on 2026-11-27: journal articles against Cross
 - Giacumo, L.A., Villachica, S.W., & Stepich, D.A. (2025). Instructional Design for Organizational Justice. Routledge. (Chapter 12: implementation, summative evaluation, and continuous improvement)
 
 **Research Design**
-- Shadish, W.R., Cook, T.D., & Campbell, D.T. (2002). Experimental and Quasi-Experimental Designs for Generalized Causal Inference. Houghton Mifflin.
+- Shadish, W.R., Cook, T.D., & Campbell, D.T. (2002). Experimental and Quasi-Experimental Designs for Generalized Causal Inference. Houghton Mifflin. (Chapters 1 and 14)
 
 The models above are named with attribution and described in the author's own words. GUIDE is independent of, and not endorsed by, their authors or rights holders.
 

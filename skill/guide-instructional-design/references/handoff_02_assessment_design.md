@@ -34,8 +34,8 @@ Then run an evaluate-mode self-check against the scoring anchors below.
 | Dimension | Scale | Definition | Key Criteria |
 |-----------|-------|------------|--------------|
 | **Bloom's Alignment** | 1-5 | Does each item sit at the cognitive level its objective calls for? | Anderson et al. (2001) Revised Taxonomy: Remember → Understand → Apply → Analyze → Evaluate → Create; Knowledge types: Factual, Conceptual, Procedural, Metacognitive |
-| **Objective Congruence** | 1-5 | Do items match stated learning objectives? | Mager (1997): behavior + condition + criterion; Dick/Carey (2015) alignment methodology |
-| **Item Construction Quality** | 1-5 | Are stems clear, distractors plausible, items unambiguous? | Kubiszyn & Borich (2013) standards: clear stems, homogeneous distractors, single correct answer, no trick questions |
+| **Objective Congruence** | 1-5 | Do items match stated learning objectives? | Mager (1997): behavior + condition + criterion; Dick/Carey (2009) alignment methodology |
+| **Item Construction Quality** | 1-5 | Are stems clear, distractors plausible, items unambiguous? | Kubiszyn & Borich (2016) standards: clear stems, homogeneous distractors, single correct answer, no trick questions |
 | **Validity Evidence** | 1-5 | Does the assessment show content validity through domain sampling? | Test blueprint existence and adherence; coverage of full domain or key objectives |
 | **Reliability Considerations** | 1-5 | Are there enough items, appropriate difficulty, consistent scoring? | Item count (15+ norm-ref., 10-15 criterion-ref.); difficulty spread; clear rubric descriptors |
 | **Inclusivity & Fairness** | 1-5 | Are items free from bias, accessible, using inclusive language? | No stereotypes, cultural bias, ableist language, gendered pronouns; accessible for diverse learners |
@@ -167,8 +167,8 @@ When scoring < 4 on any dimension, recommend specific next steps:
 ## References
 
 - Anderson, L.W., Krathwohl, D.R. (eds.). (2001). *A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy*. Longman.
-- Dick, W., Carey, L., & Carey, J.O. (2015). *The Systematic Design of Instruction* (8th ed.). Pearson.
-- Kubiszyn, T., & Borich, G.D. (2013). *Educational Testing and Measurement* (10th ed.). Wiley.
+- Dick, W., Carey, L., & Carey, J.O. (2009). *The Systematic Design of Instruction* (7th ed.). Pearson.
+- Kubiszyn, T., & Borich, G.D. (2016). *Educational Testing and Measurement: Classroom Application and Practice* (11th ed.). Wiley.
 - Mager, R.F. (1997). *Preparing Instructional Objectives* (3rd ed.). Fearon Teachers Aids.
 
 ---

@@ -47,7 +47,8 @@ A course can score 5/5 on 02, 03, and 07 individually and still fail archetype 1
 - Anderson, L.W. & Krathwohl, D.R. (Eds.) (2001). *A Taxonomy for Learning, Teaching, and Assessing: A Revision of Bloom's Taxonomy of Educational Objectives*. Longman.
 - Webb, N.L. (1997). *Criteria for alignment of expectations and assessments in mathematics and science education*. CCSSO Research Monograph No. 6. (Depth of Knowledge framework.)
 - Mager, R.F. (1997). *Preparing Instructional Objectives* (3rd ed.). Center for Effective Performance.
-- Dick, W., Carey, L., & Carey, J.O. (2015). *The Systematic Design of Instruction* (8th ed.). Pearson.
+- Dick, W., Carey, L., & Carey, J.O. (2009). *The Systematic Design of Instruction* (7th ed.). Pearson.
+- Kubiszyn, T., & Borich, G.D. (2016). *Educational Testing and Measurement: Classroom Application and Practice* (11th ed.). Wiley. (Test blueprint.)
 - Wiggins, G., & McTighe, J. (2005). *Understanding by Design* (2nd ed.). ASCD. (Backward design and curriculum blueprint.)
 - Reigeluth, C.M. (1999). *Instructional-Design Theories and Models, Volume II: A New Paradigm of Instructional Theory*. Lawrence Erlbaum. (Elaboration Theory; vertical sequencing.)
 - van Merriënboer, J.J.G., & Kirschner, P.A. (2018). *Ten Steps to Complex Learning* (3rd ed.). Routledge. (4C/ID - Four-Component Instructional Design.)
@@ -193,7 +194,7 @@ Score: 1=Assessment tests fundamentally different behaviors than objectives stat
 - Is every piece of instruction tied to an objective?
 - No orphan objectives (stated but not taught or not tested)
 - No orphan instruction (taught but not aligned to any objective)
-- A blueprint or table of specifications is present or trivially derivable (Dick & Carey 2015; Wiggins & McTighe 2005)
+- A blueprint or table of specifications is present or trivially derivable (Kubiszyn & Borich 2016, test blueprint; Dick, Carey & Carey 2009, design evaluation chart; Wiggins & McTighe 2005)
 Score: 1=Objectives, instruction, and assessment are three independent lists; 3=Notable gaps; one objective not assessed, or substantial instruction tied to no objective; 5=Complete coverage, no orphans, blueprint derivable
 
 5. **Vertical Alignment** (1-5)

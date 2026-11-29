@@ -7,7 +7,7 @@ Feasibility & Practicality, Usability Engineering Integration.
 
 References:
 - Bordonaro, T. (1995). Formative Evaluation model.
-- Dick, W., Carey, L., & Carey, J.O. (2015). The Systematic Design of Instruction.
+- Dick, W., Carey, L., & Carey, J.O. (2009). The Systematic Design of Instruction.
 - Nielsen, J. (1994). Severity Ratings for Usability Problems.
 - Nielsen, J. (1994). Heuristic Evaluation methodology.
 

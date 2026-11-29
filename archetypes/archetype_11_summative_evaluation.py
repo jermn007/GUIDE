@@ -19,7 +19,7 @@ docs/archetype_11_evidence_and_decisions.md):
 - Baldwin, T.T., & Ford, J.K. (1988). Transfer of training: A review and directions for future research.
 - Shadish, W.R., Cook, T.D., & Campbell, D.T. (2002). Experimental and Quasi-Experimental Designs
   for Generalized Causal Inference.
-- Dick, W., Carey, L., & Carey, J.O. (2015). The Systematic Design of Instruction.
+- Dick, W., Carey, L., & Carey, J.O. (2009). The Systematic Design of Instruction.
 
 Author: Jeremy Terhune
 Copyright 2026 Jeremy Terhune

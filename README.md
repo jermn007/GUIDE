@@ -163,7 +163,7 @@ Good instruction is effective, efficient, and engaging (Merrill, 2002). Hirumi (
 </p>
 
 - **Effective:** the design follows theory, research, and documented best practice (Hannafin, Hannafin, Land and Oliver, 1997). This is the *grounded* in GUIDE.
-- **Efficient:** objectives, instructional strategies, and assessments agree with each other (Tyler, 1949; Bloom, 1956; Dick, Carey and Carey, 2015), so learners don't do wasted work.
+- **Efficient:** objectives, instructional strategies, and assessments agree with each other (Tyler, 1949; Bloom, 1956; Dick, Carey and Carey, 2009), so learners don't do wasted work.
 - **Engaging:** the design connects to learners' personal and professional goals and motivations (Keller's ARCS model, 1987 and 2010).
 
 ### Eleven archetypes across ADDIE

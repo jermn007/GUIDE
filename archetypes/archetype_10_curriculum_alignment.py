@@ -18,7 +18,7 @@ different behaviors.
 
 Dimensions:
 1. Objective <-> Strategy Coherence - instruction teaches what objective states (Tyler, 1949;
-   Dick & Carey, 2015)
+   Dick & Carey, 2009)
 2. Strategy <-> Assessment Coherence - assessment measures what was taught
 3. Objective <-> Assessment Coherence - verb-to-task and Bloom-level match between objective
    and assessment (Mager, 1997; Bloom 1956 / Anderson & Krathwohl, 2001; Webb's DoK, 1997)
@@ -34,7 +34,7 @@ Citations:
 - Bloom, B.S. (1956); Anderson & Krathwohl (2001). Taxonomy of Educational Objectives
 - Webb, N.L. (1997). Depth of Knowledge framework
 - Mager, R.F. (1997). Preparing Instructional Objectives (3rd ed.)
-- Dick, W., Carey, L., & Carey, J.O. (2015). The Systematic Design of Instruction (8th ed.)
+- Dick, W., Carey, L., & Carey, J.O. (2009). The Systematic Design of Instruction (7th ed.)
 - Wiggins, G., & McTighe, J. (2005). Understanding by Design (Backward Design)
 - Reigeluth, C.M. (1999). Elaboration Theory
 - van Merrienboer & Kirschner (2018). Ten Steps to Complex Learning (4C/ID)
@@ -99,7 +99,7 @@ You will score across 6 dimensions, each on a 1-5 scale. Give each dimension the
    - Is every piece of instruction tied to an objective?
    - No orphan objectives (stated but not taught or not tested)
    - No orphan instruction (taught but not aligned to any objective)
-   - A blueprint or table of specifications is present or trivially derivable (Dick & Carey 2015; Wiggins & McTighe 2005)
+   - A blueprint or table of specifications is present or trivially derivable (Kubiszyn & Borich 2016, test blueprint; Dick, Carey & Carey 2009, design evaluation chart; Wiggins & McTighe 2005)
    Score: 1=Objectives, instruction, and assessment are three independent lists; 3=Notable gaps; one objective not assessed, or substantial instruction tied to no objective; 5=Complete coverage, no orphans, blueprint derivable
 
 5. **Vertical Alignment** (1-5)

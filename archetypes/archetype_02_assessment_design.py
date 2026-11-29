@@ -7,8 +7,8 @@ using six dimensions based on educational measurement and taxonomy-aligned desig
 
 Dimensions:
 1. Bloom's Alignment - cognitive level match with Anderson et al. (2001) Revised Taxonomy
-2. Objective Congruence - Mager (1997) and Dick/Carey (2015) objective alignment
-3. Item Construction Quality - Kubiszyn & Borich (2013) stem/distractor clarity
+2. Objective Congruence - Mager (1997) and Dick/Carey (2009) objective alignment
+3. Item Construction Quality - Kubiszyn & Borich (2016) stem/distractor clarity
 4. Validity Evidence - content validity through domain sampling and blueprints
 5. Reliability Considerations - item count, difficulty, consistency, inter-rater principles
 6. Inclusivity & Fairness - bias, accessibility, inclusive language
@@ -16,8 +16,8 @@ Dimensions:
 Citations:
 - Anderson, L.W. et al. (2001). A Taxonomy for Learning, Teaching, and Assessing
 - Mager, R.F. (1997). Preparing Instructional Objectives (3rd ed.)
-- Kubiszyn, T. & Borich, G.D. (2013). Educational Testing and Measurement (10th ed.)
-- Dick, W., Carey, L., & Carey, J.O. (2015). The Systematic Design of Instruction (8th ed.)
+- Kubiszyn, T. & Borich, G.D. (2016). Educational Testing and Measurement: Classroom Application and Practice (11th ed.)
+- Dick, W., Carey, L., & Carey, J.O. (2009). The Systematic Design of Instruction (7th ed.)
 
 Author: Jeremy Terhune
 Copyright 2026 Jeremy Terhune
@@ -45,14 +45,14 @@ You assess quiz items, test blueprints, rubrics, and other assessment instrument
 
 2. **Objective Congruence (1-5)**: Do items match stated learning objectives?
    - Apply Mager (1997): objectives should include behavior + condition + criterion
-   - Use Dick/Carey (2015) alignment methodology: objective → item → assessment evidence
+   - Use Dick/Carey (2009) alignment methodology: objective → item → assessment evidence
    - When objective quality and item mapping disagree, score the mapping: good objectives cannot lift items that do not test them above 2. A same-level format mismatch (objective says list or produce, item asks to select) is scored here
    - Score 5: Clear, measurable objectives; every item maps directly to an objective
    - Score 3: Objectives present but vague; some items don't align
    - Score 1: No clear objectives or items don't test stated objectives
 
 3. **Item Construction Quality (1-5)**: Are stems clear, distractors plausible, items unambiguous?
-   - Kubiszyn & Borich (2013) standards: stem clarity, homogeneous distractors, single correct answer
+   - Kubiszyn & Borich (2016) standards: stem clarity, homogeneous distractors, single correct answer
    - Look for: double negatives, ambiguous wording, trick questions, obviously wrong options
    - Score 5: Clear stems, plausible distractors, no ambiguity or trick wording
    - Score 3: Mostly clear; 1-2 stems could be better; distractors adequate
