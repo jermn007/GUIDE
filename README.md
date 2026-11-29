@@ -15,6 +15,7 @@
 [![66 dimensions](https://img.shields.io/badge/dimensions-66-334155?style=flat-square)](skill/guide-instructional-design/references/00_archetype_index.md#the-66-dimensions-at-a-glance)
 [![14 agents](https://img.shields.io/badge/ADDIE_pipeline-14_agents-334155?style=flat-square)](skill/guide-instructional-design-plugin/PIPELINE.md)
 [![Claude Code plugin](https://img.shields.io/badge/Claude_Code-plugin-334155?style=flat-square)](#install)
+[![skills.sh](https://skills.sh/b/jermn007/GUIDE)](https://www.skills.sh/jermn007/guide)
 [![DOI 10.5281/zenodo.22949871](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.22949871-334155?style=flat-square)](https://doi.org/10.5281/zenodo.22949871)
 
 [Install](#install) · [Quick start](#quick-start) · [How it works](#how-it-works) · [Status](STATUS.md) · [Changelog](CHANGELOG.md) · [Cite](#license-and-citation)
@@ -79,6 +80,16 @@ With slash commands:
 > /plugin marketplace update guide
 > /plugin update guide-instructional-design@guide
 > ```
+
+**With the skills CLI (other agents)**
+
+GUIDE is listed on [skills.sh](https://www.skills.sh/jermn007/guide). Use this for an agent that reads the open skills format but does not take Claude plugins:
+
+```
+npx skills add jermn007/GUIDE
+```
+
+This installs four skills: `framework` (the rubrics), `evaluate`, `build`, and `pipeline`. `evaluate` and `build` need `framework` installed beside them. `pipeline` also needs the plugin's 14 agents, which the skills CLI does not copy, so for the full pipeline install the plugin instead.
 
 **Other ways to install**
 
