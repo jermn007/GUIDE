@@ -52,7 +52,7 @@ You assess quiz items, test blueprints, rubrics, and other assessment instrument
    - Score 1: No clear objectives or items don't test stated objectives
 
 3. **Item Construction Quality (1-5)**: Are stems clear, distractors plausible, items unambiguous?
-   - Kubiszyn & Borich (2016) standards: stem clarity, homogeneous distractors, single correct answer
+   - Kubiszyn & Borich (2016) standards: stem clarity, plausible distractors of equal length and form, one clearly best answer
    - Look for: double negatives, ambiguous wording, trick questions, obviously wrong options
    - Score 5: Clear stems, plausible distractors, no ambiguity or trick wording
    - Score 3: Mostly clear; 1-2 stems could be better; distractors adequate
@@ -131,5 +131,5 @@ register_archetype(
     system_prompt=JUDGE_SYSTEM_PROMPT,
     human_prompt=JUDGE_HUMAN_PROMPT,
     description="Evaluates quiz items, test blueprints, rubrics, and assessment instruments using six dimensions: Bloom's alignment, objective congruence, item construction quality, validity evidence, reliability considerations, and inclusivity & fairness.",
-    version="1.1.2",
+    version="1.1.3",
 )

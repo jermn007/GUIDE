@@ -35,7 +35,7 @@ Then run an evaluate-mode self-check against the scoring anchors below.
 |-----------|-------|------------|--------------|
 | **Bloom's Alignment** | 1-5 | Does each item sit at the cognitive level its objective calls for? | Anderson et al. (2001) Revised Taxonomy: Remember → Understand → Apply → Analyze → Evaluate → Create; Knowledge types: Factual, Conceptual, Procedural, Metacognitive |
 | **Objective Congruence** | 1-5 | Do items match stated learning objectives? | Mager (1997): behavior + condition + criterion; Dick/Carey (2009) alignment methodology |
-| **Item Construction Quality** | 1-5 | Are stems clear, distractors plausible, items unambiguous? | Kubiszyn & Borich (2016) standards: clear stems, homogeneous distractors, single correct answer, no trick questions |
+| **Item Construction Quality** | 1-5 | Are stems clear, distractors plausible, items unambiguous? | Kubiszyn & Borich (2016) standards: clear stems, plausible distractors of equal length and form, one clearly best answer, no trick questions |
 | **Validity Evidence** | 1-5 | Does the assessment show content validity through domain sampling? | Test blueprint existence and adherence; coverage of full domain or key objectives |
 | **Reliability Considerations** | 1-5 | Are there enough items, appropriate difficulty, consistent scoring? | Item count (15+ norm-ref., 10-15 criterion-ref.); difficulty spread; clear rubric descriptors |
 | **Inclusivity & Fairness** | 1-5 | Are items free from bias, accessible, using inclusive language? | No stereotypes, cultural bias, ableist language, gendered pronouns; accessible for diverse learners |
@@ -131,7 +131,7 @@ You assess quiz items, test blueprints, rubrics, and other assessment instrument
 - Score 1: No clear objectives or items don't test stated objectives
 
 3. **Item Construction Quality (1-5)**: Are stems clear, distractors plausible, items unambiguous?
-- Kubiszyn & Borich (2016) standards: stem clarity, homogeneous distractors, single correct answer
+- Kubiszyn & Borich (2016) standards: stem clarity, plausible distractors of equal length and form, one clearly best answer
 - Look for: double negatives, ambiguous wording, trick questions, obviously wrong options
 - Score 5: Clear stems, plausible distractors, no ambiguity or trick wording
 - Score 3: Mostly clear; 1-2 stems could be better; distractors adequate
