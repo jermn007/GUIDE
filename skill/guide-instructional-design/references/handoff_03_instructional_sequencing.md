@@ -81,6 +81,8 @@ Events may be reordered; score on whether each one is present, not on strict Gag
 - **2**: Sequence unclear; several items illogically placed.
 - **1**: Disorganized; no apparent sequence; major prerequisite violations.
 
+Pacing counts here in one respect only: whether the time allotted to each segment is plausible for what it asks of learners. Implausible timing lowers this score by at most one row. How long attention can be held belongs to archetype 09.
+
 ### Scaffolding & Gradual Release
 - **5**: Clear three-phase plan: initial support, guided practice, independent practice. Worked examples precede independent problems (Merrill).
 - **4**: Scaffolding present; mostly systematic; some fading is clear.
