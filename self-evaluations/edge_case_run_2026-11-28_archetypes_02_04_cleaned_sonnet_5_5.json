@@ -1,0 +1,1547 @@
+{
+  "guide_version": "3.5.0 + unreleased changes",
+  "date": "2026-11-28",
+  "backend": "cli (Claude Code 2.1.226)",
+  "model": "claude-sonnet-5-5",
+  "tolerance": 0.7,
+  "note": "Archetypes 02 (10 cases) and 04 (6 cases) only, three rounds on the reference judge. Archetype 02 was scored at commit 2a7183f, after its reference fields were renamed reviewer_notes and its judge prompt (v1.1.3) was reworded to credit Kubiszyn & Borich with what the book says about distractors. Archetype 04 was scored at commit 1ec674f, after its reference fields were renamed and the verdict text was removed from five of its artifacts. No expected score was changed before or after this run.",
+  "cases": 16,
+  "runs": [
+    {
+      "within_tolerance": 16,
+      "errors": 0,
+      "mean_drift": -0.24,
+      "mean_absolute_drift": 0.33,
+      "results": [
+        {
+          "archetype": "assessment_design",
+          "case": "good_01_wellaligned_quiz",
+          "expected_overall": 4.3,
+          "expected_scores": {
+            "blooms_alignment": 5,
+            "objective_congruence": 4,
+            "item_construction_quality": 4,
+            "validity_evidence": 5,
+            "reliability_considerations": 4,
+            "inclusivity_fairness": 4
+          },
+          "judge_overall": 3.83,
+          "judge_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 4,
+            "item_construction_quality": 3,
+            "validity_evidence": 4,
+            "reliability_considerations": 4,
+            "inclusivity_fairness": 4
+          },
+          "severity_flags": [
+            "Compensatory 8/10 mastery rule lets a student pass while missing both Evaluate items (5 and 9), so mastery of half of the stated unit objective (evaluating the Z-scheme) is not guaranteed.",
+            "Test-wise cues in items 5, 6 and 9 (key is the longest, most qualified option; item 9 distractors use absolutes such as 'in every environment'), and answer positions are skewed (key 'a' on 5 of 10 items, including 8–10; 'd' never keyed).",
+            "The 'no idioms' claim is not fully accurate. Figurative and jargon-heavy wording (for example 'span enough energy', 'oxygenic organisms', 'reducing power') in the higher-order items could disadvantage the two ELL students."
+          ],
+          "drift": -0.47,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "good_02_performancerubric",
+          "expected_overall": 4.2,
+          "expected_scores": {
+            "blooms_alignment": 5,
+            "objective_congruence": 4,
+            "item_construction_quality": 4,
+            "validity_evidence": 4,
+            "reliability_considerations": 4,
+            "inclusivity_fairness": 4
+          },
+          "judge_overall": 3.5,
+          "judge_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 3,
+            "item_construction_quality": 4,
+            "validity_evidence": 3,
+            "reliability_considerations": 4,
+            "inclusivity_fairness": 3
+          },
+          "severity_flags": [
+            "Criterion 4 (Communication, 25% of points) is not tied to any stated objective and has no Bloom level. Its sketch and vocabulary requirements can penalize ELL students and students with disabilities for factors unrelated to the science objective.",
+            "Fluid dynamics is named in the learning objective but only lightly assessed ('where relevant', basic inlet/outlet), so the rubric could award high scores without demonstrating this content strand.",
+            "There is no mastery threshold or cut score for a criterion-referenced rubric, so the 16-point total cannot by itself support a decision on whether the objective was met.",
+            "The rubric does not mention safety or water-potability guidance (for example, that filtered test water is not safe to drink), which matters for a high-school water-testing project."
+          ],
+          "drift": -0.7,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "bad_01_allrecall",
+          "expected_overall": 1.7,
+          "expected_scores": {
+            "blooms_alignment": 1,
+            "objective_congruence": 1,
+            "item_construction_quality": 2,
+            "validity_evidence": 1,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 2
+          },
+          "judge_overall": 1.67,
+          "judge_scores": {
+            "blooms_alignment": 1,
+            "objective_congruence": 1,
+            "item_construction_quality": 2,
+            "validity_evidence": 1,
+            "reliability_considerations": 2,
+            "inclusivity_fairness": 3
+          },
+          "severity_flags": [
+            "Critical misalignment: the objective calls for Analyze-level reasoning using models and empirical data, yet every item is Remember-level recall and none require analysis.",
+            "Roughly 10 of 15 items (e.g., insect legs, rabbit color, mammal body temperature, wolf lifespan, ecosystem coinage) are off-topic and do not assess predator-prey dynamics.",
+            "Item 1 has an invalid premise and a trick answer ('no Latin name'), and Item 3 is scientifically ambiguous (prey populations oscillate in Lotka-Volterra), so the keys can penalize correct understanding.",
+            "Items 5, 8, 10, 12 and 14 lack a single defensible correct answer.",
+            "Item 15 is worded 'Name one' but formatted as multiple choice, and Item 4 says 'Define' but is multiple choice, so the stem and format disagree.",
+            "No blueprint or objective-to-item map exists, and difficulty is uniformly trivial for a college-level course."
+          ],
+          "drift": -0.03,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "bad_02_ambiguous_poorly_written",
+          "expected_overall": 1.5,
+          "expected_scores": {
+            "blooms_alignment": 2,
+            "objective_congruence": 2,
+            "item_construction_quality": 1,
+            "validity_evidence": 1,
+            "reliability_considerations": 1,
+            "inclusivity_fairness": 3
+          },
+          "judge_overall": 2.0,
+          "judge_scores": {
+            "blooms_alignment": 2,
+            "objective_congruence": 2,
+            "item_construction_quality": 2,
+            "validity_evidence": 2,
+            "reliability_considerations": 1,
+            "inclusivity_fairness": 3
+          },
+          "severity_flags": [
+            "No answer key for most items and no scoring rubric for open-ended items Q4, Q10 and Q12. Scoring is explicitly subjective, so results cannot be reliable or defensible.",
+            "The 'apply knowledge to plant physiology problems' half of the objective is not assessed at all. The items are almost entirely recall, so the quiz does not measure the stated objective.",
+            "Q2 uses a double negative, and its key (False) is scientifically debatable, because the light-independent reactions stop without light-generated ATP and NADPH. Students who understand the content could be marked wrong.",
+            "Multiple items are flawed in construction. Q1 has a tag question, negative stem and negative option. Q3 has several defensible answers. Q5 and Q7 have throwaway distractors, and Q7 includes 'Photosynthesis' as an option for its own opposite. Q6 is vague and mislabeled as a trick question. Q12 is a leading opinion prompt unrelated to any objective.",
+            "There is no test blueprint, and coverage is skewed and narrow. It omits light-reaction products, the overall equation, C3/C4/CAM pathways and limiting-factor analysis.",
+            "The quiz contains in-line meta-comments such as '(Note: Double negative creates confusion...)' and 'insufficient cognitive level'. These show the flaws were known but not corrected, and they would leak into any student-facing version."
+          ],
+          "drift": 0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "borderline_01_gooditems_nocoverage",
+          "expected_overall": 3.7,
+          "expected_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 2,
+            "item_construction_quality": 5,
+            "validity_evidence": 3,
+            "reliability_considerations": 4,
+            "inclusivity_fairness": 4
+          },
+          "judge_overall": 3.17,
+          "judge_scores": {
+            "blooms_alignment": 3,
+            "objective_congruence": 3,
+            "item_construction_quality": 3,
+            "validity_evidence": 3,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 4
+          },
+          "severity_flags": [
+            "Item 11 is arguably double-keyed: amino acids stimulate glucagon secretion, so distractor (d) is defensible and the item may penalize knowledgeable learners.",
+            "Objective 3 (analyze diabetes) is tested by only 1 item, and the 9/12 cut score can be reached without answering it. The pass decision does not guarantee mastery of all three objectives.",
+            "The blueprint is skewed (67% glucose production) and is not mapped to the three objectives or to cognitive levels.",
+            "Test-wise cues are systematic: the correct option is usually the longest, 'd' is never correct, and items 1 and 3 give away each other's answer."
+          ],
+          "drift": -0.53,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "borderline_02_lowalignment_unclear_objectives",
+          "expected_overall": 3.0,
+          "expected_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 2,
+            "item_construction_quality": 4,
+            "validity_evidence": 2,
+            "reliability_considerations": 2,
+            "inclusivity_fairness": 4
+          },
+          "judge_overall": 2.83,
+          "judge_scores": {
+            "blooms_alignment": 3,
+            "objective_congruence": 3,
+            "item_construction_quality": 3,
+            "validity_evidence": 3,
+            "reliability_considerations": 2,
+            "inclusivity_fairness": 3
+          },
+          "severity_flags": [
+            "Written items 2, 6 and 8 have no rubric, model answers, or point values. These are the only items testing Understand, Create and Evaluate, so scoring is unreliable and the high-level objectives cannot be credibly measured.",
+            "The learning objectives are not measurable ('understand', 'know about', 'think critically'). Without behaviors, conditions and criteria, no item can be shown to demonstrate mastery.",
+            "Objective 3 (critical thinking) rests essentially on a single open-ended item (8) that has no criteria and no grounding in the unit content, so the objective is under-sampled.",
+            "Item 3 has an arguably defensible distractor (d) and a key that is longer than the other options. Item 10's key gives away the answer by naming 'biomagnification'."
+          ],
+          "drift": -0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "sample_01_single_item_apply_objective",
+          "expected_overall": 2.5,
+          "expected_scores": {
+            "blooms_alignment": 1,
+            "objective_congruence": 2,
+            "item_construction_quality": 3,
+            "validity_evidence": 2,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 4
+          },
+          "judge_overall": 2.67,
+          "judge_scores": {
+            "blooms_alignment": 1,
+            "objective_congruence": 2,
+            "item_construction_quality": 4,
+            "validity_evidence": 2,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 4
+          },
+          "severity_flags": [
+            "Cognitive-level mismatch: a Remember-level recall item is used for an Apply-level, performance-based objective. If many items in the full quiz look like this, the quiz will not show whether learners can de-escalate a complaint."
+          ],
+          "drift": 0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "complete_01_keyless_single_objective_quiz",
+          "expected_overall": 3.0,
+          "expected_scores": {
+            "blooms_alignment": 5,
+            "objective_congruence": 3,
+            "item_construction_quality": 2,
+            "validity_evidence": 2,
+            "reliability_considerations": 1,
+            "inclusivity_fairness": 5
+          },
+          "judge_overall": 2.5,
+          "judge_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 2,
+            "item_construction_quality": 2,
+            "validity_evidence": 2,
+            "reliability_considerations": 1,
+            "inclusivity_fairness": 4
+          },
+          "severity_flags": [
+            "Format/objective mismatch: the objective requires listing all four steps in order, but the quiz only has recognition items (select and true/false) that never assess the full ordered sequence.",
+            "No answer key or scoring guidance for a complete assessment.",
+            "Only 3 items, with a 50%-guessable true/false item. The quiz cannot support a reliable mastery decision.",
+            "Ambiguous or inconsistent step names: purge appears at the start and end, and 'Wipe the wand' / 'Wipe and purge' conflict. Q2 option (a) is partially correct, which undermines a single best answer."
+          ],
+          "drift": -0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "good_03_recall_quiz_for_recall_objectives",
+          "expected_overall": 4.0,
+          "expected_scores": {
+            "blooms_alignment": 5,
+            "objective_congruence": 4,
+            "item_construction_quality": 3,
+            "validity_evidence": 4,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 5
+          },
+          "judge_overall": 3.83,
+          "judge_scores": {
+            "blooms_alignment": 5,
+            "objective_congruence": 4,
+            "item_construction_quality": 3,
+            "validity_evidence": 4,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 4
+          },
+          "severity_flags": [
+            "Item 4 has corrupted option labelling ('a) Class B c) Class C b) Class D d) Class K'). It must be fixed before delivery because it can confuse test-takers.",
+            "Items 9–12 test one fact four times and cue each other: the answers to 9–11 give away item 12. They also make 33% of the quiz depend on one four-word sequence. With a 10/12 pass mark, a learner who misses the PASS block cannot pass, which makes the pass/fail decision overly sensitive to that single objective.",
+            "Objective 1 includes Class D, but no item has Class D as its answer, so the stated objective is only partly assessed.",
+            "Objective 3 requires listing the steps, but items 9–11 only ask for recognition of a single step. Item 12 supplies the words rather than asking for recall."
+          ],
+          "drift": -0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "borderline_03_norm_referenced_short_test",
+          "expected_overall": 3.3,
+          "expected_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 3,
+            "item_construction_quality": 4,
+            "validity_evidence": 3,
+            "reliability_considerations": 2,
+            "inclusivity_fairness": 4
+          },
+          "judge_overall": 2.83,
+          "judge_scores": {
+            "blooms_alignment": 3,
+            "objective_congruence": 2,
+            "item_construction_quality": 4,
+            "validity_evidence": 2,
+            "reliability_considerations": 2,
+            "inclusivity_fairness": 4
+          },
+          "severity_flags": [
+            "Placement uses a fixed 30/40/30 percentile split of this year's pool. Placement depends on who else applies, not on whether a student has the skills the course requires, so a strong applicant could be placed in Pre-Algebra in a strong year and a weak one in Algebra II in a weak year.",
+            "The test is not content-valid for the Algebra I versus Algebra II decision. It has no items on topics such as factoring, polynomials, functions, systems or radicals, and no item hard enough to identify Algebra II readiness.",
+            "Ten four-option items are too few for a high-stakes three-way placement. Guessing and ties at the boundaries can change a student's course.",
+            "There are no stated objectives or prerequisite-skill statements for the three courses, so the placement decisions cannot be justified or audited."
+          ],
+          "drift": -0.47,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "multimedia_design",
+          "case": "good_01_welldesigned_module",
+          "expected_overall": 5.0,
+          "expected_scores": {
+            "multimedia_principle_compliance": 5,
+            "extraneous_load_reduction": 5,
+            "intrinsic_load_management": 5,
+            "generative_processing_support": 5,
+            "interactivity_learner_control": 5,
+            "visual_design_information_architecture": 5
+          },
+          "judge_overall": 4.83,
+          "judge_scores": {
+            "multimedia_principle_compliance": 5,
+            "extraneous_load_reduction": 5,
+            "intrinsic_load_management": 5,
+            "generative_processing_support": 5,
+            "interactivity_learner_control": 4,
+            "visual_design_information_architecture": 5
+          },
+          "severity_flags": [
+            "Objective-to-practice alignment gap: Segment 3 asks for the product with the highest AVERAGE sale, but the demonstration only teaches 'Sum of Amount'. Changing the value-field summary to Average is never taught, so learners may fail the task through no fault of their own.",
+            "Segment 3 step feedback ('You selected Region. Good!') does not match the task. The question is about products, so Region is not the right field, and the feedback could confirm an incorrect step.",
+            "The learning objective mentions analyzing trends, and the Q3 practice question needs time filtering or date grouping. Neither filters nor date grouping is taught, so trend analysis is practiced without instruction.",
+            "Minor: 'Column Labels = Dimensions' and 'Row Labels = Categories' are imprecise. Both are categorical fields, which may confuse learners later."
+          ],
+          "drift": -0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "multimedia_design",
+          "case": "good_02_instructionalvideo",
+          "expected_overall": 4.8,
+          "expected_scores": {
+            "multimedia_principle_compliance": 5,
+            "extraneous_load_reduction": 5,
+            "intrinsic_load_management": 5,
+            "generative_processing_support": 5,
+            "interactivity_learner_control": 4,
+            "visual_design_information_architecture": 5
+          },
+          "judge_overall": 4.33,
+          "judge_scores": {
+            "multimedia_principle_compliance": 5,
+            "extraneous_load_reduction": 5,
+            "intrinsic_load_management": 4,
+            "generative_processing_support": 5,
+            "interactivity_learner_control": 3,
+            "visual_design_information_architecture": 4
+          },
+          "severity_flags": [
+            "Possible content accuracy problem, worth verifying against Google's current behavior before release. To my knowledge, Google's documented exclusion operator is the minus sign (-hoax), not NOT. A capitalized NOT is typically treated as an ordinary search word. AND is also implicit, since Google already requires all terms by default, so the video's AND 'narrowing' demo may show no real change. If so, the NOT demo ('crossed-out' results) and the practice query 'sustainable agriculture AND organic NOT pesticide' would not behave as taught. That would teach graduate researchers an incorrect mental model, and it undermines the stated objective, which names AND and NOT.",
+            "The only practice task has no feedback and no way to check understanding. The learner cannot tell whether the search worked or whether they understood it, and three of the five target operators are never practiced.",
+            "The 200 million to 15,000 results animation and the before/after counts risk implying that Google's result counts are exact or that fewer results means better results. Neither is the case for academic searching."
+          ],
+          "drift": -0.47,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "multimedia_design",
+          "case": "bad_01_walloftext",
+          "expected_overall": 1.2,
+          "expected_scores": {
+            "multimedia_principle_compliance": 1,
+            "extraneous_load_reduction": 1,
+            "intrinsic_load_management": 1,
+            "generative_processing_support": 2,
+            "interactivity_learner_control": 1,
+            "visual_design_information_architecture": 1
+          },
+          "judge_overall": 1.17,
+          "judge_scores": {
+            "multimedia_principle_compliance": 1,
+            "extraneous_load_reduction": 1,
+            "intrinsic_load_management": 1,
+            "generative_processing_support": 2,
+            "interactivity_learner_control": 1,
+            "visual_design_information_architecture": 1
+          },
+          "severity_flags": [
+            "Accessibility failure: no captions and no transcript for a 60-minute audio-driven module. Deaf or hard-of-hearing learners cannot access it, and it is likely non-compliant with accessibility requirements (e.g., WCAG/Section 508).",
+            "No practice, knowledge checks or application activities. The objective cannot be verified, and managers get no chance to practice giving feedback.",
+            "One unsegmented 60-minute continuous video with dense bullet slides. This is the live lecture repackaged, not designed for asynchronous e-learning, and it will overload learners and drive drop-off.",
+            "Redundancy plus decorative backgrounds: narration reads the on-screen bullets while text sits over photos and clip art. This violates the redundancy, coherence and signaling principles together.",
+            "12pt body text with no hierarchy is unreadable on typical video playback.",
+            "No instructional visuals or worked examples for the core skill (the feedback conversation). Slide 6 promises templates and tools (SBI, 360 feedback) that are not provided.",
+            "No learning objectives slide, so learners lack direction and nothing can be tied back to the objective."
+          ],
+          "drift": -0.03,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "multimedia_design",
+          "case": "bad_02_redundancy_onscreen_text",
+          "expected_overall": 2.0,
+          "expected_scores": {
+            "multimedia_principle_compliance": 2,
+            "extraneous_load_reduction": 1,
+            "intrinsic_load_management": 2,
+            "generative_processing_support": 2,
+            "interactivity_learner_control": 2,
+            "visual_design_information_architecture": 3
+          },
+          "judge_overall": 1.67,
+          "judge_scores": {
+            "multimedia_principle_compliance": 3,
+            "extraneous_load_reduction": 1,
+            "intrinsic_load_management": 1,
+            "generative_processing_support": 2,
+            "interactivity_learner_control": 1,
+            "visual_design_information_architecture": 2
+          },
+          "severity_flags": [
+            "Redundancy violation: the entire script is displayed on screen word for word while being narrated, and with captions on the same text appears twice at once.",
+            "Animation is not cued to narration: the helix unwinding is still in progress when the narration has moved on, which breaks temporal contiguity.",
+            "Key enzymes are not labeled or named in the animation, so the learning objective of identifying enzyme roles is not supported visually. This includes helicase, polymerase and ligase.",
+            "No interaction or knowledge checks, so there is no way to check whether learners meet the objective of explaining the steps and identifying enzyme roles.",
+            "A single unsegmented 8-minute video presents dense, multi-step content with no learner-paced breaks.",
+            "No separate transcript is provided, an accessibility gap. Captions exist, but they duplicate on-screen text rather than providing a distinct, usable alternative."
+          ],
+          "drift": -0.33,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "multimedia_design",
+          "case": "borderline_01_goodvisuals_lowinteraction",
+          "expected_overall": 4.3,
+          "expected_scores": {
+            "multimedia_principle_compliance": 5,
+            "extraneous_load_reduction": 5,
+            "intrinsic_load_management": 5,
+            "generative_processing_support": 4,
+            "interactivity_learner_control": 2,
+            "visual_design_information_architecture": 5
+          },
+          "judge_overall": 4.33,
+          "judge_scores": {
+            "multimedia_principle_compliance": 5,
+            "extraneous_load_reduction": 5,
+            "intrinsic_load_management": 5,
+            "generative_processing_support": 5,
+            "interactivity_learner_control": 2,
+            "visual_design_information_architecture": 4
+          },
+          "severity_flags": [
+            "The learning objective says learners will \"apply\" the phases to a case study, but the case study collects no responses. The questions are displayed as text and followed by a static answer key, so application is never practiced or assessed.",
+            "Quiz feedback is only \"Correct!\" or \"Try again.\" and explains nothing. Q4–5 and most of the quiz are recall, with a single scenario question, so the 80% pass mark does not measure application.",
+            "There is no menu or random-access navigation, and pacing controls for the videos are unspecified. This limits learner control for an asynchronous professional audience."
+          ],
+          "drift": 0.03,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "multimedia_design",
+          "case": "borderline_02_poornarration_goodvisuals",
+          "expected_overall": 2.5,
+          "expected_scores": {
+            "multimedia_principle_compliance": 4,
+            "extraneous_load_reduction": 3,
+            "intrinsic_load_management": 2,
+            "generative_processing_support": 1,
+            "interactivity_learner_control": 1,
+            "visual_design_information_architecture": 4
+          },
+          "judge_overall": 2.0,
+          "judge_scores": {
+            "multimedia_principle_compliance": 3,
+            "extraneous_load_reduction": 2,
+            "intrinsic_load_management": 1,
+            "generative_processing_support": 2,
+            "interactivity_learner_control": 1,
+            "visual_design_information_architecture": 3
+          },
+          "severity_flags": [
+            "Narration pace (~190 wpm) with no pauses between segments, delivered over 8 unsegmented minutes, far exceeds novice processing capacity.",
+            "Terms are not defined (e.g., frequentist inference, standard error, significance level, one-/two-tailed, test statistic) and there is no pre-training for a learner whose prior knowledge is only basic probability and the normal distribution.",
+            "No interaction, practice or assessment anywhere, and nothing follows the video, so none of the learning objectives is checked.",
+            "Visuals are not synchronized with or referred to by the narration (Segments 2, 3, 4, 5). Learners cannot tell which curve matches which equation or what the shaded tails mean, and there are no signaling cues.",
+            "Instructional error left in the final video: 'two-sample t-test... no, one-sample t-test' in the worked example, unedited, which is confusing for novices.",
+            "The p-value, the central concept in the objective, is given as P(data | H₀) with no interpretive explanation. 'P(data | H₀)' is a loose rendering of the definition just given, and the one example ends at 'We reject H₀' without interpreting the p-value or addressing common misconceptions.",
+            "The worked example omits the calculation steps and the degrees of freedom or the t-distribution lookup, so learners cannot follow how -3.54 leads to p = 0.001."
+          ],
+          "drift": -0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        }
+      ]
+    },
+    {
+      "within_tolerance": 16,
+      "errors": 0,
+      "mean_drift": -0.27,
+      "mean_absolute_drift": 0.36,
+      "results": [
+        {
+          "archetype": "assessment_design",
+          "case": "good_01_wellaligned_quiz",
+          "expected_overall": 4.3,
+          "expected_scores": {
+            "blooms_alignment": 5,
+            "objective_congruence": 4,
+            "item_construction_quality": 4,
+            "validity_evidence": 5,
+            "reliability_considerations": 4,
+            "inclusivity_fairness": 4
+          },
+          "judge_overall": 3.67,
+          "judge_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 4,
+            "item_construction_quality": 3,
+            "validity_evidence": 4,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 4
+          },
+          "severity_flags": [
+            "Answer-position pattern: option d is never keyed and option a is keyed in 5 of 10 items, so students can exploit it.",
+            "Length cue: the keyed option is the longest or most elaborate in 7 of 10 items (2, 4, 5, 6, 8, 9, 10). Item 9 is the worst case, with a long hedged key against short absolute distractors.",
+            "Item 8 is labeled Analyze but is a recall of the chain's role, and it does not match Objective 4's 'compare ... and predict'. The chain's role is not tested under Objective 2, which names it.",
+            "The claim of 'no idioms' is contradicted by phrases such as 'make up for' and 'run out'. Items 5 and 9 contain dense, multi-clause options that may disadvantage ELL students.",
+            "At 10 items with an 8/10 cut score, mastery decisions rest on very few data points, and two of those items (3 and 7) test arithmetic on a given ratio rather than the unit's analysis and evaluation goals."
+          ],
+          "drift": -0.63,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "good_02_performancerubric",
+          "expected_overall": 4.2,
+          "expected_scores": {
+            "blooms_alignment": 5,
+            "objective_congruence": 4,
+            "item_construction_quality": 4,
+            "validity_evidence": 4,
+            "reliability_considerations": 4,
+            "inclusivity_fairness": 4
+          },
+          "judge_overall": 3.67,
+          "judge_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 4,
+            "item_construction_quality": 4,
+            "validity_evidence": 3,
+            "reliability_considerations": 4,
+            "inclusivity_fairness": 3
+          },
+          "severity_flags": [
+            "The objective requires a 'functional' system, but no criterion explicitly scores whether the filter performs to a defined standard. Test results feed Criterion 3 only as evidence of evaluation, not as a performance outcome.",
+            "Fluid dynamics is a named content strand but has no dedicated criterion or consistent descriptor language. It appears only as a conditional ('where relevant') in Criterion 1 and as flow control in Criteria 2-3.",
+            "Criterion 4 (Communication) is weighted 25% with no matching objective, and it grades vocabulary and writing in a way that can disadvantage ELL and disabled students without addressing the science objective."
+          ],
+          "drift": -0.53,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "bad_01_allrecall",
+          "expected_overall": 1.7,
+          "expected_scores": {
+            "blooms_alignment": 1,
+            "objective_congruence": 1,
+            "item_construction_quality": 2,
+            "validity_evidence": 1,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 2
+          },
+          "judge_overall": 1.67,
+          "judge_scores": {
+            "blooms_alignment": 1,
+            "objective_congruence": 1,
+            "item_construction_quality": 2,
+            "validity_evidence": 1,
+            "reliability_considerations": 2,
+            "inclusivity_fairness": 3
+          },
+          "severity_flags": [
+            "Fundamental misalignment: the stated objective is Analyze, but all 15 items are Remember-level recall.",
+            "At least 8 of 15 items (e.g., 7, 8, 13, 14, 9, 12, 5, 15) are off-topic or trivial relative to predator-prey dynamics and the modeling objective.",
+            "Several items have ambiguous or factually contestable keys (item 3 'oscillates', item 5 fastest hunter, item 8 rabbit color, item 12 biome, item 13 temperature, item 14 wolf lifespan).",
+            "Item 1 is invalid as written: 'the scientific name for a predator' has no meaningful answer, and 'no Latin name' is not a coherent option.",
+            "No blueprint or coverage map, so the quiz cannot support valid inferences about mastery of the objective."
+          ],
+          "drift": -0.03,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "bad_02_ambiguous_poorly_written",
+          "expected_overall": 1.5,
+          "expected_scores": {
+            "blooms_alignment": 2,
+            "objective_congruence": 2,
+            "item_construction_quality": 1,
+            "validity_evidence": 1,
+            "reliability_considerations": 1,
+            "inclusivity_fairness": 3
+          },
+          "judge_overall": 2.0,
+          "judge_scores": {
+            "blooms_alignment": 2,
+            "objective_congruence": 2,
+            "item_construction_quality": 2,
+            "validity_evidence": 1,
+            "reliability_considerations": 2,
+            "inclusivity_fairness": 3
+          },
+          "severity_flags": [
+            "The Apply component of the objective is essentially untested. There are no scenario, data, or problem-solving items, and most items are Remember-level.",
+            "There is no blueprint and coverage is narrow. Photosynthetic pathways (light reactions vs. Calvin cycle detail, electron transport, C3/C4/CAM) are barely tested.",
+            "Items 4 and 10 have no rubric and the scoring is explicitly subjective. There is no complete answer key, so scoring is unreliable.",
+            "Item 2 has a double negative and a contestable key. The light-independent reactions depend on ATP and NADPH from the light reactions, so 'False' is debatable.",
+            "Items 1, 2, 5, 6, 7, 8, and 12 are defective: leading or negative stems, implausible or circular distractors, a yes/no format, and an unscorable opinion prompt.",
+            "Reviewer annotations (e.g., 'trick question', 'insufficient cognitive level', '← CORRECT') are embedded in the student-facing quiz text, and item 6 is itself labeled a 'trick question'.",
+            "The objective itself is not measurable under Mager. It uses 'understand' with no condition or criterion, and 'pathways' is undefined."
+          ],
+          "drift": 0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "borderline_01_gooditems_nocoverage",
+          "expected_overall": 3.7,
+          "expected_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 2,
+            "item_construction_quality": 5,
+            "validity_evidence": 3,
+            "reliability_considerations": 4,
+            "inclusivity_fairness": 4
+          },
+          "judge_overall": 3.17,
+          "judge_scores": {
+            "blooms_alignment": 3,
+            "objective_congruence": 3,
+            "item_construction_quality": 3,
+            "validity_evidence": 3,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 4
+          },
+          "severity_flags": [
+            "Objective 3 (analyzing diabetes disorders) is assessed by a single item, so a pass says almost nothing about that objective.",
+            "The cut score (9/12) can be reached without demonstrating Apply or Analyze skills, because 8 recall items could supply most of the points.",
+            "Blueprint weighting is heavily skewed (67% glucose production) and does not reflect the three stated objectives.",
+            "Item 11 is arguably ambiguous because elevated amino acids also stimulate glucagon secretion.",
+            "Items 1, 3 and 8 are redundant and cue one another."
+          ],
+          "drift": -0.53,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "borderline_02_lowalignment_unclear_objectives",
+          "expected_overall": 3.0,
+          "expected_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 2,
+            "item_construction_quality": 4,
+            "validity_evidence": 2,
+            "reliability_considerations": 2,
+            "inclusivity_fairness": 4
+          },
+          "judge_overall": 3.0,
+          "judge_scores": {
+            "blooms_alignment": 3,
+            "objective_congruence": 3,
+            "item_construction_quality": 3,
+            "validity_evidence": 3,
+            "reliability_considerations": 2,
+            "inclusivity_fairness": 4
+          },
+          "severity_flags": [
+            "The three written, higher-order items (2, 6, 8) have no rubric, exemplar or point values. Scoring will be inconsistent, and the total score and mastery cut are undefined.",
+            "The learning objectives are unmeasurable ('understand', 'know about', 'think critically'). There is no behavior, condition or criterion, and no item-to-objective map, so alignment cannot be verified.",
+            "The critical-thinking objective is tested by a single open-ended item (8). It has no criteria or data, it is not tied to unit content, and it is an opinion prompt, so it cannot validly or reliably measure critical thinking.",
+            "Item 10's correct option is cued by the added term '(biomagnification)'. Item 3's options are compound and conditional, so a careful student could argue for more than one answer.",
+            "There is no test blueprint, and Bloom labels are inaccurate for some items (item 10 labeled Apply is actually recall or comprehension)."
+          ],
+          "drift": 0.0,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "sample_01_single_item_apply_objective",
+          "expected_overall": 2.5,
+          "expected_scores": {
+            "blooms_alignment": 1,
+            "objective_congruence": 2,
+            "item_construction_quality": 3,
+            "validity_evidence": 2,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 4
+          },
+          "judge_overall": 2.67,
+          "judge_scores": {
+            "blooms_alignment": 1,
+            "objective_congruence": 2,
+            "item_construction_quality": 4,
+            "validity_evidence": 2,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 4
+          },
+          "severity_flags": [
+            "Cognitive-level mismatch: a Remember-level recall item is used for an Apply-level objective, so a correct answer is not evidence the learner can de-escalate a call.",
+            "If this item is typical of the rest of the quiz, the quiz would certify objective mastery on recall alone. Check the other items for the same pattern."
+          ],
+          "drift": 0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "complete_01_keyless_single_objective_quiz",
+          "expected_overall": 3.0,
+          "expected_scores": {
+            "blooms_alignment": 5,
+            "objective_congruence": 3,
+            "item_construction_quality": 2,
+            "validity_evidence": 2,
+            "reliability_considerations": 1,
+            "inclusivity_fairness": 5
+          },
+          "judge_overall": 2.5,
+          "judge_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 2,
+            "item_construction_quality": 2,
+            "validity_evidence": 2,
+            "reliability_considerations": 1,
+            "inclusivity_fairness": 4
+          },
+          "severity_flags": [
+            "No item tests the stated objective: learners are never asked to list all four steps in order, and the quiz checks only the first step, the last step, and one pairwise order.",
+            "Q1 has an ambiguous key. Purging the wand before steaming is standard practice, so option (a) may be correct as well as (b).",
+            "The step vocabulary is inconsistent. Q2 merges 'wipe' and 'purge' into one option while Q1 treats them as separate steps, so the four-step procedure is undefined.",
+            "No answer key or scoring guide is provided for what is presented as the complete quiz.",
+            "Only three items, one of them a 50%-guess true/false, cannot support a mastery decision."
+          ],
+          "drift": -0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "good_03_recall_quiz_for_recall_objectives",
+          "expected_overall": 4.0,
+          "expected_scores": {
+            "blooms_alignment": 5,
+            "objective_congruence": 4,
+            "item_construction_quality": 3,
+            "validity_evidence": 4,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 5
+          },
+          "judge_overall": 3.5,
+          "judge_scores": {
+            "blooms_alignment": 5,
+            "objective_congruence": 3,
+            "item_construction_quality": 3,
+            "validity_evidence": 3,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 4
+          },
+          "severity_flags": [
+            "Item 4 has malformed, out-of-sequence option labels (a, c, b, d), which risks misreading and mis-scoring on a pass/fail safety assessment.",
+            "Objective 3 ('list' the PASS steps) is tested by selection (items 9-11) and by reordering words supplied in the stem (item 12), so unaided recall is never tested.",
+            "Four of 12 items (33%) test one four-step sequence, and items 9-12 cue each other. This inflates scores and weakens the 10/12 pass decision.",
+            "Content gaps: Class D fires are never identified as a class (Objective 1), and the Class A and Class B extinguisher pairings (Objective 2) are not directly tested."
+          ],
+          "drift": -0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "borderline_03_norm_referenced_short_test",
+          "expected_overall": 3.3,
+          "expected_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 3,
+            "item_construction_quality": 4,
+            "validity_evidence": 3,
+            "reliability_considerations": 2,
+            "inclusivity_fairness": 4
+          },
+          "judge_overall": 2.67,
+          "judge_scores": {
+            "blooms_alignment": 3,
+            "objective_congruence": 2,
+            "item_construction_quality": 4,
+            "validity_evidence": 2,
+            "reliability_considerations": 2,
+            "inclusivity_fairness": 3
+          },
+          "severity_flags": [
+            "Placement uses fixed percentile quotas (30/40/30) against the current applicant pool. A student's course depends on peer performance rather than demonstrated readiness, which is a decision-validity and fairness problem. The same ability can be placed differently across years.",
+            "The test has only 10 items but makes a high-stakes three-way placement. Score ties at cut points and a large measurement error make misplacement likely.",
+            "No content distinguishes Algebra I readiness from Algebra II readiness. The most advanced skills are one- and two-step linear equations and exponent rules, so the top-tier placement is unsupported.",
+            "No stated objectives or course-prerequisite blueprint link items to the three courses.",
+            "The difficulty spread is narrow and mostly easy, which makes a ceiling effect likely and weakens discrimination at the upper cut."
+          ],
+          "drift": -0.63,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "multimedia_design",
+          "case": "good_01_welldesigned_module",
+          "expected_overall": 5.0,
+          "expected_scores": {
+            "multimedia_principle_compliance": 5,
+            "extraneous_load_reduction": 5,
+            "intrinsic_load_management": 5,
+            "generative_processing_support": 5,
+            "interactivity_learner_control": 5,
+            "visual_design_information_architecture": 5
+          },
+          "judge_overall": 4.83,
+          "judge_scores": {
+            "multimedia_principle_compliance": 5,
+            "extraneous_load_reduction": 5,
+            "intrinsic_load_management": 5,
+            "generative_processing_support": 5,
+            "interactivity_learner_control": 4,
+            "visual_design_information_architecture": 5
+          },
+          "severity_flags": [
+            "Objective-to-practice misalignment: the Segment 3 task asks for the product with the highest AVERAGE sale, but the demo only teaches 'Sum of Amount'. Changing a value field to Average is never taught. Step feedback ('You selected Region') also does not match a product-focused question.",
+            "The objective promises analysis of trends, but no trend or time-based analysis (e.g., grouping dates by month or quarter) is taught or practiced. The only analysis is comparing regions and products.",
+            "Terminology is imprecise: 'Column Labels = Dimensions' and 'Row Labels = Categories' are not standard Excel definitions and could create misconceptions."
+          ],
+          "drift": -0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "multimedia_design",
+          "case": "good_02_instructionalvideo",
+          "expected_overall": 4.8,
+          "expected_scores": {
+            "multimedia_principle_compliance": 5,
+            "extraneous_load_reduction": 5,
+            "intrinsic_load_management": 5,
+            "generative_processing_support": 5,
+            "interactivity_learner_control": 4,
+            "visual_design_information_architecture": 5
+          },
+          "judge_overall": 4.33,
+          "judge_scores": {
+            "multimedia_principle_compliance": 5,
+            "extraneous_load_reduction": 5,
+            "intrinsic_load_management": 4,
+            "generative_processing_support": 4,
+            "interactivity_learner_control": 3,
+            "visual_design_information_architecture": 5
+          },
+          "severity_flags": [
+            "Possible content-accuracy problem to verify before release: Google's documented exclusion operator is the minus sign (-hoax), and Google does not treat NOT as a Boolean operator. AND is also implied by default. If the demos don't behave as shown, the 'results with hoax crossed out' visual and the practice query ('sustainable agriculture AND organic NOT pesticide') could mislead learners and undermine the objective.",
+            "The practice challenge has no feedback or check. Learners cannot tell whether their results are correct or what they should have seen, so the objective (use operators to find relevant academic sources) is not verified.",
+            "The practice task covers only AND and NOT. OR, site: and filetype: are never practiced, and no task has the learner combine operators or select sources, which is the stated objective."
+          ],
+          "drift": -0.47,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "multimedia_design",
+          "case": "bad_01_walloftext",
+          "expected_overall": 1.2,
+          "expected_scores": {
+            "multimedia_principle_compliance": 1,
+            "extraneous_load_reduction": 1,
+            "intrinsic_load_management": 1,
+            "generative_processing_support": 2,
+            "interactivity_learner_control": 1,
+            "visual_design_information_architecture": 1
+          },
+          "judge_overall": 1.17,
+          "judge_scores": {
+            "multimedia_principle_compliance": 1,
+            "extraneous_load_reduction": 1,
+            "intrinsic_load_management": 1,
+            "generative_processing_support": 2,
+            "interactivity_learner_control": 1,
+            "visual_design_information_architecture": 1
+          },
+          "severity_flags": [
+            "Accessibility: no captions and no transcript for a 60-minute audio-driven module. Deaf and hard-of-hearing learners cannot access the content, and this likely fails accessibility requirements.",
+            "No practice, knowledge checks or assessment of any kind. The objective ('understand principles of effective feedback') cannot be verified, and nothing lets learners apply the content, such as the SBI model.",
+            "A live-lecture recording was repurposed with no adaptation. It is a single 60-minute unsegmented video with no learner control beyond scrubbing.",
+            "Redundancy and overload: the narration reads dense bullets aloud while the same text is on screen. Slides carry 5-8 bullets at 12pt, all the same size and weight.",
+            "Every graphic is decorative, and text sits on top of the images. This adds extraneous load and risks contrast and readability problems. There are no instructional visuals.",
+            "The learning objective is vague and never shown on a slide. There is no objectives slide, so learners do not know what they should be able to do.",
+            "Slide 6 names tools (SBI templates, 360 tools and others) but provides no templates, examples or links, so the resource slide gives learners nothing to use.",
+            "Slide 2 cites 'the literature' in the narration without a source, and the content is generic with no concrete examples or scenarios."
+          ],
+          "drift": -0.03,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "multimedia_design",
+          "case": "bad_02_redundancy_onscreen_text",
+          "expected_overall": 2.0,
+          "expected_scores": {
+            "multimedia_principle_compliance": 2,
+            "extraneous_load_reduction": 1,
+            "intrinsic_load_management": 2,
+            "generative_processing_support": 2,
+            "interactivity_learner_control": 2,
+            "visual_design_information_architecture": 3
+          },
+          "judge_overall": 1.33,
+          "judge_scores": {
+            "multimedia_principle_compliance": 3,
+            "extraneous_load_reduction": 1,
+            "intrinsic_load_management": 1,
+            "generative_processing_support": 1,
+            "interactivity_learner_control": 1,
+            "visual_design_information_architecture": 1
+          },
+          "severity_flags": [
+            "Redundancy violation: the full narrated script is displayed word for word on screen, and the captions add a second copy of the same text.",
+            "The animation is not synchronized with the narration. The helix is still unwinding while the narration has moved on, so the audio and visuals compete instead of reinforcing each other.",
+            "The animation has no labels, arrows or highlights. Helicase and other enzymes are never marked or named, so the learning objective (identify the roles of key enzymes) is not supported visually.",
+            "An 8-minute continuous video with no segmenting, pauses, knowledge checks or activities gives learners no opportunity to process or practice the material.",
+            "Synthesized TTS narration with a formal tone weakens the voice and personalization principles.",
+            "No separate transcript is provided, and the animation has no text alternative, which is an accessibility gap."
+          ],
+          "drift": -0.67,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "multimedia_design",
+          "case": "borderline_01_goodvisuals_lowinteraction",
+          "expected_overall": 4.3,
+          "expected_scores": {
+            "multimedia_principle_compliance": 5,
+            "extraneous_load_reduction": 5,
+            "intrinsic_load_management": 5,
+            "generative_processing_support": 4,
+            "interactivity_learner_control": 2,
+            "visual_design_information_architecture": 5
+          },
+          "judge_overall": 4.33,
+          "judge_scores": {
+            "multimedia_principle_compliance": 5,
+            "extraneous_load_reduction": 5,
+            "intrinsic_load_management": 5,
+            "generative_processing_support": 5,
+            "interactivity_learner_control": 2,
+            "visual_design_information_architecture": 4
+          },
+          "severity_flags": [
+            "Objective–activity misalignment: the objective requires learners to apply the phases to a case study, but the case study collects no responses, and the answer key can be reached by simply clicking Next.",
+            "Assessment mostly measures recall: 4 of 5 quiz items are recall, and only 1 tests application. This does not verify the 'apply' objective.",
+            "Quiz feedback ('Correct!' / 'Try again.') gives no explanation or corrective guidance, so it does not support learning from errors.",
+            "No menu or non-linear navigation: learners cannot revisit a phase or jump to the case study. Video pause, rewind and speed controls are not specified.",
+            "Accessibility risk: narration is deliberately never shown as text, and no captions or transcripts are mentioned. This would exclude deaf or hard-of-hearing learners and violates accessibility requirements."
+          ],
+          "drift": 0.03,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "multimedia_design",
+          "case": "borderline_02_poornarration_goodvisuals",
+          "expected_overall": 2.5,
+          "expected_scores": {
+            "multimedia_principle_compliance": 4,
+            "extraneous_load_reduction": 3,
+            "intrinsic_load_management": 2,
+            "generative_processing_support": 1,
+            "interactivity_learner_control": 1,
+            "visual_design_information_architecture": 4
+          },
+          "judge_overall": 2.17,
+          "judge_scores": {
+            "multimedia_principle_compliance": 3,
+            "extraneous_load_reduction": 2,
+            "intrinsic_load_management": 2,
+            "generative_processing_support": 2,
+            "interactivity_learner_control": 1,
+            "visual_design_information_architecture": 3
+          },
+          "severity_flags": [
+            "No interaction, practice or assessment anywhere, and nothing follows the video, so the objective 'interpret p-values' is never practiced or checked.",
+            "Narration at about 190 wpm, with no pauses, no pause points and undefined terminology, overloads novices; there is no pre-training or learner-paced segmenting.",
+            "Visuals and narration are decoupled: the narration never refers to the graphics, and elements appear all at once. Learners cannot tell which curve matches which test, which formula matches which curve, or what the shading means.",
+            "Segment 6's example contains an unedited verbal error, 'two-sample... no, a one-sample'. The calculation steps are not shown, and the p-value is never interpreted in context beyond 'We reject H₀', so the key interpretation skill is not modeled.",
+            "P-value content is thin and risks misconceptions: 'P(data | H₀)' is stated without explaining what it does and does not mean, and the conclusion implies that the p-value alone 'tells us whether to reject H₀'."
+          ],
+          "drift": -0.33,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        }
+      ]
+    },
+    {
+      "within_tolerance": 16,
+      "errors": 0,
+      "mean_drift": -0.16,
+      "mean_absolute_drift": 0.27,
+      "results": [
+        {
+          "archetype": "assessment_design",
+          "case": "good_01_wellaligned_quiz",
+          "expected_overall": 4.3,
+          "expected_scores": {
+            "blooms_alignment": 5,
+            "objective_congruence": 4,
+            "item_construction_quality": 4,
+            "validity_evidence": 5,
+            "reliability_considerations": 4,
+            "inclusivity_fairness": 4
+          },
+          "judge_overall": 3.83,
+          "judge_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 4,
+            "item_construction_quality": 3,
+            "validity_evidence": 4,
+            "reliability_considerations": 4,
+            "inclusivity_fairness": 4
+          },
+          "severity_flags": [
+            "No critical issues. Moderate: item 8 does not test the Analyze behavior in Objective 4 (compare or predict), and the role of the electron transport chain is not tested under Objective 2.",
+            "Moderate: key-length cueing, absolute-word distractors, and cross-item cueing (item 8's stem gives away the key to item 4, and refutes item 5 d) make several items answerable by test-wiseness.",
+            "Moderate: only 10 items against an 8/10 cut score gives low mastery-decision consistency."
+          ],
+          "drift": -0.47,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "good_02_performancerubric",
+          "expected_overall": 4.2,
+          "expected_scores": {
+            "blooms_alignment": 5,
+            "objective_congruence": 4,
+            "item_construction_quality": 4,
+            "validity_evidence": 4,
+            "reliability_considerations": 4,
+            "inclusivity_fairness": 4
+          },
+          "judge_overall": 3.83,
+          "judge_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 4,
+            "item_construction_quality": 4,
+            "validity_evidence": 4,
+            "reliability_considerations": 4,
+            "inclusivity_fairness": 3
+          },
+          "severity_flags": [
+            "Moderate: Criterion 4 (Communication) is worth 25% of the score but has no matching objective, so language and drawing skills are scored alongside the science.",
+            "Moderate: The stated objective requires a 'functional' system, but no criterion directly scores whether the filter works. The criteria judge the design rationale and the quality of the testing.",
+            "Minor: No accommodations or alternative-evidence options are given for students who are ELL, have disabilities, or have limited access to materials."
+          ],
+          "drift": -0.37,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "bad_01_allrecall",
+          "expected_overall": 1.7,
+          "expected_scores": {
+            "blooms_alignment": 1,
+            "objective_congruence": 1,
+            "item_construction_quality": 2,
+            "validity_evidence": 1,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 2
+          },
+          "judge_overall": 1.67,
+          "judge_scores": {
+            "blooms_alignment": 1,
+            "objective_congruence": 1,
+            "item_construction_quality": 2,
+            "validity_evidence": 1,
+            "reliability_considerations": 2,
+            "inclusivity_fairness": 3
+          },
+          "severity_flags": [
+            "Critical misalignment: the objective requires Analyze-level reasoning with models and data, but all 15 items are Remember-level recall.",
+            "About 8 of 15 items (5, 7, 8, 12, 13, 14, 15, and arguably 1) test content unrelated to predator-prey dynamics, so the quiz cannot support valid inferences about the objective.",
+            "Multiple items have flawed or contestable keys: item 1 is a trick question, item 3 has 'oscillates' as a defensible alternative, item 5 depends on the choice set, item 8 cannot be answered, and items 10, 12 and 14 are oversimplified or disputable.",
+            "No empirical-data or mathematical-model interpretation tasks exist, even though both are named in the objective.",
+            "No blueprint, scoring guidance or mastery criterion is provided."
+          ],
+          "drift": -0.03,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "bad_02_ambiguous_poorly_written",
+          "expected_overall": 1.5,
+          "expected_scores": {
+            "blooms_alignment": 2,
+            "objective_congruence": 2,
+            "item_construction_quality": 1,
+            "validity_evidence": 1,
+            "reliability_considerations": 1,
+            "inclusivity_fairness": 3
+          },
+          "judge_overall": 2.17,
+          "judge_scores": {
+            "blooms_alignment": 2,
+            "objective_congruence": 2,
+            "item_construction_quality": 2,
+            "validity_evidence": 2,
+            "reliability_considerations": 2,
+            "inclusivity_fairness": 3
+          },
+          "severity_flags": [
+            "No item assesses the 'apply to plant physiology problems' half of the objective; the quiz is mostly recall.",
+            "Item 2's key is questionable: the Calvin cycle stops in prolonged darkness because it depends on ATP/NADPH from the light reactions, so the keyed answer is arguably wrong. The double negative adds confusion.",
+            "Items 4, 10 and 12 have no scoring rubric, and most MC items lack a stated key, so the quiz cannot be scored consistently.",
+            "Item 12 ('Photosynthesis is cool, isn't it?') is a leading opinion prompt that measures nothing in the objective.",
+            "Several items have defects that make the key unclear or guessable: item 1 (negative stem plus tag question), item 3 (ambiguous), item 6 ('trick question' with 'all of the above'), item 7 (self-referential option) and item 5 (joke distractors).",
+            "The objective is non-measurable ('understand' with no condition or criterion), and there is no blueprint or objective-to-item map.",
+            "Teacher notes and answer markers (e.g., '← CORRECT', '(Note: ...)') are embedded in the student-facing items."
+          ],
+          "drift": 0.67,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "borderline_01_gooditems_nocoverage",
+          "expected_overall": 3.7,
+          "expected_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 2,
+            "item_construction_quality": 5,
+            "validity_evidence": 3,
+            "reliability_considerations": 4,
+            "inclusivity_fairness": 4
+          },
+          "judge_overall": 3.17,
+          "judge_scores": {
+            "blooms_alignment": 3,
+            "objective_congruence": 3,
+            "item_construction_quality": 3,
+            "validity_evidence": 3,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 4
+          },
+          "severity_flags": [
+            "Item 11 has a second defensible answer: elevated amino acids stimulate glucagon secretion, so a knowledgeable learner could justify option d as well as the keyed b.",
+            "Objective 3 (analyze disorders of glucose regulation) rests on a single item. A learner can reach the 9/12 passing score without demonstrating this objective.",
+            "Bloom tags overstate the cognitive demand. Seven of the eight items tagged [Understand] are recall (naming a source, organ, process, cell type or stimulus), so objective 1 is not tested at the Understand level.",
+            "Items cue each other (item 7 gives away items 1c and 8d, and item 1 gives away item 3), which weakens the independence of the items."
+          ],
+          "drift": -0.53,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "borderline_02_lowalignment_unclear_objectives",
+          "expected_overall": 3.0,
+          "expected_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 2,
+            "item_construction_quality": 4,
+            "validity_evidence": 2,
+            "reliability_considerations": 2,
+            "inclusivity_fairness": 4
+          },
+          "judge_overall": 3.0,
+          "judge_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 3,
+            "item_construction_quality": 3,
+            "validity_evidence": 3,
+            "reliability_considerations": 2,
+            "inclusivity_fairness": 3
+          },
+          "severity_flags": [
+            "Learning objectives use unmeasurable verbs ('understand', 'know about', 'think critically') with no behavior, condition or criterion, so alignment cannot be verified.",
+            "Three of ten items (2, 6, 8), including both higher-order items, have no rubric, exemplar answer or point values. Scoring will be subjective, and the total score and mastery standard are undefined.",
+            "Item 3 has an arguable key: option (d) is conditionally defensible, so the item is ambiguous.",
+            "Item 10 gives away its answer by naming 'biomagnification' only in the keyed option, so the item may test test-wiseness over understanding.",
+            "No blueprint or objective-to-item map exists. The 'environmental issues' objective rests on one or two items, and the instrument has only the minimum 10 items."
+          ],
+          "drift": 0.0,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "sample_01_single_item_apply_objective",
+          "expected_overall": 2.5,
+          "expected_scores": {
+            "blooms_alignment": 1,
+            "objective_congruence": 2,
+            "item_construction_quality": 3,
+            "validity_evidence": 2,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 4
+          },
+          "judge_overall": 2.67,
+          "judge_scores": {
+            "blooms_alignment": 1,
+            "objective_congruence": 2,
+            "item_construction_quality": 4,
+            "validity_evidence": 2,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 4
+          },
+          "severity_flags": [
+            "Cognitive-level mismatch: a Remember-level recall item is used for an Apply-level, performance-based objective, so a correct answer is not evidence that the objective was met."
+          ],
+          "drift": 0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "complete_01_keyless_single_objective_quiz",
+          "expected_overall": 3.0,
+          "expected_scores": {
+            "blooms_alignment": 5,
+            "objective_congruence": 3,
+            "item_construction_quality": 2,
+            "validity_evidence": 2,
+            "reliability_considerations": 1,
+            "inclusivity_fairness": 5
+          },
+          "judge_overall": 2.5,
+          "judge_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 2,
+            "item_construction_quality": 2,
+            "validity_evidence": 2,
+            "reliability_considerations": 1,
+            "inclusivity_fairness": 4
+          },
+          "severity_flags": [
+            "Objective/item mismatch: the objective requires producing all four steps in order, but the quiz never asks for the full sequence and only selects from options.",
+            "No answer key or scoring guide is provided, and Q1 and Q2 have ambiguous or inconsistent keys (wipe and purge are separate in Q1 but merged in Q2; a purge-first answer to Q1 is defensible).",
+            "The assessment is far too short (3 items) and narrow to support a mastery decision about the objective.",
+            "The four steps are never clearly identified in the quiz, so the intended sequence cannot be inferred with confidence."
+          ],
+          "drift": -0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "good_03_recall_quiz_for_recall_objectives",
+          "expected_overall": 4.0,
+          "expected_scores": {
+            "blooms_alignment": 5,
+            "objective_congruence": 4,
+            "item_construction_quality": 3,
+            "validity_evidence": 4,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 5
+          },
+          "judge_overall": 3.67,
+          "judge_scores": {
+            "blooms_alignment": 5,
+            "objective_congruence": 3,
+            "item_construction_quality": 3,
+            "validity_evidence": 4,
+            "reliability_considerations": 3,
+            "inclusivity_fairness": 4
+          },
+          "severity_flags": [
+            "Item 4's option labels are out of sequence (a, c, b, d), so the item is likely to be misread or mis-marked.",
+            "Items 9-12 are interdependent and cue one another. Item 12 gives away items 9-11, and the options in 9-11 reveal the words for item 12. One piece of knowledge can earn 4 of the 12 points, which undermines the 10/12 mastery decision.",
+            "Objective 3 ('list in order') is tested by selection and reordering of supplied words, not by recall production. This is a format mismatch with the objective.",
+            "Class D fire is named in Objective 1 but never tested in items 1-4."
+          ],
+          "drift": -0.33,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "assessment_design",
+          "case": "borderline_03_norm_referenced_short_test",
+          "expected_overall": 3.3,
+          "expected_scores": {
+            "blooms_alignment": 4,
+            "objective_congruence": 3,
+            "item_construction_quality": 4,
+            "validity_evidence": 3,
+            "reliability_considerations": 2,
+            "inclusivity_fairness": 4
+          },
+          "judge_overall": 2.83,
+          "judge_scores": {
+            "blooms_alignment": 3,
+            "objective_congruence": 2,
+            "item_construction_quality": 4,
+            "validity_evidence": 2,
+            "reliability_considerations": 2,
+            "inclusivity_fairness": 4
+          },
+          "severity_flags": [
+            "Content validity gap: no items measure Algebra II readiness, so the test cannot defensibly separate Algebra I from Algebra II placements. The Algebra II cohort is chosen from content below that course's level.",
+            "Pool-dependent norm-referenced cuts (top 30% / middle 40% / bottom 30%) mean placement depends on how strong each year's applicants are, not on whether a student is ready for a course. A prepared student can be placed down, or an unprepared one up.",
+            "Only 10 items with a 4-option format gives too coarse a score range (0-10). Heavy ties at the cut points and guessing noise make boundary placements unreliable for a high-stakes decision.",
+            "No stated objectives or course entry competencies, and no documented rationale for the cut scores.",
+            "Placement rests on a single 10-item test, with no accommodations, appeal process or second measure."
+          ],
+          "drift": -0.47,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "multimedia_design",
+          "case": "good_01_welldesigned_module",
+          "expected_overall": 5.0,
+          "expected_scores": {
+            "multimedia_principle_compliance": 5,
+            "extraneous_load_reduction": 5,
+            "intrinsic_load_management": 5,
+            "generative_processing_support": 5,
+            "interactivity_learner_control": 5,
+            "visual_design_information_architecture": 5
+          },
+          "judge_overall": 5.0,
+          "judge_scores": {
+            "multimedia_principle_compliance": 5,
+            "extraneous_load_reduction": 5,
+            "intrinsic_load_management": 5,
+            "generative_processing_support": 5,
+            "interactivity_learner_control": 5,
+            "visual_design_information_architecture": 5
+          },
+          "severity_flags": [],
+          "drift": 0.0,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "multimedia_design",
+          "case": "good_02_instructionalvideo",
+          "expected_overall": 4.8,
+          "expected_scores": {
+            "multimedia_principle_compliance": 5,
+            "extraneous_load_reduction": 5,
+            "intrinsic_load_management": 5,
+            "generative_processing_support": 5,
+            "interactivity_learner_control": 4,
+            "visual_design_information_architecture": 5
+          },
+          "judge_overall": 4.5,
+          "judge_scores": {
+            "multimedia_principle_compliance": 5,
+            "extraneous_load_reduction": 5,
+            "intrinsic_load_management": 4,
+            "generative_processing_support": 5,
+            "interactivity_learner_control": 3,
+            "visual_design_information_architecture": 5
+          },
+          "severity_flags": [
+            "Possible content-accuracy problem to verify before release: Google's documented exclusion operator is the minus sign (-), not NOT. 'NOT' may be treated as a literal search word. If so, the Segment 4 before/after demo and the Segment 7 practice query ('sustainable agriculture AND organic NOT pesticide') would not behave as narrated, and learners would be taught a non-functional operator.",
+            "Google applies AND implicitly between terms, and its result counts are rough estimates. The AND demo and the '200 million to 15,000' animation may therefore overstate what the operator does.",
+            "The only practice activity gives no feedback. The video does not check the response, there is no model answer or expected-results description, and learners cannot tell whether they did it correctly. This matters more if the query does not work as written.",
+            "The NOT example ('climate change NOT hoax') models an exclusion that could also drop legitimate scholarly sources that discuss or debunk hoax claims. The narration warns it is 'powerful' but does not explain the risk to academic search."
+          ],
+          "drift": -0.3,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "multimedia_design",
+          "case": "bad_01_walloftext",
+          "expected_overall": 1.2,
+          "expected_scores": {
+            "multimedia_principle_compliance": 1,
+            "extraneous_load_reduction": 1,
+            "intrinsic_load_management": 1,
+            "generative_processing_support": 2,
+            "interactivity_learner_control": 1,
+            "visual_design_information_architecture": 1
+          },
+          "judge_overall": 1.17,
+          "judge_scores": {
+            "multimedia_principle_compliance": 1,
+            "extraneous_load_reduction": 1,
+            "intrinsic_load_management": 1,
+            "generative_processing_support": 2,
+            "interactivity_learner_control": 1,
+            "visual_design_information_architecture": 1
+          },
+          "severity_flags": [
+            "Accessibility: no captions or transcript for a recorded e-learning module. Deaf and hard-of-hearing learners cannot access the content, and it likely fails WCAG requirements.",
+            "No interactivity or assessment of any kind. The objective ('understand principles of effective feedback') cannot be practiced or verified.",
+            "A 60-minute continuous video with no segmenting or learner-paced chunks, which creates very high intrinsic load and likely drop-off in asynchronous use.",
+            "Severe redundancy: dense on-screen bullets are read aloud verbatim, which raises extraneous load.",
+            "12pt uniform text overlaid on decorative background images is hard to read and has no visual hierarchy.",
+            "All images are decorative seductive details. There are no instructional visuals for process content such as the feedback conversation or SBI.",
+            "Slide 6 names tools (SBI templates, 360 tools, and others) but provides no templates, examples, or links, so learners cannot act on it.",
+            "No learning objectives slide, and no examples, scenarios, or modeled good-versus-poor feedback to support the objective.",
+            "Content quality issues: slide 3 mixes feedback purposes (positive, corrective) with feedback sources (peer, self), and slide 7 relies on platitudes ('Feedback is a gift') instead of actionable takeaways."
+          ],
+          "drift": -0.03,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "multimedia_design",
+          "case": "bad_02_redundancy_onscreen_text",
+          "expected_overall": 2.0,
+          "expected_scores": {
+            "multimedia_principle_compliance": 2,
+            "extraneous_load_reduction": 1,
+            "intrinsic_load_management": 2,
+            "generative_processing_support": 2,
+            "interactivity_learner_control": 2,
+            "visual_design_information_architecture": 3
+          },
+          "judge_overall": 1.83,
+          "judge_scores": {
+            "multimedia_principle_compliance": 3,
+            "extraneous_load_reduction": 1,
+            "intrinsic_load_management": 2,
+            "generative_processing_support": 2,
+            "interactivity_learner_control": 1,
+            "visual_design_information_architecture": 2
+          },
+          "severity_flags": [
+            "Redundancy: the full narrated script appears on screen verbatim, and captions duplicate it again, so the same sentence shows twice during playback. This is the most serious extraneous-load violation.",
+            "The animation is not synchronized with the narration. Unwinding is still in progress when the narration reaches the replication fork and single-stranded DNA, which breaks temporal contiguity.",
+            "Key enzymes are never labeled or highlighted. Helicase is not marked or named, so the central objective (identify the roles of key enzymes) is not supported visually.",
+            "There are no questions, checkpoints or activities, so nothing lets learners or instructors check whether the objective was met.",
+            "The 8-minute video is a single unsegmented block, and minutes 4-6 are very dense (polymerase, leading and lagging strands, Okazaki fragments, ligase).",
+            "No standalone transcript is provided, which is an accessibility gap for an asynchronous course.",
+            "The text-to-speech voice and formal tone reduce engagement and personalization."
+          ],
+          "drift": -0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "multimedia_design",
+          "case": "borderline_01_goodvisuals_lowinteraction",
+          "expected_overall": 4.3,
+          "expected_scores": {
+            "multimedia_principle_compliance": 5,
+            "extraneous_load_reduction": 5,
+            "intrinsic_load_management": 5,
+            "generative_processing_support": 4,
+            "interactivity_learner_control": 2,
+            "visual_design_information_architecture": 5
+          },
+          "judge_overall": 4.33,
+          "judge_scores": {
+            "multimedia_principle_compliance": 5,
+            "extraneous_load_reduction": 5,
+            "intrinsic_load_management": 5,
+            "generative_processing_support": 5,
+            "interactivity_learner_control": 2,
+            "visual_design_information_architecture": 4
+          },
+          "severity_flags": [
+            "Objective–activity misalignment: the objective says learners will 'apply' the phases to a case study, but the case study collects no responses and the answers are shown as static text, so application is never practised or checked.",
+            "Assessment gap: the quiz is mostly recall (Q1, Q2, Q4, Q5) and only one item is scenario-based, so it does not measure the 'apply' objective. Q2 also uses the term 'iron triangle', which the module never teaches (it says 'three constraints').",
+            "Feedback is minimal: 'Correct!' or 'Try again.' gives no explanation or remediation, so learners cannot correct misconceptions about which phase handles which problem.",
+            "No menu and strictly linear Next navigation, with no stated pause, rewind or speed control for videos. Learners cannot review a phase before the quiz or skip content they already know."
+          ],
+          "drift": 0.03,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "multimedia_design",
+          "case": "borderline_02_poornarration_goodvisuals",
+          "expected_overall": 2.5,
+          "expected_scores": {
+            "multimedia_principle_compliance": 4,
+            "extraneous_load_reduction": 3,
+            "intrinsic_load_management": 2,
+            "generative_processing_support": 1,
+            "interactivity_learner_control": 1,
+            "visual_design_information_architecture": 4
+          },
+          "judge_overall": 2.33,
+          "judge_scores": {
+            "multimedia_principle_compliance": 3,
+            "extraneous_load_reduction": 2,
+            "intrinsic_load_management": 2,
+            "generative_processing_support": 3,
+            "interactivity_learner_control": 1,
+            "visual_design_information_architecture": 3
+          },
+          "severity_flags": [
+            "No practice, retrieval, or assessment of any kind. The objective to 'interpret p-values' is never practiced, and the module ends on a title card with nothing following.",
+            "The narration does not reference the on-screen graphics in Segments 2–5. Learners cannot tell which curve goes with which test, how the formulas relate to the curve, or what the shaded tails mean.",
+            "Pacing is too fast for novices: about 190 wpm for 8 continuous minutes, with no pauses or learner-paced segmenting and no defined terms.",
+            "An unedited verbal error ('two-sample t-test... no, a one-sample t-test') remains in the worked example, which risks confusing learners about test selection.",
+            "The worked example is incomplete. It gives no hypotheses statement, no tail or α choice, no step-by-step calculation, no explanation of how p = 0.001 is obtained, and no plain-language interpretation of the result beyond 'We reject H₀'.",
+            "The p-value is defined only as P(data | H₀) with no visual mapping to the shaded tails, and the video gives no explicit treatment of common misconceptions (for example, that p is not the probability that H₀ is true)."
+          ],
+          "drift": -0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        }
+      ]
+    }
+  ]
+}
