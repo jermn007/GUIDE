@@ -49,7 +49,7 @@ Score the six dimensions strictly per the handoff doc's anchors:
 
 ## The cap rule (non-negotiable)
 
-If `objective_assessment_coherence ≤ 2`, the **overall is capped at 3.0** regardless of how well other dimensions score. The synthesizer enforces this on the composite as well. State explicitly in your output when the cap has been triggered.
+If `objective_assessment_coherence ≤ 2`, the **overall is capped at 3.0** regardless of how well other dimensions score. The cap is a ceiling: compute the mean of the six dimensions, report 3.0 only if that mean is above 3.0, and report a mean at or below 3.0 unchanged. The synthesizer enforces this on the composite as well. State explicitly in your output when the cap has been triggered.
 
 ## Say what you were given
 

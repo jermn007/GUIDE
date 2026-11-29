@@ -522,6 +522,26 @@ def scenario_m_evidence_only():
 # Run all scenarios
 # ---------------------------------------------------------------------------
 
+def scenario_n_gate_overall_is_computed():
+    """A gate that states the cap value as its overall does not lift its own score."""
+    print("\n[N] Gate overall comes from its dimension scores; the cap is a ceiling")
+    specs = {a: 2 for a in ARCHETYPE_NAMES if a != "curriculum_alignment"}
+    low = {"objective_strategy_coherence": 1, "strategy_assessment_coherence": 4, "objective_assessment_coherence": 1,
+           "coverage_completeness": 2, "vertical_alignment": 2, "discipline_alignment": 2, "overall": 3}
+    _stage_mocks(specs, gate_scores=low)
+    verdict = guide_pipeline.ADDIEPipeline().run_evaluation(request="Course", artifact=ARTIFACT_FULL)
+    got = verdict.by_archetype["curriculum_alignment"]["overall"]
+    assert got == 2.0, f"expected the mean of the dimensions (2.0), got {got}"
+    assert verdict.composite_score == 2.0, f"expected composite 2.0, got {verdict.composite_score}"
+    _ok("stated overall 3 with dimensions averaging 2 is read as 2.0")
+    high = {"objective_assessment_coherence": 2, "overall": 5}
+    _stage_mocks({a: 5 for a in ARCHETYPE_NAMES if a != "curriculum_alignment"}, gate_scores=high)
+    verdict = guide_pipeline.ADDIEPipeline().run_evaluation(request="Course", artifact=ARTIFACT_FULL)
+    got = verdict.by_archetype["curriculum_alignment"]["overall"]
+    assert got == 3.0, f"expected the cap to hold a 4.5 mean to 3.0, got {got}"
+    _ok("a mean above 3.0 is held to 3.0 when the cap rule applies")
+
+
 if __name__ == "__main__":
     print("=" * 65)
     print("  GUIDE Pipeline Smoke Test")
@@ -539,5 +559,6 @@ if __name__ == "__main__":
     scenario_k_report_scored_against_plan()
     scenario_l_verdicts_do_not_stand_in()
     scenario_m_evidence_only()
+    scenario_n_gate_overall_is_computed()
     print()
     print("All scenarios passed.")

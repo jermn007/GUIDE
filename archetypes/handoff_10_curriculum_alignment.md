@@ -213,9 +213,10 @@ Note: For single-lesson artifacts, score within-lesson sequencing instead and fl
 Score: 1=No stated discipline-level alignment; 3=Framework named and linkage stated, but specific mappings unclear; 5=Explicit traceable linkage; every objective maps upward
 Note: For artifacts not intended to align with a discipline (one-off workshops, internal training), score on internal coherence with stated purpose and note the adaptation in rationale.
 
-Return JSON with overall score (mean of 6 dimensions unless a severity flag warrants weighting),
-individual dimension scores, rationale per dimension, severity_flags (critical issues), and
-improvement_suggestions (actionable next steps).
+The overall is the mean of the six dimension scores. If Objective <-> Assessment Coherence scores 1 or 2, the overall may not exceed 3.0: report 3.0 only when the mean is above 3.0, and report a mean at or below 3.0 unchanged. The cap is a ceiling, never a value to assign.
+
+Return JSON with the overall score, individual dimension scores, rationale per dimension,
+severity_flags (critical issues), and improvement_suggestions (actionable next steps).
 ```
 
 ---
@@ -246,7 +247,7 @@ Score using the rubric above. Return only the JSON object in this format:
     "coverage_completeness": "<1-5>",
     "vertical_alignment": "<1-5>",
     "discipline_alignment": "<1-5>",
-    "overall": "<mean of all 6>"
+    "overall": "<mean of all 6; if objective_assessment_coherence <= 2 and that mean is above 3.0, then 3.0>"
   },
   "rationale": {
     "objective_strategy_coherence": "<brief explanation citing specific evidence>",
@@ -292,13 +293,13 @@ For artifacts scoring below 4 on any dimension, draw from these categories:
 ## Output Format
 
 The judge returns a JSON object matching the GUIDE output JSON schema (scores, rationale, severity_flags, improvement_suggestions). The framework's `GUIDEResult` class parses this and exposes:
-- `overall_score` — mean of the six dimensions (unless a catastrophic severity flag warrants weighting; see Notes)
+- `overall_score` — mean of the six dimensions, held to a ceiling of 3.0 when the cap rule applies (see the note on weighting)
 - `scores` — dict of dimension → integer 1–5
 - `rationale` — dict of dimension → 2–3 sentence justification
 - `severity_flags` — list of critical issues from the red-flag list above
 - `improvement_suggestions` — list of 1–3 actionable next steps
 
-**Note on weighting**: When `objective_assessment_coherence` scores 1 or 2 (i.e., fundamental verb/Bloom mismatch), the overall should be capped at 3.0 regardless of how well other dimensions score — an instructional artifact whose assessment measures fundamentally different behaviors than its objectives state cannot be considered well-aligned, no matter how strong its vertical or discipline alignment.
+**Note on weighting**: When `objective_assessment_coherence` scores 1 or 2 (i.e., fundamental verb/Bloom mismatch), the overall may not exceed 3.0 regardless of how well other dimensions score. The cap is a ceiling: a mean already at or below 3.0 is reported unchanged, never raised to 3.0 — an instructional artifact whose assessment measures fundamentally different behaviors than its objectives state cannot be considered well-aligned, no matter how strong its vertical or discipline alignment.
 
 ---
 

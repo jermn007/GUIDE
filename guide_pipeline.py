@@ -550,7 +550,7 @@ class ADDIEPipeline:
         # Per-archetype summary
         by_archetype: dict[str, dict] = {}
         for r in all_results:
-            overall = r.overall_score
+            overall = self._gate_overall(r) if r is gate_result else r.overall_score
             top_finding = r.severity_flags[0] if r.severity_flags else (
                 next(iter(r.improvement_suggestions), "") if r.improvement_suggestions else ""
             )
@@ -561,7 +561,8 @@ class ADDIEPipeline:
             }
 
         # Uncapped composite = mean of all archetype overall scores
-        valid_overalls = [r.overall_score for r in all_results if r.overall_score > 0]
+        valid_overalls = [by_archetype[r.archetype]["overall"] for r in all_results
+                          if by_archetype[r.archetype]["overall"] > 0]
         uncapped = sum(valid_overalls) / len(valid_overalls) if valid_overalls else 0.0
 
         # Cap rule: if archetype 10's objective_assessment_coherence ≤ threshold, cap composite
@@ -623,6 +624,23 @@ class ADDIEPipeline:
             if score >= threshold:
                 return band, explanation
         return "redesign", VERDICT_BANDS[-1][2]
+
+    @staticmethod
+    def _gate_overall(gate_result: GUIDEResult) -> float:
+        """Archetype 10's overall, computed from its own dimension scores.
+
+        The gate's judge states an overall, and it has reported the cap value, 3.0, for
+        dimension scores that average 2. The cap is a ceiling, so the overall is the mean of
+        the dimensions, held to 3.0 when the cap rule applies. A result with no dimension
+        scores keeps its stated overall.
+        """
+        dims = [v for k, v in gate_result.scores.items() if k != "overall" and isinstance(v, (int, float))]
+        if not dims:
+            return gate_result.overall_score
+        mean = sum(dims) / len(dims)
+        if gate_result.scores.get(CAP_RULE_DIMENSION, 5) <= CAP_RULE_THRESHOLD:
+            mean = min(mean, CAP_RULE_CEILING)
+        return round(mean, 2)
 
     @staticmethod
     def _rank_severity(all_results: list[GUIDEResult], gate_result: GUIDEResult) -> list[dict]:
