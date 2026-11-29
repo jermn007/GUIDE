@@ -6,6 +6,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [3.6.0] - 2026-11-29
+
 ### Added
 - Archetype 11, Summative Evaluation & Learning Transfer: a rubric for what happens after release. It asks whether people learned it, whether they use it on the job, and whether that changed anything. Six dimensions: Outcome Chain Coverage, Objective-Evidence Traceability, Measurement Quality, Attribution & Comparison, Workplace Transfer Conditions, and Decision Rules & Feedback Loop. GUIDE now has 11 archetypes and 66 dimensions. Not yet released: the rubric and its agent await the author's review, and its edge cases have not been scored by a live judge.
 - Archetype 11 runs in two modes. Before launch it scores the measurement plan in the Evaluate phase, beside archetype 06, and that score counts toward the composite when a plan is present. After launch it scores the impact report, with the measurement plan as the reference, and that score is reported on its own as an "evidence verdict" (excellent, good, fair, or poor). The evidence verdict is never averaged into the composite, and the two verdicts are worded separately. Archetype 10's cap rule stays the only cap.
@@ -194,7 +196,8 @@ First public release as an installable Claude skill and plugin.
 - The `SKILL.md` description exceeded the 1024-character limit, which stopped the skill from loading.
 - Citations: the three quality outcomes are credited to Merrill (2002), and the alignment mapping to Hirumi, Ratliff and de la Mora (2021) and Hirumi (2025) (v3.1.1).
 
-[Unreleased]: https://github.com/jermn007/GUIDE/compare/v3.5.0...HEAD
+[Unreleased]: https://github.com/jermn007/GUIDE/compare/v3.6.0...HEAD
+[3.6.0]: https://github.com/jermn007/GUIDE/compare/v3.5.0...v3.6.0
 [3.5.0]: https://github.com/jermn007/GUIDE/compare/v3.4.1...v3.5.0
 [3.4.1]: https://github.com/jermn007/GUIDE/compare/v3.4.0...v3.4.1
 [3.4.0]: https://github.com/jermn007/GUIDE/compare/v3.3.0...v3.4.0

@@ -92,7 +92,7 @@ the GUIDE repository's `archetypes/` folder.
 
 ## Attribution
 
-GUIDE - Grounded Universal Instructional Design Evaluator (v3.5.0).
+GUIDE - Grounded Universal Instructional Design Evaluator (v3.6.0).
 Repository: github.com/jermn007/GUIDE. Copyright 2026 Jeremy Terhune. Licensed under the Apache License,
 Version 2.0. The bundled `references/handoff_*.md` files are generated from the project's model-agnostic
 handoff documents for use inside this skill; see `references/NOTICE.md`. Keep this attribution intact.

@@ -21,7 +21,7 @@
 
 </div>
 
-**Latest:** [v3.5.0](https://github.com/jermn007/GUIDE/releases/tag/v3.5.0) (November 13, 2026) adds three plugin commands (`/evaluate`, `/build`, `/pipeline`), slims the rubrics the skill loads by about a fifth, and tightens the assessment rubric for single items, test type, and answer keys.
+**Latest:** [v3.6.0](https://github.com/jermn007/GUIDE/releases/tag/v3.6.0) (November 29, 2026) adds an 11th archetype, Summative Evaluation & Learning Transfer, for what happens after launch: did people learn it, do they use it on the job, and did it change anything. It also rewrites the edge cases so the judge is sent the artifact itself, and computes every overall score from its dimension scores.
 
 ## What GUIDE is
 
@@ -267,7 +267,7 @@ GUIDE/
 │   └── build_skill.py                     # Regenerates skill references and plugin mirror from archetypes/
 ├── CHANGELOG.md                           # Release history
 ├── CITATION.cff                           # Citation metadata (Cite this repository)
-├── GUIDE_Rubric_Document.docx             # Printable rubric (v3.5.0); archetype sections are generated
+├── GUIDE_Rubric_Document.docx             # Printable rubric (v3.6.0); archetype sections are generated
 ├── Installing-GUIDE-in-Claude.pdf         # Install guide with screenshots
 ├── LICENSE                                # Apache License 2.0
 ├── NOTICE                                 # Copyright and attribution
@@ -300,6 +300,6 @@ GUIDE is licensed under the [Apache License 2.0](LICENSE). Copyright 2026 Jeremy
 
 If you use GUIDE in research, teaching, or training, select **Cite this repository** in the sidebar on GitHub for APA and BibTeX formats (the details come from [`CITATION.cff`](CITATION.cff)). In APA style:
 
-> Terhune, J. (2026). *GUIDE: Grounded Universal Instructional Design Evaluator* (Version 3.5.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.22949871
+> Terhune, J. (2026). *GUIDE: Grounded Universal Instructional Design Evaluator* (Version 3.6.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.22949871
 
 That DOI covers all versions and always points to the latest release. To cite the exact version you used, take its DOI from the [Zenodo record](https://doi.org/10.5281/zenodo.22949871).
