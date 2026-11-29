@@ -1,0 +1,555 @@
+{
+  "guide_version": "3.5.0 + unreleased changes",
+  "date": "2026-11-28",
+  "backend": "cli (Claude Code 2.1.226)",
+  "model": "sonnet (CLI alias; Claude Sonnet 5 on Claude Code 2.1.226)",
+  "tolerance": 0.7,
+  "note": "The six archetype 08 edge cases at commit 1513b6a, scored fresh three times each after row 1 of Character & Situation Authenticity and the judge score-1 line were reworded so that a setting outside the learners own work is not by itself a 1. Expected scores as at commit 2146d35.",
+  "cases": 6,
+  "runs": [
+    {
+      "within_tolerance": 6,
+      "mean_drift": 0.19,
+      "mean_absolute_drift": 0.3,
+      "results": [
+        {
+          "archetype": "story_design",
+          "case": "08_good_01",
+          "expected_overall": 4.5,
+          "expected_scores": {
+            "narrative_structure": 4,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 4
+          },
+          "judge_overall": 4.83,
+          "judge_scores": {
+            "narrative_structure": 4,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 5,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 5
+          },
+          "severity_flags": [
+            "No closing synthesis or debrief connecting the branch outcomes to explicit organizational policy/hotline procedures, which risks some learners missing the transfer point if they only play one path",
+            "Depth is uneven across branches (B1 and C2 end more abruptly than A1/A2/B2/C1), which could make those paths feel like weaker learning opportunities on replay"
+          ],
+          "drift": 0.33,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_good_02",
+          "expected_overall": 4.5,
+          "expected_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 5
+          },
+          "judge_overall": 4.83,
+          "judge_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 5
+          },
+          "severity_flags": [],
+          "drift": 0.33,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_bad_01",
+          "expected_overall": 2.0,
+          "expected_scores": {
+            "narrative_structure": 2,
+            "learning_narrative_integration": 2,
+            "character_situation_authenticity": 2,
+            "emotional_engagement_motivation": 2,
+            "decision_points_branching_quality": 1,
+            "transfer_generalizability": 3
+          },
+          "judge_overall": 1.83,
+          "judge_scores": {
+            "narrative_structure": 2,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 2,
+            "emotional_engagement_motivation": 2,
+            "decision_points_branching_quality": 1,
+            "transfer_generalizability": 3
+          },
+          "severity_flags": [
+            "No meaningful decisions: wrong answers only trigger 'try again' with no distinct consequence, failing the core requirement of an interactive branching scenario.",
+            "Learning content is overlaid rather than integrated — feedback text names the model step by number immediately after each choice, breaking narrative immersion every screen.",
+            "Resolution is implausibly frictionless (irate customer becomes a loyal fan in four short exchanges), undermining authenticity and emotional stakes."
+          ],
+          "drift": -0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_bad_02",
+          "expected_overall": 2.5,
+          "expected_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 2,
+            "transfer_generalizability": 2
+          },
+          "judge_overall": 2.33,
+          "judge_scores": {
+            "narrative_structure": 2,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 2,
+            "transfer_generalizability": 2
+          },
+          "severity_flags": [
+            "Part 2 is a complete narrative rupture: the script itself states 'the story pauses' while policy content is delivered as an unconnected slide list — the clearest possible case of instruction overlaid on, rather than integrated with, narrative.",
+            "Zero meaningful learner decisions: the only interactive element ('open all five policies to continue') is a completion gate, not a branching choice with consequences.",
+            "The five compliance policies — the module's actual required learning content — have no narrative grounding or callback anywhere in Maya's story, risking rote memorization with poor retention/transfer."
+          ],
+          "drift": -0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_borderline_01",
+          "expected_overall": 4.0,
+          "expected_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "judge_overall": 4.5,
+          "judge_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 5,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [
+            "Domain mismatch: a construction/structural-engineering narrative used for a software/IT PM audience with no in-text bridge, analogy, or framing to the target domain",
+            "No visible debrief, discussion questions, or facilitator notes accompanying the case, despite being described as pre-reading for a session — transfer is left entirely to the facilitator"
+          ],
+          "drift": 0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_borderline_02",
+          "expected_overall": 3.2,
+          "expected_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 3,
+            "transfer_generalizability": 3
+          },
+          "judge_overall": 3.5,
+          "judge_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 3,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [
+            "Secondary decision points (A2, B2, C2) do not meaningfully diverge — the same core outcome occurs regardless of which sub-choice is picked, reducing them to flavor text rather than real branching.",
+            "The two 'wrong' top-level paths (formal PIP, termination) carry no depicted negative consequence — adherence is restored in every path — so the scenario does not demonstrate why skipping the coaching conversation is actually costly, weakening the instructional contrast.",
+            "Narrative tension introduced in the setup (manager pressure, Lena's concern, Kofi's decline) is resolved almost instantly in each branch, undercutting the emotional stakes the setup establishes."
+          ],
+          "drift": 0.3,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        }
+      ]
+    },
+    {
+      "within_tolerance": 6,
+      "mean_drift": 0.27,
+      "mean_absolute_drift": 0.28,
+      "results": [
+        {
+          "archetype": "story_design",
+          "case": "08_good_01",
+          "expected_overall": 4.5,
+          "expected_scores": {
+            "narrative_structure": 4,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 4
+          },
+          "judge_overall": 4.5,
+          "judge_scores": {
+            "narrative_structure": 4,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [
+            "No debrief, reflection prompt, or explicit principle summary after any branch ends — transfer relies entirely on learner inference from narrative consequences.",
+            "Several terminal outcomes (certification body review, 'knowing miscode' finding, prolonged team ostracism) carry real emotional weight; without framing or facilitator support, this could register as punitive for learners who have faced similar real pressure rather than purely instructive."
+          ],
+          "drift": 0.0,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_good_02",
+          "expected_overall": 4.5,
+          "expected_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 5
+          },
+          "judge_overall": 5.0,
+          "judge_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 5,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 5
+          },
+          "severity_flags": [],
+          "drift": 0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_bad_01",
+          "expected_overall": 2.0,
+          "expected_scores": {
+            "narrative_structure": 2,
+            "learning_narrative_integration": 2,
+            "character_situation_authenticity": 2,
+            "emotional_engagement_motivation": 2,
+            "decision_points_branching_quality": 1,
+            "transfer_generalizability": 3
+          },
+          "judge_overall": 2.17,
+          "judge_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 2,
+            "decision_points_branching_quality": 1,
+            "transfer_generalizability": 3
+          },
+          "severity_flags": [
+            "No learner choice has real consequences — incorrect answers only trigger 'try again,' removing any authentic decision-making or branching.",
+            "Explicit 'step X of L.A.S.' labeling in feedback and front-loaded objective statement make the instruction interrupt rather than emerge from the story, undermining narrative integration.",
+            "Conflict resolves implausibly fast and completely, reducing emotional engagement and realism of the interaction."
+          ],
+          "drift": 0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_bad_02",
+          "expected_overall": 2.5,
+          "expected_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 2,
+            "transfer_generalizability": 2
+          },
+          "judge_overall": 3.0,
+          "judge_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 3,
+            "transfer_generalizability": 3
+          },
+          "severity_flags": [
+            "Part 2 completely severs the narrative to deliver mandated policy content as an unintegrated slide list, undermining the core learning-narrative integration the format is meant to deliver",
+            "The 'click all five to open' compliance gate is pseudo-interactivity, not a meaningful decision point, and may create a false impression of interactive design",
+            "No scene ever shows Maya (or anyone) applying the five stated policies, so the content most likely to be tested has no narrative reinforcement or modeled behavior"
+          ],
+          "drift": 0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_borderline_01",
+          "expected_overall": 4.0,
+          "expected_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "judge_overall": 4.5,
+          "judge_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 5,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [
+            "Domain mismatch: a construction/structural-engineering scenario is used for a software/IT/cloud-migration PM audience with zero in-text bridge, which structurally caps authenticity regardless of writing quality.",
+            "No embedded debrief questions, reflection prompts, or facilitator scaffolding in the artifact itself to force the transfer step the course presumably relies on in-session."
+          ],
+          "drift": 0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_borderline_02",
+          "expected_overall": 3.2,
+          "expected_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 3,
+            "transfer_generalizability": 3
+          },
+          "judge_overall": 3.17,
+          "judge_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 2,
+            "decision_points_branching_quality": 3,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [
+            "All three top-level paths converge on success, so the scenario never shows a genuinely worse outcome from a poorer choice — this removes the instructive value of 'wrong' paths and weakens the case for why coaching-first is actually the better supervisory practice.",
+            "Sub-decisions (A2a/A2b, B2a/B2b, C2a/C2b) carry almost no differentiated consequence, making roughly half the branch points decorative rather than meaningful.",
+            "No path depicts realistic friction, doubt, or negative consequence (e.g., termination risk, team morale cost, HR complications), which flattens emotional engagement and may understate real-world stakes for supervisors."
+          ],
+          "drift": -0.03,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        }
+      ]
+    },
+    {
+      "within_tolerance": 6,
+      "mean_drift": 0.3,
+      "mean_absolute_drift": 0.31,
+      "results": [
+        {
+          "archetype": "story_design",
+          "case": "08_good_01",
+          "expected_overall": 4.5,
+          "expected_scores": {
+            "narrative_structure": 4,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 4
+          },
+          "judge_overall": 4.83,
+          "judge_scores": {
+            "narrative_structure": 4,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 5,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 5
+          },
+          "severity_flags": [
+            "Path B1 ends on an open question from Tomas with no closing beat for Renee, leaving that branch's resolution noticeably thinner than the other five endings.",
+            "No built-in reflection/debrief point after an ending to explicitly help less experienced learners consolidate the transferable principle, relying entirely on implicit inference."
+          ],
+          "drift": 0.33,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_good_02",
+          "expected_overall": 4.5,
+          "expected_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 5
+          },
+          "judge_overall": 4.83,
+          "judge_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 5
+          },
+          "severity_flags": [],
+          "drift": 0.33,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_bad_01",
+          "expected_overall": 2.0,
+          "expected_scores": {
+            "narrative_structure": 2,
+            "learning_narrative_integration": 2,
+            "character_situation_authenticity": 2,
+            "emotional_engagement_motivation": 2,
+            "decision_points_branching_quality": 1,
+            "transfer_generalizability": 3
+          },
+          "judge_overall": 2.0,
+          "judge_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 2,
+            "emotional_engagement_motivation": 2,
+            "decision_points_branching_quality": 1,
+            "transfer_generalizability": 3
+          },
+          "severity_flags": [
+            "No choice has a real consequence — every incorrect option simply loops back to 'Try again,' eliminating meaningful decision-making.",
+            "Learning objective is stated explicitly inside the fiction on every screen ('Correct! X is the Nth step of L.A.S.'), collapsing the distinction between story and lesson.",
+            "Wrong-answer options are implausibly extreme (e.g., 'blame the customer'), making correct answers obvious rather than genuine dilemmas.",
+            "Emotional arc resolves unrealistically fast, removing any sustained stakes that would motivate deeper engagement."
+          ],
+          "drift": 0.0,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_bad_02",
+          "expected_overall": 2.5,
+          "expected_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 2,
+            "transfer_generalizability": 2
+          },
+          "judge_overall": 3.17,
+          "judge_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 3,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [
+            "Part 2 explicitly suspends the narrative ('the story pauses') to deliver compliance content as a static click-to-reveal checklist, the clearest possible violation of learning-narrative integration.",
+            "Zero decision points or consequences are attached to the compliance content itself (expense limits, confidentiality, cybersecurity, conflicts of interest) despite this being the module's core regulatory payload.",
+            "The module ends on 'Click Next for the knowledge check' with no indication the check relates back to Maya's story, risking a final disconnect between the narrative experience and the assessed content."
+          ],
+          "drift": 0.67,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_borderline_01",
+          "expected_overall": 4.0,
+          "expected_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "judge_overall": 4.5,
+          "judge_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 5,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [
+            "No bridge to the stated audience: a software/IT PM course case study built entirely on construction/structural-engineering specifics, with zero reference to software delivery, technical debt, or cloud migration — authenticity score is capped by this gap.",
+            "No embedded or appended discussion/debrief questions despite being framed as pre-reading for a session; transfer to learners' actual context currently depends entirely on facilitator-led discussion not present in the artifact."
+          ],
+          "drift": 0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_borderline_02",
+          "expected_overall": 3.2,
+          "expected_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 3,
+            "transfer_generalizability": 3
+          },
+          "judge_overall": 3.17,
+          "judge_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 2,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [
+            "All three second-level decisions (A2, B2, C2) produce near-identical outcomes regardless of which option is chosen, making those branch points decorative rather than instructive.",
+            "Every top-level path resolves fully positively with no lasting negative consequence (even termination costs nothing), which removes meaningful contrast between good and poor supervisory choices and risks teaching an unrealistically tidy lesson.",
+            "The favored path (C) is framed so that its superiority becomes obvious in retrospect, undermining it as a genuine dilemma per decision-point standards."
+          ],
+          "drift": -0.03,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        }
+      ]
+    }
+  ]
+}

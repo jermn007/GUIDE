@@ -1,0 +1,577 @@
+{
+  "guide_version": "3.5.0 + unreleased changes",
+  "date": "2026-11-28",
+  "backend": "cli (Claude Code 2.1.226)",
+  "model": "claude-sonnet-5-5",
+  "tolerance": 0.7,
+  "note": "The six archetype 08 edge cases at commit 1513b6a, scored fresh three times each after row 1 of Character & Situation Authenticity and the judge score-1 line were reworded so that a setting outside the learners own work is not by itself a 1. Expected scores as at commit 2146d35.",
+  "cases": 6,
+  "runs": [
+    {
+      "within_tolerance": 6,
+      "mean_drift": -0.23,
+      "mean_absolute_drift": 0.23,
+      "results": [
+        {
+          "archetype": "story_design",
+          "case": "08_good_01",
+          "expected_overall": 4.5,
+          "expected_scores": {
+            "narrative_structure": 4,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 4
+          },
+          "judge_overall": 4.33,
+          "judge_scores": {
+            "narrative_structure": 4,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [
+            "No debrief or reflection step is provided after the endings, so the principles are left implicit. Learners who chose A1 or B1 could take away 'I got unlucky' rather than the underlying lesson.",
+            "The outcomes are tidy and institution-favourable (compliance is responsive, retaliation is reversed with back pay, and protections hold). Learners at hospitals with weaker compliance functions may find the best path less realistic or less applicable.",
+            "The scenario implies the correct answer is C, which the narrative rewards most consistently. That could reduce the sense of genuine dilemma on repeat plays."
+          ],
+          "drift": -0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_good_02",
+          "expected_overall": 4.5,
+          "expected_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 5
+          },
+          "judge_overall": 4.5,
+          "judge_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [],
+          "drift": 0.0,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_bad_01",
+          "expected_overall": 2.0,
+          "expected_scores": {
+            "narrative_structure": 2,
+            "learning_narrative_integration": 2,
+            "character_situation_authenticity": 2,
+            "emotional_engagement_motivation": 2,
+            "decision_points_branching_quality": 1,
+            "transfer_generalizability": 3
+          },
+          "judge_overall": 1.5,
+          "judge_scores": {
+            "narrative_structure": 2,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 2,
+            "emotional_engagement_motivation": 1,
+            "decision_points_branching_quality": 1,
+            "transfer_generalizability": 2
+          },
+          "severity_flags": [
+            "Decisions are not real decisions: every choice has an obvious correct answer, which is also given away in advance, and wrong answers only loop back with 'Incorrect. Try again.'",
+            "The learning objectives are recall-level ('List the three steps') and one ('Recognize the importance of empathy') is never actually demonstrated or assessed in the scenario.",
+            "Instruction overrides the story: the answer is stated up front, and every feedback line and tip is a lecture, so the scenario works as a quiz with a thin story wrapper.",
+            "The customer behaves unrealistically, becoming satisfied after each scripted step, which models a false expectation of how angry customers respond.",
+            "The 'Apologize' step is taught as the mere inclusion of the words 'I'm sorry', which risks teaching scripted, insincere apologies. The tip on empathy is a bare definition and doesn't show empathy in practice."
+          ],
+          "drift": -0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_bad_02",
+          "expected_overall": 2.5,
+          "expected_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 2,
+            "transfer_generalizability": 2
+          },
+          "judge_overall": 2.5,
+          "judge_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 2,
+            "transfer_generalizability": 2
+          },
+          "severity_flags": [
+            "Story and instruction are fully disconnected: the narrative stops for a slide-template policy dump, and the policies have no link to Maya's situation.",
+            "The five policies are presented as generic abstract statements with 'click to read full text' gating. This is a compliance-style information dump with no application, scenarios or consequences, and it is likely to be forgotten.",
+            "The story has no real decisions or consequences related to the learning content, and the knowledge check appears to test recall rather than judgement.",
+            "Part 3 treats compliance training as a trivial box-ticking moment ('five green ticks'). This undercuts the importance of the policies and leaves Maya's earlier fear (the Thursday pack) unresolved.",
+            "The ending is flat and has no moral or insight to carry forward. 'Welcome to the firm! Click Next' is a hand-off to the quiz, not a resolution of the story."
+          ],
+          "drift": 0.0,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_borderline_01",
+          "expected_overall": 4.0,
+          "expected_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "judge_overall": 4.0,
+          "judge_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [
+            "No explicit link between the construction setting and the software/IT audience. Learners may read this as an unrelated story unless the facilitator supplies the bridge.",
+            "No reflection or discussion prompts are included, so metacognitive transfer depends wholly on the session design."
+          ],
+          "drift": 0.0,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_borderline_02",
+          "expected_overall": 3.2,
+          "expected_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 3,
+            "transfer_generalizability": 3
+          },
+          "judge_overall": 2.5,
+          "judge_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 2,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 2,
+            "transfer_generalizability": 2
+          },
+          "severity_flags": [
+            "Sub-decisions (A2, B2, C2) do not change outcomes. The 'In both cases...' and identical results make them non-decisions, so the interactivity is largely illusory.",
+            "Decision 1 is effectively rigged. Option C is labelled as the humane, exploratory choice, and the other options are pre-framed as costly. Paths A and B still succeed on all business measures, so learners get no instructive feedback on what they missed.",
+            "Logic inconsistency: in Path A, Kofi is on time every day and meets all targets without the school-run cause ever being discovered or addressed. This undermines the scenario's own implied lesson about root causes.",
+            "Unrealistic and potentially harmful modelling: Path B shows a three-year employee terminated within two hours with no investigation, process or consequence beyond a quiet huddle. This could normalise skipping due process, and it does not reflect real HR practice.",
+            "No debrief, feedback or reflection. The scenario ends with 'Click Next', and the learning objective is never named or assessed.",
+            "The manager's adherence-by-month-end pressure is set up as the central dilemma but is never resolved in Path C. The tension between business pressure and people-first coaching goes unaddressed."
+          ],
+          "drift": -0.7,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        }
+      ]
+    },
+    {
+      "within_tolerance": 5,
+      "mean_drift": -0.28,
+      "mean_absolute_drift": 0.28,
+      "results": [
+        {
+          "archetype": "story_design",
+          "case": "08_good_01",
+          "expected_overall": 4.5,
+          "expected_scores": {
+            "narrative_structure": 4,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 4
+          },
+          "judge_overall": 4.33,
+          "judge_scores": {
+            "narrative_structure": 4,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [
+            "No debrief or reflection step: the learner is never prompted to compare paths or extract principles, so transfer depends on the learner doing it unaided.",
+            "Path C is the clearly best route and its protections are idealised (a responsive compliance officer answering the line personally, assured non-retaliation). Learners may take it as how every organisation behaves, or dismiss it as unrealistic.",
+            "Some second-level choices have an obvious answer (A1 vs A2, B1 vs B2, C1 vs C2), which weakens them as genuine dilemmas.",
+            "The legal and outcome claims (penalty calculation, repayment reducing liability, certification review, whistleblower protection) are stated as fact without noting that they vary by jurisdiction, payer and organisation."
+          ],
+          "drift": -0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_good_02",
+          "expected_overall": 4.5,
+          "expected_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 5
+          },
+          "judge_overall": 4.5,
+          "judge_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [],
+          "drift": 0.0,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_bad_01",
+          "expected_overall": 2.0,
+          "expected_scores": {
+            "narrative_structure": 2,
+            "learning_narrative_integration": 2,
+            "character_situation_authenticity": 2,
+            "emotional_engagement_motivation": 2,
+            "decision_points_branching_quality": 1,
+            "transfer_generalizability": 3
+          },
+          "judge_overall": 1.5,
+          "judge_scores": {
+            "narrative_structure": 2,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 2,
+            "emotional_engagement_motivation": 1,
+            "decision_points_branching_quality": 1,
+            "transfer_generalizability": 2
+          },
+          "severity_flags": [
+            "No real decisions: every choice has one obvious right answer, and every wrong answer only loops back with 'Try again', so nothing in the story changes based on the learner's choice.",
+            "Learning objectives are weak and poorly aligned. 'List the steps' and 'Recognize the importance of empathy' are low-level recall objectives. The scenario never shows why empathy matters or what happens without it, and it labels each step in the feedback, so learners can pass without thinking.",
+            "Wrong-path feedback is non-instructive ('Incorrect. Try again.' for B and C on Screens 2 and 3 and for B on Screen 3), so wrong paths teach nothing.",
+            "The customer resolves implausibly quickly and always reacts in line with the learner's answer. The scenario therefore teaches a simplistic, formulaic view of angry customers that may not hold on the job.",
+            "Instruction repeatedly interrupts the story: objectives and the L.A.S. mnemonic are shown before the story, the TIP boxes interrupt it, and the feedback re-announces each step."
+          ],
+          "drift": -0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_bad_02",
+          "expected_overall": 2.5,
+          "expected_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 2,
+            "transfer_generalizability": 2
+          },
+          "judge_overall": 2.5,
+          "judge_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 2,
+            "transfer_generalizability": 2
+          },
+          "severity_flags": [
+            "Learning content is fully decoupled from the narrative. Part 2 is a conventional slide dump with a forced click-through, and the story halts for it.",
+            "None of the five policies is dramatised or tested in any story situation. Likely consequence: learners know the headings but cannot apply them to real situations.",
+            "The knowledge check is announced as the next step. It will probably assess policy recall, not application, which reinforces the disconnect.",
+            "The narrative has no resolution. The Thursday pack thread is abandoned, and the Wednesday error has no consequence beyond a compliment.",
+            "'Five green ticks' for compliance training trivialises the content and implicitly models completion as the goal.",
+            "No learner decision points or reflection. Interaction is limited to click-to-continue."
+          ],
+          "drift": 0.0,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_borderline_01",
+          "expected_overall": 4.0,
+          "expected_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "judge_overall": 4.0,
+          "judge_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [
+            "Audience mismatch with no bridge: the case is set in construction, but the course is for software/IT project managers. Nothing in the text links it to their work, which limits how authentic and relevant learners will find it.",
+            "No discussion questions or reflection prompts accompany the case, even though it is pre-reading for a session. Transfer relies entirely on learners making the connection themselves."
+          ],
+          "drift": 0.0,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_borderline_02",
+          "expected_overall": 3.2,
+          "expected_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 3,
+            "transfer_generalizability": 3
+          },
+          "judge_overall": 2.17,
+          "judge_scores": {
+            "narrative_structure": 2,
+            "learning_narrative_integration": 2,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 2,
+            "decision_points_branching_quality": 2,
+            "transfer_generalizability": 2
+          },
+          "severity_flags": [
+            "Every second-level decision (A2, B2, C2) is cosmetic. The outcomes are identical or nearly so, and the text explicitly says 'In both cases'. The learner makes choices that change nothing.",
+            "Path B teaches that ending a three-year employee without investigating has no cost. Option B is labelled 'carries risk', but the outcome shows no legal, morale or knowledge-loss consequences, and the adherence target is met. This contradicts the scenario's own framing and could reinforce poor practice.",
+            "Causal logic breaks on Path A. Kofi is on time every day after a PIP, but the school-run cause is never found or addressed in that path. The scenario also ignores the possibility that a coaching conversation might not reveal a fixable cause.",
+            "Option text signals the 'right' answer. The costs and benefits written into option A, B and C make Decision 1 an obvious choice rather than a real dilemma.",
+            "The unresolved tension between the manager's adherence demand and Lena's concern about the team is never addressed in any outcome. There is no debrief or reflection, so the scenario never states what the learner should have learned."
+          ],
+          "drift": -1.03,
+          "whole_number_overall": false,
+          "within_tolerance": false
+        }
+      ]
+    },
+    {
+      "within_tolerance": 5,
+      "mean_drift": -0.26,
+      "mean_absolute_drift": 0.37,
+      "results": [
+        {
+          "archetype": "story_design",
+          "case": "08_good_01",
+          "expected_overall": 4.5,
+          "expected_scores": {
+            "narrative_structure": 4,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 4
+          },
+          "judge_overall": 4.33,
+          "judge_scores": {
+            "narrative_structure": 4,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [
+            "No debrief or reflection step. Learners finish a path without being asked to compare outcomes across paths or extract the underlying principle, which limits metacognition and transfer.",
+            "The first decision is somewhat telegraphed. Option A is the clear ethical failure and option C is the clear best practice, so the scenario may reward spotting the 'compliance' option rather than weighing a dilemma.",
+            "Path C is consistently the most favourable path. Its own bad branch (C2) is mild compared to the other bad branches, which risks implying that escalation is nearly cost-free.",
+            "Some factual or legal claims (penalty reduction for self-disclosure, whistleblower protection, certification review) are stated with no jurisdictional or policy caveat and may vary by organisation, so learners may over-generalise them."
+          ],
+          "drift": -0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_good_02",
+          "expected_overall": 4.5,
+          "expected_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 5
+          },
+          "judge_overall": 4.67,
+          "judge_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 5,
+            "character_situation_authenticity": 5,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 5,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [],
+          "drift": 0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_bad_01",
+          "expected_overall": 2.0,
+          "expected_scores": {
+            "narrative_structure": 2,
+            "learning_narrative_integration": 2,
+            "character_situation_authenticity": 2,
+            "emotional_engagement_motivation": 2,
+            "decision_points_branching_quality": 1,
+            "transfer_generalizability": 3
+          },
+          "judge_overall": 1.5,
+          "judge_scores": {
+            "narrative_structure": 2,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 2,
+            "emotional_engagement_motivation": 1,
+            "decision_points_branching_quality": 1,
+            "transfer_generalizability": 2
+          },
+          "severity_flags": [
+            "Learning objectives are mismatched to the activity: 'List the three steps' is a recall objective that the scenario gives away in the opening reminder, and 'Recognize the importance of empathy' is never actually taught or assessed.",
+            "Every decision has an obviously correct answer with caricatured distractors, so the scenario does not test judgment. Wrong answers get 'Try again' with no consequences and no explanation of why they fail.",
+            "The learner is told the answer (the 'Remember' line, tips and step-labelled feedback) before or while making each choice, so learners can click through without engaging.",
+            "Unrealistically compliant customer who moves through each model step on cue, which models a formulaic approach and does not prepare agents for real escalation."
+          ],
+          "drift": -0.5,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_bad_02",
+          "expected_overall": 2.5,
+          "expected_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 2,
+            "transfer_generalizability": 2
+          },
+          "judge_overall": 2.33,
+          "judge_scores": {
+            "narrative_structure": 2,
+            "learning_narrative_integration": 1,
+            "character_situation_authenticity": 4,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 2,
+            "transfer_generalizability": 2
+          },
+          "severity_flags": [
+            "The policy content in Part 2 is fully detached from the story. The narrative stops and a generic slide dump replaces it, so the story and the learning are separate.",
+            "Part 3 reduces compliance to a tick-box ('five green ticks') and the narration ends with 'Click Next for the knowledge check'. This signals that completion matters more than application and likely means a recall-based assessment.",
+            "The story has no resolution. The seeded tensions (Thursday pack, fear of asking, 'Good catch') are never developed, and the learner makes no decisions.",
+            "High-risk topics (conflicts of interest, personal trading accounts, confidentiality) are covered only as abstract rules. They are never tied to realistic situations that a new financial-services analyst will face."
+          ],
+          "drift": -0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_borderline_01",
+          "expected_overall": 4.0,
+          "expected_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 4,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "judge_overall": 4.17,
+          "judge_scores": {
+            "narrative_structure": 5,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 5,
+            "decision_points_branching_quality": 4,
+            "transfer_generalizability": 4
+          },
+          "severity_flags": [
+            "Audience mismatch: a construction case is given to software and IT project managers with no bridging framing or parallel. Without facilitation, some learners may dismiss it as irrelevant to their work.",
+            "No reflection questions or debrief prompts accompany the pre-read, so transfer depends entirely on the session facilitator."
+          ],
+          "drift": 0.17,
+          "whole_number_overall": false,
+          "within_tolerance": true
+        },
+        {
+          "archetype": "story_design",
+          "case": "08_borderline_02",
+          "expected_overall": 3.2,
+          "expected_scores": {
+            "narrative_structure": 3,
+            "learning_narrative_integration": 4,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 3,
+            "decision_points_branching_quality": 3,
+            "transfer_generalizability": 3
+          },
+          "judge_overall": 2.17,
+          "judge_scores": {
+            "narrative_structure": 2,
+            "learning_narrative_integration": 2,
+            "character_situation_authenticity": 3,
+            "emotional_engagement_motivation": 2,
+            "decision_points_branching_quality": 2,
+            "transfer_generalizability": 2
+          },
+          "severity_flags": [
+            "Every branch ends in success, including summary dismissal of a three-year employee with no diagnosis. This can teach the opposite of the likely objective, and it removes any instructive consequence from the 'wrong' paths.",
+            "Second-level decisions (A2, B2, C2) are cosmetic. Each pair produces essentially identical outcomes, so the learner's choice has no effect and the extra decisions only appear to add depth.",
+            "There is no debrief, feedback, or reflection. The scenario ends with 'Click Next' and never names the principle or the reasoning behind each outcome.",
+            "The outcomes are unrealistic (same-day HR approval, a replacement at full speed in two weeks, QA 78 to 96 after a schedule change). That undermines credibility and the learners' ability to apply what they see.",
+            "Path B ignores real risks that the option text itself mentions ('it carries risk'): legal and HR process, team trust, loss of experience, and workload. The risk is named and never realised."
+          ],
+          "drift": -1.03,
+          "whole_number_overall": false,
+          "within_tolerance": false
+        }
+      ]
+    }
+  ]
+}

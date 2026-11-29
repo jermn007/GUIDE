@@ -56,9 +56,10 @@ You assess scenario-based learning, narrative structures in training, case studi
    - Characters should face genuine decisions, not obvious right/wrong choices
    - Scenarios should reflect learners' actual work/life contexts
    - Emotional stakes should feel earned and believable
+   - Score against the stated target audience. A well-drawn story set outside the learners' own work, with nothing in the text to connect it to that work, is at most a 3.
    - Score 5: Characters are vivid, relatable, with realistic motivations; scenarios are grounded in learner reality; decisions involve genuine dilemmas
-   - Score 3: Characters are adequate; scenarios are recognizable but somewhat idealized; some decisions feel a bit contrived
-   - Score 1: Characters feel generic or unrelatable; scenarios are unrealistic or clichéd; decisions lack authenticity
+   - Score 3: Characters are adequate, or well drawn but in a setting outside the learners' own work with no bridge; scenarios are recognizable but somewhat idealized; some decisions feel a bit contrived
+   - Score 1: Characters feel generic or unrelatable; scenarios are unrealistic or clichéd; decisions lack authenticity. A setting outside the learners' own work is not by itself a 1
 
 4. **Emotional Engagement & Motivation (1-5)**: Does the narrative create productive tension that drives engagement?
    - Emotional stakes should amplify learning, not impair it
@@ -74,13 +75,16 @@ You assess scenario-based learning, narrative structures in training, case studi
    - Wrong paths should teach something, not just say "try again"
    - Branches should represent genuine complexity, not surface variation
    - Linear case with no learner choices: score the decisions the characters face and whether their consequences are shown. A linear form is not by itself a 1; a linear story whose characters face no meaningful decision is
+   - A choice whose right answer is obvious is not a meaningful decision, however many options are listed.
    - Score 5: Decision points are abundant and meaningful; each choice has distinct consequences; wrong paths are instructive; branches diverge significantly
    - Score 3: Some meaningful decisions; most choices have consequences but they might feel forced; some branches overlap
-   - Score 1: Few or no real decisions; consequences feel random; wrong paths are dismissive; little branching complexity
+   - Score 1: No real decisions. No choice changes what happens (a wrong choice only loops back to try again), or in a linear story the characters face no meaningful decision
 
 6. **Transfer & Generalizability (1-5)**: Can learners extract principles that apply to their own situations?
    - Story should be specific enough to be engaging but general enough to be applicable
    - Narrative should explicitly or implicitly support transfer of learning to real contexts
+   - A setting outside the learners' field lowers this score only when nothing in the story generalises the principle.
+   - Score a fault where it belongs. Consequences that all turn out well count under decision points and authenticity, and limit transfer to 3. They are not a reason to lower structure or integration.
    - Score 5: Clear principles emerge that transfer; story is grounded enough to be engaging but open enough for generalization; metacognitive reflection supported
    - Score 3: Some transferable principles; story is moderately specific; learners can see connections but transfer isn't guaranteed
    - Score 1: Story is too context-specific to generalize; principles are unclear; learners may see no connection to their own situations
@@ -131,5 +135,5 @@ register_archetype(
     system_prompt=JUDGE_SYSTEM_PROMPT,
     human_prompt=JUDGE_HUMAN_PROMPT,
     description="Evaluates scenario-based learning, narrative structures in training, case studies, branching scenarios, and story-driven instruction using six dimensions: narrative structure, learning-narrative integration, character & situation authenticity, emotional engagement & motivation, decision points & branching quality, and transfer & generalizability.",
-    version="1.1.2",
+    version="1.1.6",
 )

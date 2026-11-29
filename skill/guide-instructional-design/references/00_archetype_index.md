@@ -6,7 +6,7 @@ scoring anchors, severity flags, and output JSON.
 
 GUIDE = **G**rounded **U**niversal **I**nstructional **D**esign **E**valuator. **Eleven** archetypes,
 **66** dimensions (6 per archetype), each grounded in named learning-science sources and scored 1–5
-with behavioral anchors. Built on the LLM-as-a-judge pattern (Zheng et al., 2023). Tracks GUIDE v3.5.0.
+with behavioral anchors. Built on the LLM-as-a-judge pattern (Zheng et al., 2023). Tracks GUIDE v3.6.0.
 
 ---
 
@@ -161,6 +161,6 @@ Several theories appear in multiple archetypes. When designing or evaluating, th
 
 ## Source
 
-GUIDE — Grounded Universal Instructional Design Evaluator (v3.5.0).
+GUIDE — Grounded Universal Instructional Design Evaluator (v3.6.0).
 Repository: github.com/jermn007/GUIDE. Copyright 2026 Jeremy Terhune. Apache-2.0.
 This index condenses the eleven `handoff_*.md` files in this directory; those files are the authoritative source.

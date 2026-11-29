@@ -58,6 +58,7 @@ You assess lesson plans, course outlines, module structures, and learning paths 
 
 3. **Sequencing Logic (1-5)**: Does instruction move from simple to complex, known to unknown, concrete to abstract?
    - Dick/Carey prerequisite analysis; hierarchical/procedural/combination sequencing
+   - Pacing: judge only whether the time allotted to each segment is plausible for what it asks; implausible timing lowers this score by at most one row. Do not lower other dimensions for pacing.
    - Score 5: Clear progression; prerequisites identified; logical flow from simple to complex
    - Score 3: Generally logical but some prerequisites missing or out of sequence
    - Score 1: Disorganized; no apparent sequence; prerequisites not addressed
@@ -128,5 +129,5 @@ register_archetype(
     system_prompt=JUDGE_SYSTEM_PROMPT,
     human_prompt=JUDGE_HUMAN_PROMPT,
     description="Evaluates lesson plans, course outlines, module structures, and learning paths using six dimensions: Gagné's Nine Events coverage, learning domain alignment, sequencing logic, scaffolding & gradual release, practice & feedback integration, and transfer & retention design.",
-    version="1.0.1",
+    version="1.0.2",
 )

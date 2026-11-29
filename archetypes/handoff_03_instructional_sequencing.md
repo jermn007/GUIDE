@@ -81,6 +81,8 @@ Events may be reordered; score on whether each one is present, not on strict Gag
 - **2**: Sequence unclear; several items illogically placed.
 - **1**: Disorganized; no apparent sequence; major prerequisite violations.
 
+Pacing counts here in one respect only: whether the time allotted to each segment is plausible for what it asks of learners. Implausible timing lowers this score by at most one row. How long attention can be held belongs to archetype 09.
+
 ### Scaffolding & Gradual Release
 - **5**: Clear three-phase plan: initial support, guided practice, independent practice. Worked examples precede independent problems (Merrill).
 - **4**: Scaffolding present; mostly systematic; some fading is clear.
@@ -129,6 +131,7 @@ You assess lesson plans, course outlines, module structures, and learning paths 
 
 3. Sequencing Logic (1-5)
    Dick/Carey prerequisite analysis; hierarchical/procedural/combination sequencing.
+   Pacing: judge only whether the time allotted to each segment is plausible for what it asks; implausible timing lowers this score by at most one row. Do not lower other dimensions for pacing.
 
 4. Scaffolding & Gradual Release (1-5)
    Initial support → guided practice → independent practice.

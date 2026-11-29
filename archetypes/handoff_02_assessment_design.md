@@ -35,7 +35,7 @@ Then run an evaluate-mode self-check against the scoring anchors below.
 |-----------|-------|------------|--------------|
 | **Bloom's Alignment** | 1-5 | Does each item sit at the cognitive level its objective calls for? | Anderson et al. (2001) Revised Taxonomy: Remember → Understand → Apply → Analyze → Evaluate → Create; Knowledge types: Factual, Conceptual, Procedural, Metacognitive |
 | **Objective Congruence** | 1-5 | Do items match stated learning objectives? | Mager (1997): behavior + condition + criterion; Dick/Carey (2009) alignment methodology |
-| **Item Construction Quality** | 1-5 | Are stems clear, distractors plausible, items unambiguous? | Kubiszyn & Borich (2016) standards: clear stems, homogeneous distractors, single correct answer, no trick questions |
+| **Item Construction Quality** | 1-5 | Are stems clear, distractors plausible, items unambiguous? | Kubiszyn & Borich (2016) standards: clear stems, plausible distractors of equal length and form, one clearly best answer, no trick questions |
 | **Validity Evidence** | 1-5 | Does the assessment show content validity through domain sampling? | Test blueprint existence and adherence; coverage of full domain or key objectives |
 | **Reliability Considerations** | 1-5 | Are there enough items, appropriate difficulty, consistent scoring? | Item count (15+ norm-ref., 10-15 criterion-ref.); difficulty spread; clear rubric descriptors |
 | **Inclusivity & Fairness** | 1-5 | Are items free from bias, accessible, using inclusive language? | No stereotypes, cultural bias, ableist language, gendered pronouns; accessible for diverse learners |
@@ -71,9 +71,9 @@ When objective quality and item mapping point to different scores, score the map
 
 ### Validity Evidence
 - **5**: Clear test blueprint; balanced coverage of domain; items represent key content
-- **4**: Blueprint exists; minor coverage gaps
-- **3**: Some blueprint or coverage evidence; skewed toward certain topics
-- **2**: Minimal blueprint; gaps in coverage
+- **4**: Blueprint exists and the items follow it; minor coverage gaps.
+- **3**: A blueprint or item map exists, but coverage is skewed: some objectives are over-tested and others thin. Or there is no blueprint and coverage is evidently balanced.
+- **2**: No blueprint or item map, or one in name only; coverage has gaps, with at least one key objective untested.
 - **1**: No blueprint; narrow coverage; misses critical content areas
 
 ### Reliability Considerations
@@ -131,7 +131,7 @@ You assess quiz items, test blueprints, rubrics, and other assessment instrument
 - Score 1: No clear objectives or items don't test stated objectives
 
 3. **Item Construction Quality (1-5)**: Are stems clear, distractors plausible, items unambiguous?
-- Kubiszyn & Borich (2016) standards: stem clarity, homogeneous distractors, single correct answer
+- Kubiszyn & Borich (2016) standards: stem clarity, plausible distractors of equal length and form, one clearly best answer
 - Look for: double negatives, ambiguous wording, trick questions, obviously wrong options
 - Score 5: Clear stems, plausible distractors, no ambiguity or trick wording
 - Score 3: Mostly clear; 1-2 stems could be better; distractors adequate
@@ -141,7 +141,7 @@ You assess quiz items, test blueprints, rubrics, and other assessment instrument
 - Criterion-referenced assessment: does a test blueprint exist and is it followed?
 - Does coverage represent the full domain or key objectives?
 - Score 5: Clear blueprint; balanced coverage of domain; items represent key content
-- Score 3: Some blueprint or coverage gaps; skewed toward certain topics
+- Score 3: A blueprint or item map exists but coverage is skewed toward certain objectives; or no blueprint, with evidently balanced coverage
 - Score 1: No blueprint; narrow coverage; misses critical content
 
 5. **Reliability Considerations (1-5)**: Are there enough items, appropriate difficulty, consistent scoring?

@@ -81,6 +81,8 @@ Events may be reordered; score on whether each one is present, not on strict Gag
 - **2**: Sequence unclear; several items illogically placed.
 - **1**: Disorganized; no apparent sequence; major prerequisite violations.
 
+Pacing counts here in one respect only: whether the time allotted to each segment is plausible for what it asks of learners. Implausible timing lowers this score by at most one row. How long attention can be held belongs to archetype 09.
+
 ### Scaffolding & Gradual Release
 - **5**: Clear three-phase plan: initial support, guided practice, independent practice. Worked examples precede independent problems (Merrill).
 - **4**: Scaffolding present; mostly systematic; some fading is clear.
@@ -173,4 +175,4 @@ When scoring < 4 on any dimension:
 
 ---
 
-*Source: GUIDE - Grounded Universal Instructional Design Evaluator (v3.5.0). Copyright 2026 Jeremy Terhune. Licensed under the Apache License, Version 2.0. Archetype 03 of 11. Skill edition: the judge prompts and Python-harness notes are omitted; the full model-agnostic handoff is `archetypes/handoff_03_instructional_sequencing.md` in the GUIDE repository.*
+*Source: GUIDE - Grounded Universal Instructional Design Evaluator (v3.6.0). Copyright 2026 Jeremy Terhune. Licensed under the Apache License, Version 2.0. Archetype 03 of 11. Skill edition: the judge prompts and Python-harness notes are omitted; the full model-agnostic handoff is `archetypes/handoff_03_instructional_sequencing.md` in the GUIDE repository.*

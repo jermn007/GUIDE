@@ -77,10 +77,12 @@ The structure need not follow a framework rigidly, but it should be identifiable
 | Score | Indicators |
 |-------|-----------|
 | **5** | Characters are vivid, multi-dimensional, and relatable to the target audience. Their motivations are clear and believable. Scenarios are grounded in the learner's actual work/life context. Characters face genuine dilemmas (not obvious right/wrong choices). Situations feel like they could actually happen. |
-| **4** | Characters are relatable with minor stereotyping or one-dimensionality. Scenarios are recognizable and mostly realistic. Decisions mostly feel authentic with occasional moments of contrivance. |
-| **3** | Characters are adequate but somewhat generic. Scenarios are idealized versions of learner reality. Some decisions feel a bit contrived or lack stakes. Recognizable but not deeply authentic. |
-| **2** | Characters feel generic or only partially relatable. Scenarios are somewhat unrealistic or clichéd. Decisions lack authenticity; feel forced or overly simplified. |
-| **1** | Characters are unrelatable or stereotyped. Scenarios are unrealistic or divorced from learner context. Decisions are obvious or lack stakes. |
+| **4** | Characters are relatable with minor stereotyping or one-dimensionality. Scenarios are recognizable from the learners' own work and mostly realistic, or are set elsewhere with an explicit bridge to it (a framing note, a parallel drawn in the text, or reflection questions that map it across). Decisions mostly feel authentic with occasional moments of contrivance. |
+| **3** | Characters are adequate but somewhat generic, or are well drawn but placed in a setting outside the learners' own work with nothing to bridge it. Scenarios are idealized versions of learner reality. Some decisions feel a bit contrived or lack stakes. Recognizable but not deeply authentic. |
+| **2** | Characters feel generic or only partially relatable. Scenarios are somewhat unrealistic or clichéd, or the setting is remote from the learners' work and the story is also thinly drawn. Decisions lack authenticity; feel forced or overly simplified. |
+| **1** | Characters are unrelatable or stereotyped. Scenarios are unrealistic. Decisions are obvious or lack stakes. A setting outside the learners' own work does not by itself put a story here; see the audience-fit note below. |
+
+**Audience fit caps this score.** Score against the stated target audience. A story set outside the learners' own work, with nothing in the text to connect it to that work, scores no higher than 3, however strong its characters and dilemmas.
 
 **Why it matters:** Authentic characters and situations increase engagement and likelihood of transfer. Learners see themselves in the characters and situations, making the learning personally relevant. Generic characters reduce emotional investment and transfer potential.
 
@@ -111,8 +113,10 @@ The structure need not follow a framework rigidly, but it should be identifiable
 | **5** | Decision points are abundant and meaningful. Each choice has distinct, logical consequences that flow naturally from the learner's decision. Wrong paths are instructive (teach something valuable, not just "try again"). Branches diverge significantly-different choices lead to substantively different story paths and learning experiences. |
 | **4** | Most decision points are meaningful with clear consequences. A few choices might have overlapping outcomes, but generally branches diverge. Wrong paths teach; mostly avoid arbitrary feedback. |
 | **3** | Some meaningful decisions; others feel forced or have overlapping consequences. Branching exists but branches may partially reconverge. Some wrong paths are instructive; others are dismissive. |
-| **2** | Few meaningful decisions. Consequences feel forced or arbitrary. Branches reconverge quickly; little substantive divergence. Wrong paths are mostly punitive ("try again") not instructive. |
-| **1** | No real decisions: every choice leads to the same outcome, or, in a linear story, the characters face no meaningful decision. Consequences are random or absent. |
+| **2** | Few meaningful decisions. Choices do change what happens next, but only briefly: branches reconverge within a step or two, consequences feel forced or arbitrary, and a wrong path ends in a correction, not a lesson. In a linear story, the characters make one or two small decisions with slight consequences. |
+| **1** | No real decisions. In a branching scenario, no choice changes what happens: a wrong choice only sends the learner back to try again until the intended option is picked, and the story is the same whatever is chosen. In a linear story, the characters face no meaningful decision. Consequences are random or absent. |
+
+A choice whose right answer is obvious is not a meaningful decision, however many options are listed.
 
 **Note:** For linear scenarios without branching, score based on narrative tension and decision-making embedded in the case study itself. For example, in a case study, do characters face meaningful decisions? Are the consequences of their choices clear? A linear form is not by itself a 1: a case built around a character's decisions and their visible consequences can score 4. It scores 5 only when the learner is also asked to judge or predict those decisions.
 
@@ -132,6 +136,10 @@ The structure need not follow a framework rigidly, but it should be identifiable
 | **2** | Low transferability. Story is highly specific to one context or industry. Principles are narrow or unclear. Learners may struggle to apply learning to their own situations. |
 | **1** | Non-transferable. Story is so specific or situation-dependent that learning doesn't generalize. Learners see no connection to their own contexts. |
 
+Judge transfer by whether the principles are stated or shown in a form learners can carry to their own work. A setting outside the learners' field lowers this score only when nothing in the story generalises the principle.
+
+When every path ends well, learners take away that the choice made no difference. A scenario like that scores no higher than 3 here.
+
 **Why it matters:** Transfer is the ultimate goal of instruction. Stories that support transfer are more valuable long-term. Narratives that embed generalizable principles within specific, engaging contexts achieve the best of both worlds.
 
 ---
@@ -142,9 +150,9 @@ The structure need not follow a framework rigidly, but it should be identifiable
 |-----------|---|---|---|---|---|
 | **Narrative Structure** | Clear, recognizable framework; well-developed arc | Strong structure with minor gaps | Moderate structure; somewhat episodic | Weak or unclear structure | No recognizable structure |
 | **Learning-Narrative Integration** | Learning woven into narrative tension; never interrupts | Mostly integrated; minimal overlay | Mixed integration; some separation | Instruction dominates story | Disconnected; story is window dressing |
-| **Character & Situation Authenticity** | Vivid, relatable characters; realistic scenarios; genuine dilemmas | Relatable characters; recognizable scenarios; mostly authentic | Generic characters; idealized scenarios; some contrivance | Unrelatable characters; somewhat unrealistic | Stereotyped; unrealistic; obvious choices |
+| **Character & Situation Authenticity** | Vivid, relatable characters; realistic scenarios; genuine dilemmas | Relatable characters; scenarios recognizable from the learners' own work, or bridged to it; mostly authentic | Generic characters, or well drawn in a setting outside the learners' work with no bridge (audience fit caps the score at 3); idealized scenarios; some contrivance | Generic or partially relatable characters; somewhat unrealistic, or remote and thinly drawn | Stereotyped; unrealistic; obvious choices |
 | **Emotional Engagement & Motivation** | Genuine engagement; productive tension throughout; motivates learning | Strong engagement; mostly productive tension | Moderate engagement; some counterproductive anxiety | Low engagement or counterproductive anxiety | Flat or overwhelming |
-| **Decision Points & Branching Quality** | Meaningful points; distinct consequences; instructive wrong paths; significant divergence | Most points meaningful; clear consequences; good branching | Some meaningful decisions; moderate branching; mixed consequences | Few meaningful decisions; forced consequences; quick reconvergence | No real decisions or all paths converge |
+| **Decision Points & Branching Quality** | Meaningful points; distinct consequences; instructive wrong paths; significant divergence | Most points meaningful; clear consequences; good branching | Some meaningful decisions; moderate branching; mixed consequences | Few meaningful decisions; choices change little; quick reconvergence; wrong paths end in a correction | No real decisions: no choice changes what happens (try-again loops), or a linear story with no meaningful decision |
 | **Transfer & Generalizability** | Clear principles; specific + generalizable; explicit transfer support | Mostly transferable; moderate specificity | Some transferable principles; transfer not guaranteed | Low transferability; highly context-specific | Non-transferable; no connection to learner context |
 
 ---
@@ -218,4 +226,4 @@ Return this shape when the user wants machine-readable output (scores are intege
 
 ---
 
-*Source: GUIDE - Grounded Universal Instructional Design Evaluator (v3.5.0). Copyright 2026 Jeremy Terhune. Licensed under the Apache License, Version 2.0. Archetype 08 of 11. Skill edition: the judge prompts and Python-harness notes are omitted; the full model-agnostic handoff is `archetypes/handoff_08_story_design.md` in the GUIDE repository.*
+*Source: GUIDE - Grounded Universal Instructional Design Evaluator (v3.6.0). Copyright 2026 Jeremy Terhune. Licensed under the Apache License, Version 2.0. Archetype 08 of 11. Skill edition: the judge prompts and Python-harness notes are omitted; the full model-agnostic handoff is `archetypes/handoff_08_story_design.md` in the GUIDE repository.*

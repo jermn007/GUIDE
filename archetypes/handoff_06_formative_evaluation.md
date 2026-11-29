@@ -34,15 +34,17 @@ Then run an evaluate-mode self-check against the scoring anchors below.
 
 ### 1. Phase Coverage (1-5)
 
-Does the evaluation plan include appropriate phases from Bordonaro's model? Not all phases required, but omissions should be justified.
+Does the evaluation plan include appropriate phases from Bordonaro's model? Not every phase is required. Omitting small group or field trial can be justified and still earn a 4 or 5. A plan with no learner phase at all scores no higher than 3 on this dimension, however well the omission is justified.
 
 | Score | Expert Review | One-to-One | Small Group | Field Trial | Rationale |
 |-------|--------------|-----------|-----------|------------|-----------|
 | **1** | Missing | Missing | Missing | Only phase | No justification for skipping |
 | **2** | Mentioned | Minimal plan | Not planned | Only phases used | Weak justification |
 | **3** | Planned | Planned | Mentioned | Optional | Moderate justification; logical gaps |
-| **4** | Well-planned | Clear design | Clear design | Optional with rationale | Good justification; minor gaps |
-| **5** | Comprehensive (3 expert types) | Detailed (mixed abilities) | Well-designed (8-12 learners) | Planned with N | Explicit rationale for all decisions |
+| **4** | Well-planned | Clear design | Clear design, or omitted with a reason | Optional with rationale | At least one learner phase; good justification; minor gaps |
+| **5** | Comprehensive (3 expert types) | Detailed (mixed abilities) | Well-designed (8-12 learners), or omitted with an explicit reason | Planned with N, or omitted with an explicit reason | At least one learner phase; explicit rationale for every decision and omission |
+
+In rows 4 and 5 the learner phase may be one-to-one or small group; either satisfies the row when the other is omitted with a reason.
 
 **Bordonaro's Four Phases:**
 1. **Expert Review**: SME, instructional design, media/technology experts evaluate (1-3 days typically)
@@ -73,6 +75,8 @@ Are the right evaluators chosen for each phase?
 - Above-average learner (quick to master content)
 - Average learner (typical learning pace)
 - Below-average learner (struggles with complexity/pace)
+
+Score Evaluator Selection and Usability Engineering Integration on the phases the plan includes. Where a dimension's top row names evidence only a learner phase can supply, 4 is the ceiling for a plan without one.
 
 ---
 
@@ -199,12 +203,12 @@ You will score across 6 dimensions, each on a 1-5 scale. Give each dimension the
 
 1. **Phase Coverage** (1-5)
 Bordonaro's four-phase model: expert review → one-to-one evaluation → small group → field trial
-- Not all phases required for every project, but omissions should be justified
+- Not every phase is required; omitting small group or field trial can be justified. A plan with no learner phase scores no higher than 3 here
 - Expert review: Subject matter experts, instructional designers, media specialists evaluate
 - One-to-one: Individual learners from target population work through content with observation/interview
 - Small group: 8-12 learners work through, facilitated discussion, identify issues
 - Field trial: Implementation in actual learning environment with larger sample
-Score: 1=Only one phase, no justification; 3=Expert review and one-to-one planned, small group mentioned, moderate justification with logical gaps; 5=Appropriate phases with clear rationale
+Score: 1=Only one phase, no justification; 3=Expert review and one-to-one planned, small group mentioned, moderate justification with logical gaps; 5=Expert review plus at least one learner phase, with every omission justified
 
 2. **Evaluator Selection** (1-5)
 - Expert review requires THREE expert types: SME (content), Instruction/Learning expert, Media/Technology expert
@@ -242,7 +246,9 @@ Score: 1=Unrealistic timeline, no resource plan; 3=Adequate budget identified, r
 - Observation protocols designed to capture usability issues
 Score: 1=No usability methods; 3=One or two appropriate methods, some coverage, some heuristics applied, moderate integration; 5=Multiple usability techniques well-integrated
 
-Severity flags to raise: no learners involved; no independent evaluator; data collected with no decision rule; instruments that do not match the evaluation questions; summative claims from formative data; no participant protection; no time or budget left to revise.
+Score Evaluator Selection and Usability Engineering Integration on the phases the plan includes. Where a dimension's top row names evidence only a learner phase can supply, 4 is the ceiling for a plan without one.
+
+Severity flags to raise: no learners involved (not raised for an expert-only plan that states what it cannot show; that plan is still capped at 3 on Phase Coverage); no independent evaluator; data collected with no decision rule; instruments that do not match the evaluation questions; summative claims from formative data; no participant protection; no time or budget left to revise.
 
 Return JSON with overall score (mean of 6 dimensions), individual dimension scores, rationale per dimension, severity_flags (critical issues), and improvement_suggestions (actionable next steps).
 ```
@@ -296,7 +302,7 @@ Score using the rubric above. Return only the JSON object in this format:
 
 Look for and flag critical issues. Each one means the evaluation cannot support the decisions it is meant to inform:
 
-1. **No Learners Involved**: The plan stops at expert review, yet its findings are treated as evidence that learners can use the instruction
+1. **No Learners Involved**: The plan stops at expert review, yet its findings are treated as evidence that learners can use the instruction. An expert-only plan that states what it cannot show does not raise this flag, though it is still capped at 3 on phase coverage.
 2. **No Independent Evaluator**: The designers are the only reviewers of their own work
 3. **Data with No Decision Rule**: Data is collected, but nothing says what result triggers a revision, or who decides
 4. **Instruments Do Not Match the Questions**: The surveys, tests, or protocols do not measure what the evaluation says it will find out
@@ -353,6 +359,7 @@ Look for and flag critical issues. Each one means the evaluation cannot support 
 - **Revision framework**: Nielsen's severity scale; target = 0 critical, <5 major issues before one-to-one
 - **Timeline**: 1-2 weeks
 - **Cost**: Low (internal resources)
+- **Scoring**: Phase coverage for a plan like this is capped at 3.
 
 ### Scenario B: One-to-One + Small Group for Course Redesign
 - **Phases**: Expert review → one-to-one (3-5 learners) → small group (8-12 learners) → revise
