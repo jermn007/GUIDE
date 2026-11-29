@@ -95,3 +95,18 @@ Added on 2026-11-29. After the rewrites above, four expected dimension scores di
 Expected overalls: `bad_02` 2.2 to 2.3, `bad_03` 2.3 to 2.2, `borderline_01` 4.2 to 4.7. Each case records the change in its `reviewer_notes` and its rationale. The label and description of `borderline_01` now say it is a strong standalone lesson scored under the two notes; the case id is unchanged.
 
 No case was re-scored, because nothing sent to the judge changed. Recomputed from the latest run ([results](edge_case_run_2026-11-29_archetype_10_bad_03_borderline_01_rewrite_sonnet_5_5.json)) against the new expected overalls: 6, 6 and 6 of 6 within tolerance; mean drift -0.17, -0.20, -0.26; mean absolute drift 0.24, 0.27, 0.27. Against the old overalls the same run was -0.09, -0.12, -0.17. The drift grew because `borderline_01` reads 4.33, 4.17 and 4.17 against 4.70: the judge gives 4 where 5 is expected on Objective-Strategy, Strategy-Assessment and Coverage, citing a 10-minute limit that is never practiced and listed activities that total 30 minutes of a 90-minute module. Those are faults in the artifact and are not corrected here.
+
+## Archetype 10 after the borderline_01 artifact was corrected
+
+Added on 2026-11-29. The reference judge had given `borderline_01_strong_unit_no_vertical` 4 where 5 is expected on Objective-Strategy, Strategy-Assessment and Coverage, for two reasons: the listed activities totalled 30 minutes of a 90-minute module, and the 10-minute limit in the objective was assessed and never practiced. Both are faults in the artifact and not the point of the case, so the artifact was corrected. The module is 45 minutes (the `input` field says so): 35 of instruction and a 10-minute assessment. The independent practice is two datasets, the second against a 10-minute timer with hints and step checks off, as in the assessment. The practice specification names one numeric field, two categorical fields and totals, as the objective does. No expected score changed.
+
+Re-scored the same day at commit 62f0411, archetype 10 only, 6 cases, three rounds on Claude Sonnet 5.5, judge v1.0.3. This is the first run against the four expected scores decided in the section above ([results](edge_case_run_2026-11-29_archetype_10_borderline_01_artifact_fix_sonnet_5_5.json)). Within tolerance: 6, 6 and 6 of 6, no errors; mean drift -0.06, -0.06, -0.14; mean absolute drift 0.23, 0.23, 0.31. Expected, then scored per round:
+
+- `good_01_full_alignment`: 5.00; 4.67, 4.33, 4.67. Round two is inside tolerance by 0.03; the judge gave 4 on four dimensions in that round and on two in the others.
+- `bad_01_bloom_drift`: 2.20; 2.00, 2.17, 2.00.
+- `bad_02_orphan_objectives_and_instruction`: 2.30; 2.50 in every round. Coverage Completeness matched the decided 2 in every round. Strategy-Assessment Coherence read 4, 3 and 3 against an expected 2.
+- `borderline_01_strong_unit_no_vertical`: 4.70; 5.00 in every round (4.33, 4.17, 4.17 before the correction). The four dimensions expected at 5 read 5 in every round. Vertical and Discipline Alignment read 5 against the decided 4 in every round.
+- `bad_03_assessment_without_instruction`: 2.20; 2.00, 2.17, 1.83. Discipline Alignment read 1, 2 and 2 against the decided 2. In round three the judge stated 2.20 where its dimension scores average 1.83.
+- `borderline_02_strong_vertical_weak_unit`: 3.80; 3.67, 3.67, 3.33.
+
+Archetype 10 has been 6 of 6 within tolerance in each of its last twelve rounds (four runs on 2026-11-29).
