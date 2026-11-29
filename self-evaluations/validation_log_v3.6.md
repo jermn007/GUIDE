@@ -82,3 +82,16 @@ Re-scored the same day at commit e5d7cad, archetype 10 only, 6 cases, three roun
 - `borderline_02_strong_vertical_weak_unit`: 3.80; 3.50, 3.50, 3.67.
 
 Archetype 10 has been 6 of 6 within tolerance in each of its last nine rounds (three runs on 2026-11-29). Tolerance is measured on the overall. The dimension differences above that repeat in every round are not decided here.
+
+## Archetype 10: four expected dimension scores decided
+
+Added on 2026-11-29. After the rewrites above, four expected dimension scores differed from the reference judge in every round of the latest run. The author decided each against the rubric rows the same day.
+
+- `bad_02_orphan_objectives_and_instruction`, Coverage Completeness: 1 to 2 (judge 2). Row 2 is "multiple orphan objectives, or large blocks of extraneous instruction", and the workshop has both. Row 1 is "three independent lists", which does not fit: one objective is taught, practiced and tested.
+- `bad_03_assessment_without_instruction`, Discipline Alignment: 3 to 2 (judge 1). Row 3 needs a named framework and the course names none. Row 2, not row 1, because some content serves outside standards the reader has to infer, and because `bad_01_bloom_drift`, which also names no framework, is scored 2. The judge still reads one row lower.
+- `borderline_01_strong_unit_no_vertical`, Vertical Alignment: 3 to 4 (judge 5, 4, 4). The note under the table says a single lesson is scored on within-lesson sequencing; the sequencing is strong, with one prerequisite gap.
+- `borderline_01_strong_unit_no_vertical`, Discipline Alignment: 2 to 4 (judge 4). The note under the table says an artifact not intended to align with a discipline is scored on coherence with its stated purpose.
+
+Expected overalls: `bad_02` 2.2 to 2.3, `bad_03` 2.3 to 2.2, `borderline_01` 4.2 to 4.7. Each case records the change in its `reviewer_notes` and its rationale. The label and description of `borderline_01` now say it is a strong standalone lesson scored under the two notes; the case id is unchanged.
+
+No case was re-scored, because nothing sent to the judge changed. Recomputed from the latest run ([results](edge_case_run_2026-11-29_archetype_10_bad_03_borderline_01_rewrite_sonnet_5_5.json)) against the new expected overalls: 6, 6 and 6 of 6 within tolerance; mean drift -0.17, -0.20, -0.26; mean absolute drift 0.24, 0.27, 0.27. Against the old overalls the same run was -0.09, -0.12, -0.17. The drift grew because `borderline_01` reads 4.33, 4.17 and 4.17 against 4.70: the judge gives 4 where 5 is expected on Objective-Strategy, Strategy-Assessment and Coverage, citing a 10-minute limit that is never practiced and listed activities that total 30 minutes of a 90-minute module. Those are faults in the artifact and are not corrected here.
