@@ -50,6 +50,8 @@ exactly, whenever it names another agent in a plan or a hint. Agents guess at na
 (`guide-cognitive-neuroscience`, `guide-assessment-design`). If a plan or a hint still names an
 agent that is not on the list, say so in your report; do not quietly substitute one.
 
+The gate reports whether it was given the artifacts themselves (`artifacts_seen`), and the synthesizer reports how many flags it received, how many it ranked, and which it left out. Put both in your report to the user, as returned: they show how much of the run rested on summaries.
+
 Pass each agent's output on in full, exactly as the agent returned it. Do not summarise a
 scorecard or an artifact for the gate, the synthesizer, or the reviser, and do not drop,
 downgrade, or mark a flag as resolved yourself. When one agent's result bears on another's flag

@@ -60,6 +60,8 @@ Does the evidence follow the whole chain from participation to results, or does 
 4. **Behavior**: what they do on the job, weeks later. Do not assume it from learning: in studies that measured both, the effect on behavior was markedly smaller than the effect on learning (Arthur et al., 2003).
 5. **Results**: what changed for the team or organisation because of that behavior.
 
+These are points at which to gather evidence, not a causal sequence. A good result at one does not produce or prove the next (Kirkpatrick & Kirkpatrick, 2016; Holton, 1996).
+
 ---
 
 ### 2. Objective-Evidence Traceability (1-5)
@@ -128,7 +130,8 @@ When a result changes, is there reason to believe the training caused it?
 - **Staggered rollout**: teams trained later serve as the comparison for teams trained first.
 - **Trend line**: several measures before and after, so an existing trend is not mistaken for an effect.
 - **Success Case Method** (Brinkerhoff, 2005): find the people for whom it worked best and least, and document with corroborated evidence what they did and why. It shows that the training worked for some people and what helped or blocked the rest. It is not a comparison and gives no average effect, so score the claims it can support and no more. Suited to small programmes.
-- **Isolating the effect** (Phillips & Phillips, 2019): take at least one step to separate the training's effect from other influences - a control group where feasible, a trend line, or estimates from participants or managers adjusted for error. Where no such step is taken, do not report business impact or a return on investment.
+- **Isolating the effect** (Phillips & Phillips, 2019): take at least one step to separate the training's effect from other influences - a control group where feasible, a trend line, or estimates from participants or managers adjusted for error. Where no such step is taken, do not claim that the training caused the result, and do not report a return on investment.
+- **Contribution, not attribution**: the sources disagree here. Phillips and Phillips (2019) hold that impact should not be reported without isolating the training's effect. Kirkpatrick and Kirkpatrick (2016) reject isolating one factor and ask instead for evidence at every level that the training and its workplace support contributed. This rubric accepts a claim that training contributed when the claim rests on evidence at each link, including the workplace conditions, and is worded as contribution. It does not accept that claim as proof of cause, and it still requires an isolation step for any figure attributed to the training.
 
 ---
 
@@ -148,6 +151,8 @@ Does the plan account for what has to be true at work for the new behavior to ap
 - **The learner**: ability, motivation, belief that it will be useful.
 - **The design**: practice that resembles the job, varied examples, feedback.
 - **The workplace**: support from managers and peers, opportunity to use the skill, time, tools, and consequences.
+
+Kirkpatrick and Kirkpatrick (2016) call the workplace part of this "required drivers": the processes that reinforce, monitor, encourage, and reward the new behavior on the job.
 
 A plan that measures behavior without measuring these conditions cannot tell a weak course from a workplace that prevented its use.
 
@@ -208,7 +213,8 @@ Score: 1=End-of-course satisfaction only; 3=One delayed measure, performance-rel
 4. **Attribution & Comparison** (1-5)
 - Baseline and some form of comparison (comparison group, staggered rollout, trend line)
 - Success cases show that it worked for some people and why; they are not a comparison and do not support an average effect
-- No impact or return-on-investment figure without a step that isolates the training's effect
+- No result or return-on-investment figure attributed to the training without a step that isolates its effect
+- A claim that training contributed is acceptable when it rests on evidence at each link and is worded as contribution, not cause
 - Other explanations for the result listed and addressed
 - Claims proportionate to the design; limits stated
 Score: 1=Causal claims from after-only data; 3=Measured baseline with before/after only, other explanations mentioned, claims mostly proportionate; 5=Designed comparison, alternatives examined, confidence stated
@@ -319,7 +325,6 @@ Match the effort to the stakes. A five-minute job aid does not need a comparison
 Bibliographic details were checked on 2026-11-27: journal articles against Crossref records, books against catalogue records, and a subset against the published text itself. `docs/archetype_11_evidence_and_decisions.md` in the GUIDE repository holds the "Evidence Base by Dimension" table (the claim each dimension makes, the source cited for it, whether the source supports it, and how far the source was read), the verification notes, and the design decisions behind this archetype's place in the pipeline.
 
 **Evaluation Models**
-- Kirkpatrick, D.L., & Kirkpatrick, J.D. (2006). Evaluating Training Programs: The Four Levels (3rd ed.). Berrett-Koehler.
 - Kirkpatrick, J.D., & Kirkpatrick, W.K. (2016). Kirkpatrick's Four Levels of Training Evaluation. ATD Press.
 - Phillips, P.P., & Phillips, J.J. (2019). ROI Basics (2nd ed.). ATD Press.
 - Brinkerhoff, R.O. (2005). The Success Case Method: A strategic evaluation approach to increasing the value and effect of training. Advances in Developing Human Resources, 7(1), 86-101. https://doi.org/10.1177/1523422304272172

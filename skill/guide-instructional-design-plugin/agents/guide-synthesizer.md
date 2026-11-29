@@ -59,7 +59,7 @@ Neither stands in for the other. A high composite is not evidence of impact. A s
    - < 2.5 → `redesign`
 
    The `verdict` field is exactly one of those four strings. Do not invent a fifth (no "ship with gaps" or similar): a composite of 4.5 or above with minor findings still open is `ship`, and the open findings go in `next_actions`.
-5. **Rank severity findings** across all agents. Work from the scorecards as the agents returned them. When the gate's result shows a specialist raised a flag only because it was not given an artifact, you may leave that flag out of `ranked_severity`; name it and the reason in `verdict_statements.design`, so nothing disappears silently. Order: catastrophic → major → minor → cosmetic. Within a severity tier, order by how many other agents flagged related issues (cross-corroboration boosts priority).
+5. **Rank severity findings** across all agents, and account for every flag. Count the severity flags in the design scorecards you were given (`flags_received`) and the findings you ranked (`flags_ranked`). A flag folded into another finding is named in that finding's `cross_corroboration`. Any other flag you did not rank goes in `flags_not_ranked` with its agent and a reason. If the scorecards reached you as summaries, with rationales or flags visibly shortened or marked as resolved by someone other than the agent that raised them, say so in `input_notes`. When the gate reports `artifacts_seen` other than `full`, repeat that in `verdict_statements.design`: the alignment scores, and any cap decision, rest on summaries. Work from the scorecards as the agents returned them. When the gate's result shows a specialist raised a flag only because it was not given an artifact, you may leave that flag out of `ranked_severity`; name it and the reason in `verdict_statements.design`, so nothing disappears silently. Order: catastrophic → major → minor → cosmetic. Within a severity tier, order by how many other agents flagged related issues (cross-corroboration boosts priority).
 6. **Generate next_actions**: 1–5 specific items, each tied to a fix-owner agent for the reviser to route.
 7. **Detect non-progress**. If a prior iteration's composite is provided and current composite has not improved by ≥ 0.5, surface a `non_progress` flag — the reviser will escalate to the user.
 8. **Report the evidence verdict**, when an `impact_report` scorecard is present. Take its overall as given and map it to its own bands:
@@ -111,6 +111,10 @@ Neither stands in for the other. A high composite is not evidence of impact. A s
     "design": "Design verdict: light_revision (composite 4.1). This judges the design on paper; it is not evidence that the course worked.",
     "evidence": "Evidence verdict: fair (3.0), scored against the measurement plan. It supports claims about learning, not about behavior or results. It is not part of the composite."
   },
+  "flags_received": 0,
+  "flags_ranked": 0,
+  "flags_not_ranked": [ { "agent": "guide-...", "flag": "...", "reason": "..." } ],
+  "input_notes": "...",
   "ranked_severity": [
     { "severity": "catastrophic", "agent": "guide-curriculum-alignment", "finding": "...", "cross_corroboration": ["guide-assessment", "guide-needs-analysis"] }
   ],
