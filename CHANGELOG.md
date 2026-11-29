@@ -9,6 +9,11 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 ### Added
 - [v3.6.0 self-evaluation](self-evaluations/GUIDE_Self_Evaluation_v3.6.0.md): 4.4 on the six applicable archetypes and 4.4 with archetype 10 (4.42 and 4.36), with no dimension moved from v3.5.0. One pass, made after the release. It found two defects in the released files: the plugin synthesizer still takes overalls as stated while the Python pipeline computes them, and the printable rubric's back-matter References list omits archetype 11's main sources. Archetype 11 is N/A for GUIDE itself, with the finding that GUIDE has no measurement plan.
 
+### Fixed
+- The plugin's synthesizer agent took each archetype's overall "as provided", while the Python pipeline has computed overalls from dimension scores since v3.6.0. The agent now computes them the same way: the mean of the six dimensions, archetype 01's weighted overall kept as stated, and archetype 10's cap applied as a ceiling. An impact report's overall is computed the same way. Not yet run live.
+- Printable rubric: the back-matter References list now includes every source in archetype 11's own reference list (it had none of them), built from the handoff by `docs/build_rubric_docx.py`. The list and the front matter no longer cite the 8th edition of Dick, Carey & Carey or the 10th of Kubiszyn & Borich; they cite the 7th (2009) and 11th (2016), as every archetype has since v3.6.0.
+
+
 ## [3.6.0] - 2026-11-29
 
 ### Added

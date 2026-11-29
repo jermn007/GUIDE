@@ -191,6 +191,8 @@ In order of how much they matter and how little they cost.
 
 **Found in this pass and present in the released files:**
 
+**Fixed after this pass, not re-scored.** Items 1 and 2 were corrected on 2026-11-29, after the v3.6.0 tag, so the tagged release still has both. The synthesizer agent now computes each overall from its dimension scores, with the same two exceptions as the Python pipeline; that wording has not been run live. The back-matter list is now built to include every entry in handoff 11's own reference list, and the rebuild found one more thing: the list still carried the 8th edition of Dick, Carey & Carey and the 10th of Kubiszyn & Borich, and the front matter cited the former twice, after the release had moved every archetype to the editions that were read. Those are corrected too. The scores above were not raised for these fixes, because no independent re-read followed them.
+
 1. **Make the plugin synthesizer compute overalls.** `guide-synthesizer.md` says to take each archetype's overall "as provided (do not re-mean; trust the specialists)" and to take an impact report's overall "as given". The Python pipeline computes both from the dimension scores. Change the agent to match, or say in the README and changelog that the rule applies to the Python pipeline only. This closes the near-miss on 10 Objective <-> Assessment Coherence and one of three items under 01 Accuracy & Grounding.
 2. **Add archetype 11's sources to the print edition's back-matter References list.** Generating that list from the handoffs' own lists, as v3.5.0 recommended, would have prevented this.
 
