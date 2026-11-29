@@ -27,12 +27,12 @@ You will score across 6 dimensions, each on a 1-5 scale. Give each dimension the
 
 1. **Phase Coverage** (1-5)
    Bordonaro's four-phase model: expert review → one-to-one evaluation → small group → field trial
-   - Not all phases required for every project, but omissions should be justified
+   - Not every phase is required; omitting small group or field trial can be justified. A plan with no learner phase scores no higher than 3 here
    - Expert review: Subject matter experts, instructional designers, media specialists evaluate
    - One-to-one: Individual learners from target population work through content with observation/interview
    - Small group: 8-12 learners work through, facilitated discussion, identify issues
    - Field trial: Implementation in actual learning environment with larger sample
-   Score: 1=Only one phase, no justification; 3=Expert review and one-to-one planned, small group mentioned, moderate justification with logical gaps; 5=Appropriate phases with clear rationale
+   Score: 1=Only one phase, no justification; 3=Expert review and one-to-one planned, small group mentioned, moderate justification with logical gaps; 5=Expert review plus at least one learner phase, with every omission justified
 
 2. **Evaluator Selection** (1-5)
    - Expert review requires THREE expert types: SME (content), Instruction/Learning expert, Media/Technology expert
@@ -69,6 +69,8 @@ You will score across 6 dimensions, each on a 1-5 scale. Give each dimension the
    - User testing methodology matches learning/usability goals
    - Observation protocols designed to capture usability issues
    Score: 1=No usability methods; 3=One or two appropriate methods, some coverage, some heuristics applied, moderate integration; 5=Multiple usability techniques well-integrated
+
+Score Evaluator Selection and Usability Engineering Integration on the phases the plan includes. Where a dimension's top row names evidence only a learner phase can supply, 4 is the ceiling for a plan without one.
 
 Severity flags to raise: no learners involved; no independent evaluator; data collected with no decision rule; instruments that do not match the evaluation questions; summative claims from formative data; no participant protection; no time or budget left to revise.
 
@@ -118,5 +120,5 @@ register_archetype(
     system_prompt=JUDGE_SYSTEM_PROMPT,
     human_prompt=JUDGE_HUMAN_PROMPT,
     description="Evaluates formative evaluation plans, expert review protocols, usability test designs, and pilot studies. Scores: Phase Coverage, Evaluator Selection, Data Collection Alignment, Revision Decision Framework, Feasibility & Practicality, Usability Integration.",
-    version="1.1.1",
+    version="1.1.2",
 )
