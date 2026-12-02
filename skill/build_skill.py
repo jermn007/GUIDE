@@ -77,6 +77,8 @@ PLUGIN_DIR = REPO_ROOT / "skill" / "guide-instructional-design-plugin"
 PLUGIN_SKILL_NAME = "framework"
 PLUGIN_SKILL_DIR = PLUGIN_DIR / "skills" / PLUGIN_SKILL_NAME
 PLUGIN_AGENTS_DIR = PLUGIN_DIR / "agents"
+# A SKILL.md description longer than this is rejected when the plugin is uploaded.
+MAX_DESCRIPTION_LENGTH = 1024
 
 # Matches a trailing "--- / *Source: GUIDE ... *" footer block so a source file that
 # already carries one is not double-stamped.
@@ -251,6 +253,29 @@ def copy_crosswalk() -> Path | None:
     return dst
 
 
+def check_skill_description() -> int:
+    """Fail if SKILL.md's description is over the limit plugin and skill loaders enforce.
+
+    Returns the length. Measured in UTF-8 bytes, the stricter reading of the limit.
+    """
+    skill_md = SKILL_DIR / "SKILL.md"
+    m = re.search(
+        r"^description: *(?:[>|][+-]?)?\n?(.*?)(?=^\S)",
+        skill_md.read_text(encoding="utf-8"),
+        re.DOTALL | re.MULTILINE,
+    )
+    if not m:
+        raise SystemExit(f"No description in the frontmatter of {skill_md}")
+    description = " ".join(m.group(1).split())
+    size = len(description.encode("utf-8"))
+    if size > MAX_DESCRIPTION_LENGTH:
+        raise SystemExit(
+            f"{skill_md}: description is {size} bytes, over the {MAX_DESCRIPTION_LENGTH} "
+            "limit. Loading the plugin from a zip rejects it."
+        )
+    return size
+
+
 def mirror_skill_to_plugin() -> None:
     """Copy the canonical skill tree into the plugin, identical except for the skill's name."""
     if PLUGIN_SKILL_DIR.exists():
@@ -271,7 +296,9 @@ def main() -> None:
         raise SystemExit(f"Cannot find references dir: {REFERENCES_DIR}")
     keys_by_archetype = generate_references()
     crosswalk = copy_crosswalk()
+    description_size = check_skill_description()
     mirror_skill_to_plugin()
+    print(f"SKILL.md description is {description_size} of {MAX_DESCRIPTION_LENGTH} bytes.")
     print(f"Generated {len(keys_by_archetype)} skill-edition handoff(s) at GUIDE v{GUIDE_VERSION}.")
     if crosswalk:
         print(f"Copied {crosswalk.name} into references/.")

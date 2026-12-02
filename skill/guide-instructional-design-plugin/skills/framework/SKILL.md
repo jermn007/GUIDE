@@ -7,12 +7,11 @@ description: >-
   or curriculum; building or critiquing a quiz, test, rubric, or assessment; creating or auditing
   an e-learning module, training video, or slide deck; designing scenario-based or branching
   learning; checking learning content for accessibility (WCAG/UDL); running a needs analysis or
-  deciding whether training is even the right solution; planning a formative evaluation, usability
-  test, or pilot; planning how to measure whether training worked, or judging an impact report
-  or completion dashboard; or grounding any of these in learning theory (Bloom, Gagné, Mayer, Knowles,
-  Sweller, Mager, cognitive neuroscience). Trigger even when the user says course, training,
-  lesson, module, learners, objectives, or instructional design without naming GUIDE. Use it both
-  to CREATE instructional artifacts and to SCORE existing ones with rubrics.
+  deciding whether training is the right solution; planning a formative evaluation, usability
+  test, or pilot; measuring whether training worked, or judging an impact report; or grounding
+  any of these in learning theory (Bloom, Gagné, Mayer, Knowles, Sweller, Mager). Trigger even
+  when the user says course, training, lesson, module, learners, or objectives without naming
+  GUIDE. Use it both to CREATE instructional artifacts and to SCORE existing ones.
 ---
 
 # GUIDE: Instructional Design (Design & Evaluate)
