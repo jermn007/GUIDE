@@ -33,6 +33,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 ### Fixed
 - The plugin's synthesizer agent took each archetype's overall "as provided", while the Python pipeline has computed overalls from dimension scores since v3.6.0. The agent now computes them the same way: the mean of the six dimensions, archetype 01's weighted overall kept as stated, and archetype 10's cap applied as a ceiling. An impact report's overall is computed the same way. Not yet run live.
 - Printable rubric: the back-matter References list now includes every source in archetype 11's own reference list (it had none of them), built from the handoff by `docs/build_rubric_docx.py`. The list and the front matter no longer cite the 8th edition of Dick, Carey & Carey or the 10th of Kubiszyn & Borich; they cite the 7th (2009) and 11th (2016), as every archetype has since v3.6.0.
+- Loading the plugin from a file failed with "field 'description' in SKILL.md must be at most 1024 characters". The framework skill's description was 1,113 characters; it is now 1,012 bytes. It lost "or completion dashboard", "cognitive neuroscience" in the list of theories, "or instructional design" in the trigger words, and the closing "with rubrics". `skill/build_skill.py` now fails when the description is over 1,024 bytes, and it runs in CI. Fixed on 2026-12-02, after the release: the v3.6.1 downloads published on 2026-11-29 still have the long description. The upload has not been tried again with the short one.
 
 ## [3.6.0] - 2026-11-29
 
