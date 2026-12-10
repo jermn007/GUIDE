@@ -44,7 +44,7 @@ fix; an agent sent only the fix will invent the rest.
 Also ask every specialist to start each severity flag with its tier (catastrophic, major, minor,
 or cosmetic), so the synthesizer can rank them.
 
-There are fourteen agents, and these are their only names: `guide-router`, `guide-needs-analysis`, `guide-sequencing`, `guide-story-design`, `guide-cognitive-neuro`, `guide-multimedia`, `guide-accessibility`, `guide-adult-learning`, `guide-assessment`, `guide-formative-eval`, `guide-summative-eval`, `guide-curriculum-alignment`, `guide-synthesizer`, `guide-reviser`.
+There are fourteen agents, and these are their only names: `guide-router`, `guide-needs-analysis`, `guide-sequencing`, `guide-story-design`, `guide-cognitive-neuro`, `guide-multimedia`, `guide-accessibility`, `guide-adult-learning`, `guide-assessment`, guide-formative-eval, guide-summative-eval, `guide-curriculum-alignment`, `guide-synthesizer`, `guide-reviser`.
 Give this list to the router and to every specialist, and ask each to use a name from it, spelled
 exactly, whenever it names another agent in a plan or a hint. Agents guess at names otherwise
 (`guide-cognitive-neuroscience`, `guide-assessment-design`). If a plan or a hint still names an
@@ -78,7 +78,7 @@ both and say what you noticed; the synthesizer decides what to do with the flag.
    gets left out of it. A review run has no Design phase, so skip this gate.
 5. **Close with the gate and the verdict.** Run `guide-curriculum-alignment` in
    `acceptance_gate` mode over every design artifact (leave an impact report out of the gate's
-   input). When the plan has `guide-summative-eval` with `scoring_mode` `impact_report`, run it
+   input). When the plan has guide-summative-eval with `scoring_mode` `impact_report`, run it
    now, with the measurement plan as its reference when there is one. Then run
    `guide-synthesizer` over all scorecards, pasting each agent's JSON into its prompt as the agent
    returned it and not as your own summary, with the router's `measurement_plan` object (pass it
