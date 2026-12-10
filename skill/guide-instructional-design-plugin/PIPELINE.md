@@ -71,7 +71,7 @@ Tracks GUIDE **v3.6.1** (11 archetypes, 66 dimensions). Adopts Hirumi's Three Al
      Final verdict
 ```
 
-After launch, `guide-summative-eval` (11) scores the impact report on its own. That score is the **evidence verdict**. The synthesizer reports it beside the final verdict and never averages it in.
+After launch, guide-summative-eval (11) scores the impact report on its own. That score is the **evidence verdict**. The synthesizer reports it beside the final verdict and never averages it in.
 
 ## Phase 0 — Intake & Router (`guide-router`)
 
@@ -121,7 +121,7 @@ Parallel. Each returns the developed artifact (storyboards, scripts, slides, mod
 
 - `guide-assessment` (02) — generates assessment items (quizzes, rubrics, blueprints) at the Bloom level each objective requires.
 - guide-formative-eval (06) — drafts the evaluation plan (Bordonaro phases, evaluator selection, instruments, revision decision framework, usability methods).
-- `guide-summative-eval` (11) - drafts the measurement plan: how the course will be judged once it is live (the outcome chain, an objective-to-evidence table, baseline and delayed measures, a comparison, workplace transfer conditions, and decision thresholds set in advance). The router marks a plan as expected for a course or programme and optional for a job aid or micro-lesson.
+- guide-summative-eval (11) - drafts the measurement plan: how the course will be judged once it is live (the outcome chain, an objective-to-evidence table, baseline and delayed measures, a comparison, workplace transfer conditions, and decision thresholds set in advance). The router marks a plan as expected for a course or programme and optional for a job aid or micro-lesson.
 
 Parallel.
 
@@ -149,12 +149,12 @@ Parallel.
 
 ## After Launch - Evidence Verdict (Archetype 11)
 
-Archetype 11 has a second mode that runs outside the build. Once the course is live, `guide-summative-eval` scores the **impact report** (a post-launch review, a live dashboard offered as evidence, a renewal case) on the same six dimensions, with the measurement plan as its reference when one exists, so the result is read against the thresholds set before launch.
+Archetype 11 has a second mode that runs outside the build. Once the course is live, guide-summative-eval scores the **impact report** (a post-launch review, a live dashboard offered as evidence, a renewal case) on the same six dimensions, with the measurement plan as its reference when one exists, so the result is read against the thresholds set before launch.
 
 - The impact report's score is the **evidence verdict**: `excellent`, `good`, `fair`, or `poor`, from the bands in handoff 11.
 - It is shown beside the design composite and **never averaged into it**. It does not go through the alignment gate.
 - One verdict cannot stand in for the other. An evidence verdict does not lift a capped composite, and a high composite is not evidence of impact.
-- An impact report on its own (no course attached) is a valid run: router, `guide-summative-eval`, synthesizer. There is no design verdict in that case.
+- An impact report on its own (no course attached) is a valid run: router, guide-summative-eval, synthesizer. There is no design verdict in that case.
 
 ## Synthesis + Revision Loop
 

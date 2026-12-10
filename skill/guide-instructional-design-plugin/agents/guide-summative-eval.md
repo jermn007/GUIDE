@@ -121,7 +121,7 @@ For an impact report, map the overall to the evidence verdict:
 }
 ```
 
-In `impact_report` mode, address `downstream_hints` to `guide-synthesizer` only. What the owners of the course or the evaluation should do next goes in `improvement_suggestions`, not in a hint to a design agent: the evidence verdict is not a revision input. When a hint names another agent, use its exact name: `guide-router`, `guide-needs-analysis`, `guide-sequencing`, `guide-story-design`, `guide-cognitive-neuro`, `guide-multimedia`, `guide-accessibility`, `guide-adult-learning`, `guide-assessment`, `guide-formative-eval`, `guide-summative-eval`, `guide-curriculum-alignment`, `guide-synthesizer`, `guide-reviser`.
+In `impact_report` mode, address `downstream_hints` to `guide-synthesizer` only. What the owners of the course or the evaluation should do next goes in `improvement_suggestions`, not in a hint to a design agent: the evidence verdict is not a revision input. When a hint names another agent, use its exact name: `guide-router`, `guide-needs-analysis`, `guide-sequencing`, `guide-story-design`, `guide-cognitive-neuro`, `guide-multimedia`, `guide-accessibility`, `guide-adult-learning`, `guide-assessment`, guide-formative-eval, guide-summative-eval, `guide-curriculum-alignment`, `guide-synthesizer`, `guide-reviser`.
 
 Set `enters_composite` to true for `measurement_plan` and false for `impact_report`. Set `evidence_verdict` only for `impact_report`; it is null for a measurement plan. `produced` is filled in design mode only.
 
